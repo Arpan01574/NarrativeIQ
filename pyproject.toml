@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "narrativeiq"
+version = "0.2.0"
+description = "Local story comparison and editorial review"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit==1.67.0",
+    "sentence-transformers==6.3.0",
+    "qdrant-client==1.20.0",
+    "numpy>=1.25,<3",
+    "scipy>=1.11,<2",
+    "pandas>=2,<4",
+    "scikit-learn>=1.6,<2",
+    "networkx>=3",
+    "python-docx>=1.1,<2",
+    "google-genai>=2.30.1",
+]
+
+[project.optional-dependencies]
+english-events = ["spacy>=3.8,<4"]
+
+[project.scripts]
+narrativeiq = "main:main"
+narrativeiq-ui = "interface.launch:main"
+
+[tool.setuptools]
+py-modules = ["app", "main", "narrativeiq"]
+packages = [
+    "interface", "core", "engine",
+    "scripts", "scripts.setup", "scripts.catalogue", "scripts.benchmarks",
+    "scripts.studies", "scripts.verification",
+]
+include-package-data = false
+
+[tool.setuptools.package-data]
+core = ["story_cases.json"]
+"scripts.catalogue" = ["archive_titles.json"]
+interface = ["mark.svg"]
