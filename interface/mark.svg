@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="title">
+  <title id="title">NarrativeIQ</title>
+  <rect width="64" height="64" rx="17" fill="#105847"/>
+  <path fill="#83E2BA" d="M13 51V17l10-4v34z"/>
+  <path fill="#329C7C" d="M13 17l10-4v21z"/>
+  <path fill="#83E2BA" d="M41 51V27l10-4v24z"/>
+  <path fill="#329C7C" d="M41 51V30l10 17z"/>
+  <path fill="#FFFEF5" d="M13 17l10-4 28 34-10 4z"/>
+  <path fill="#FFD275" d="M46 7c1 5.5 2.5 7 8 8-5.5 1-7 2.5-8 8-1-5.5-2.5-7-8-8 5.5-1 7-2.5 8-8Z"/>
+</svg>
