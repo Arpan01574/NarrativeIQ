@@ -1,0 +1,137 @@
+{
+  "description": "Synthetic controls authored after version 8 ranking was chosen. Each family pairs a retelling with a different plot. Development examples without reader or editor judgments.",
+  "references": {
+    "R1": {
+      "language": "English",
+      "text": "A mechanic poses as a passenger to prove the bus brakes are unsafe. Her boss fires the driver who helps her. She gives up her promotion to testify and gets him reinstated."
+    },
+    "R2": {
+      "language": "English",
+      "text": "A musician mails an unsigned melody to her rival before the final. He plays it as his own and wins. She produces a dated recording and asks the jury for a duet instead of his disqualification."
+    },
+    "R3": {
+      "language": "English",
+      "text": "Two sisters hide their father's eviction letter from each other. Each auctions a treasured possession to pay the rent. The duplicate payment exposes the secret and they use the refund to reopen his shop."
+    },
+    "R4": {
+      "language": "English",
+      "text": "An apprentice reverses two labels to keep a dangerous drug off a truck. A nurse takes the blame for the delay. When the inspector arrives, the apprentice confesses and the nurse wins an apology."
+    },
+    "R5": {
+      "language": "Hindi",
+      "text": "बाढ़ के दिन नाविक अपना टिकट एक अजनबी को दे देता है। पीछे छूटकर उसे पता चलता है कि बाँध का फाटक बंद है। वह उसे खोलकर उसी नाव को डूबने से बचाता है।"
+    },
+    "R6": {
+      "language": "Hindi",
+      "text": "एक दुकानदार अपना कर्ज छिपाने के लिए बेटी के नाम से चिट्ठियाँ लिखता है। डाकिया लिखावट पहचान लेता है। उसे पकड़वाने की जगह डाकिया पहली चिट्ठी बेटी तक पहुँचाता है और बेटी घर लौट आती है।"
+    },
+    "R7": {
+      "language": "Hindi",
+      "text": "कप्तान फाइनल से पहले चोट लगने का नाटक करती है ताकि नई खिलाड़ी को मौका मिले। कोच उसे टीम से निकाल देता है। जीत के बाद नई खिलाड़ी सबके सामने सच बताकर ट्रॉफी उसे सौंपती है।"
+    },
+    "R8": {
+      "language": "Hindi",
+      "text": "एक कुम्हार मेले में अपना टूटा घड़ा छिपा देता है। शागिर्द उसी दरार में रंग भरकर घड़े को प्रतियोगिता में रख देता है। इनाम मिलता है तो कुम्हार मंच पर शागिर्द को अपना गुरु कहता है।"
+    }
+  },
+  "queries": {
+    "Q1": {
+      "language": "Marathi",
+      "text": "जहाजाच्या इंजिनात दोष आहे हे सिद्ध करायला एक अभियंता पर्यटक बनून चढतो. त्याला मदत करणाऱ्या खलाशाची नोकरी जाते. बढती नाकारून तो चौकशीत साक्ष देतो आणि खलाशाला पुन्हा काम मिळते.",
+      "is_retelling": true
+    },
+    "Q2": {
+      "language": "Hinglish",
+      "text": "Bus ke brakes fail hue toh malik ne driver ko nikaal diya. Mechanic ko workshop ki chabiyan mili. Usne purani bus bech kar driver ke saath naya garage khol liya.",
+      "is_retelling": false
+    },
+    "Q3": {
+      "language": "Hinglish",
+      "text": "Final se pehle singer ne bina naam ke apne competitor ko ek dhun bheji. Usne use apna gaana bata kar trophy jeet li. Purana audio proof dikha kar singer ne use bahar karne ki jagah saath gaane ka mauka maanga.",
+      "is_retelling": true
+    },
+    "Q4": {
+      "language": "Marathi",
+      "text": "गायिकेने अंतिम फेरीत प्रतिस्पर्ध्याचे जुने गाणे गायले. परीक्षकांनी दोघांना बरोबरीचे गुण दिले. बक्षीस वाटून त्यांनी संगीत शाळेसाठी नवा वर्ग बांधला.",
+      "is_retelling": false
+    },
+    "Q5": {
+      "language": "Hindi",
+      "text": "दो भाइयों ने घर खाली करने का नोटिस एक दूसरे से छुपाया। किराया जुटाने को दोनों ने अलग अलग अपनी सबसे प्यारी चीज बेच दी। दो बार पैसे पहुँचने से भेद खुला और लौटी हुई रकम से माँ का ढाबा फिर खुल गया।",
+      "is_retelling": true
+    },
+    "Q6": {
+      "language": "English",
+      "text": "Two brothers find an eviction letter behind their father's counter. They sell the shop at auction. With the proceeds they buy their landlord's building and cancel the eviction.",
+      "is_retelling": false
+    },
+    "Q7": {
+      "language": "Marathi",
+      "text": "विषारी डबा वितरणासाठी जाऊ नये म्हणून शिकाऊ कामगार दोन चिठ्ठ्या बदलतो. उशिराची जबाबदारी पर्यवेक्षक घेते. तपास अधिकारी आल्यावर शिकाऊ कामगार कबुली देतो आणि कंपनी तिची माफी मागते.",
+      "is_retelling": true
+    },
+    "Q8": {
+      "language": "Hindi",
+      "text": "अस्पताल की नर्स को दवा की दो शीशियों पर एक जैसा लेबल मिला। उसने ट्रक रुकवाकर जाँच कराई। दोनों दवाएँ सुरक्षित निकलीं और अगले दिन से बारकोड लगने लगे।",
+      "is_retelling": false
+    },
+    "Q9": {
+      "language": "English",
+      "text": "A traveller gives a stranger the last seat on an evacuation ferry. Stranded on shore, she notices the floodgate is jammed. She frees it just in time to save the departing vessel.",
+      "is_retelling": true
+    },
+    "Q10": {
+      "language": "Marathi",
+      "text": "पुरात अडकलेल्या मुलांना नाविकाने होडीत बसवले. धरणाचे फाटक उघडताच होडी वाहून गेली. गावकऱ्यांनी दोर टाकून मुलांना बाहेर काढले.",
+      "is_retelling": false
+    },
+    "Q11": {
+      "language": "Hinglish",
+      "text": "Karz ka raaz chhupane ko maa ne bete ke naam se khat likhe. Postman ne handwriting pehchaan li. Police bulane ke bajay usne pehla khat asli bete tak pahunchaya aur beta ghar laut aaya.",
+      "is_retelling": true
+    },
+    "Q12": {
+      "language": "English",
+      "text": "A postman recognizes a missing girl's handwriting on a debt notice. He takes it to the police. The shopkeeper is arrested and his daughter is sent to live with her aunt.",
+      "is_retelling": false
+    },
+    "Q13": {
+      "language": "English",
+      "text": "The lead dancer pretends to sprain an ankle so the understudy can perform. The director dismisses him. After winning, the substitute explains the ruse on stage and hands him the award.",
+      "is_retelling": true
+    },
+    "Q14": {
+      "language": "Hinglish",
+      "text": "Captain final match mein injured ho gayi. Coach ne substitute bheja jisne winning goal maara. Trophy milne ke baad captain retire hokar junior team ki coach ban gayi.",
+      "is_retelling": false
+    },
+    "Q15": {
+      "language": "Hinglish",
+      "text": "Exhibition mein painter ne phata hua canvas chhupa diya. Uski student ne usi tear ko design bana kar painting contest mein rakh di. Prize milte hi artist ne sabke saamne use apna teacher kaha.",
+      "is_retelling": true
+    },
+    "Q16": {
+      "language": "Hindi",
+      "text": "मेले में शागिर्द से गुरु का घड़ा टूट गया। वह इनाम की उम्मीद छोड़कर पूरी रात नया घड़ा बनाता रहा। सुबह कुम्हार ने दोनों घड़े घर के आँगन में रख दिए।",
+      "is_retelling": false
+    }
+  },
+  "designated_pairs": {
+    "Q1": "R1",
+    "Q2": "R1",
+    "Q3": "R2",
+    "Q4": "R2",
+    "Q5": "R3",
+    "Q6": "R3",
+    "Q7": "R4",
+    "Q8": "R4",
+    "Q9": "R5",
+    "Q10": "R5",
+    "Q11": "R6",
+    "Q12": "R6",
+    "Q13": "R7",
+    "Q14": "R7",
+    "Q15": "R8",
+    "Q16": "R8"
+  }
+}

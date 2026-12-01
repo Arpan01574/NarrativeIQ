@@ -1,0 +1,22 @@
+{
+  "en": {
+    "opening": "Iris felt fear. The deadline was near. Who took the letter?",
+    "payoff": "Lina took the letter. Iris felt relief.",
+    "quiet": "A letter rested on the desk. Iris was not afraid."
+  },
+  "hi": {
+    "opening": "रीमा को डर लगा। खतरा बढ़ा। किसने पत्र लिया?",
+    "payoff": "सीमा ने पत्र लिया। रीमा को राहत मिली।",
+    "quiet": "मेज पर एक पत्र था। रीमा को डर नहीं लगा।"
+  },
+  "mr": {
+    "opening": "मीराला भीती वाटली. धोका वाढला. कोणी पत्र घेतले?",
+    "payoff": "सीमाने पत्र घेतले. मीराला दिलासा मिळाला.",
+    "quiet": "मेजावर पत्र होते. मीराला भीती नव्हती."
+  },
+  "mixed": {
+    "opening": "Ira ko darr laga. Khatra badh gaya. Kisne letter liya?",
+    "payoff": "Rina ne letter liya. Ira ko rahat mili.",
+    "quiet": "Desk par ek letter tha. Ira ko darr nahi laga."
+  }
+}

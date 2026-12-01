@@ -1,0 +1,186 @@
+{
+  "version": "v1",
+  "created": "2026-11-29",
+  "purpose": "Ground-truth plot stage annotation for validating classify_plot_stage() (I3-I9). One fully annotated story with ground-truth stage labels per event. Annotated by NarrativeIQ agent run 5.",
+  "annotation_guide": {
+    "stage_types": ["exposition", "inciting_incident", "rising_action", "major_revelation", "climax", "falling_action", "resolution"],
+    "acceptance": "Each of the 7 stage types fires at least once AND >= 70% of annotated events get the correct stage label",
+    "note": "Until this gate passes, do NOT present classify_plot_stage() output as confirmed editorial evidence."
+  },
+  "story": {
+    "id": "STAGE-ANNOT-01",
+    "title": "The Last Witness",
+    "language": "en",
+    "total_passages": 14,
+    "annotated_events": [
+      {
+        "passage_index": 0,
+        "position": 0.05,
+        "text": "Meera arrived in the village with two suitcases and a rented car. The house had been empty for three years.",
+        "event_type": "arrival",
+        "source_text": "Meera arrived in the village",
+        "polarity": "positive",
+        "status": "asserted",
+        "annotated_stage": "exposition",
+        "rationale": "Opening passage, arrival cue, early 5% position — standard exposition."
+      },
+      {
+        "passage_index": 1,
+        "position": 0.10,
+        "text": "The village constable told her a man had been found dead in the well three days before her arrival. He handed her a note with her name on it.",
+        "event_type": "discovery",
+        "source_text": "a man had been found dead in the well",
+        "polarity": "negative",
+        "status": "asserted",
+        "annotated_stage": "inciting_incident",
+        "rationale": "Discovery cue in first 30%, launches the investigation plot."
+      },
+      {
+        "passage_index": 2,
+        "position": 0.20,
+        "text": "Meera threatened to call the district magistrate if the constable did not show her the report.",
+        "event_type": "threat",
+        "source_text": "Meera threatened to call the district magistrate",
+        "polarity": "positive",
+        "status": "asserted",
+        "annotated_stage": "rising_action",
+        "rationale": "Threat cue in 20-70% range — protagonist pushes back against obstruction."
+      },
+      {
+        "passage_index": 3,
+        "position": 0.28,
+        "text": "The constable's report was incomplete. Meera confronted him with the gap.",
+        "event_type": "confrontation",
+        "source_text": "Meera confronted him with the gap",
+        "polarity": "positive",
+        "status": "asserted",
+        "annotated_stage": "rising_action",
+        "rationale": "Confrontation cue at 28% — stakes rising."
+      },
+      {
+        "passage_index": 4,
+        "position": 0.35,
+        "text": "An unknown caller told Meera to leave the village or her niece would suffer.",
+        "event_type": "threat",
+        "source_text": "told Meera to leave the village or her niece would suffer",
+        "polarity": "negative",
+        "status": "asserted",
+        "annotated_stage": "rising_action",
+        "rationale": "Threat cue at 35% — escalating danger."
+      },
+      {
+        "passage_index": 5,
+        "position": 0.42,
+        "text": "Meera discovered that the dead man had been pursuing a former zamindar's land records.",
+        "event_type": "discovery",
+        "source_text": "Meera discovered that the dead man had been pursuing",
+        "polarity": "positive",
+        "status": "asserted",
+        "annotated_stage": "rising_action",
+        "rationale": "Discovery in 20-70% range, adds to rising complexity."
+      },
+      {
+        "passage_index": 6,
+        "position": 0.50,
+        "text": "The constable admitted he had been paid to suppress the report. He named his employer.",
+        "event_type": "revelation",
+        "source_text": "The constable admitted he had been paid",
+        "polarity": "negative",
+        "status": "asserted",
+        "annotated_stage": "major_revelation",
+        "rationale": "Revelation cue — identity of corruption exposed. Highest-priority stage."
+      },
+      {
+        "passage_index": 7,
+        "position": 0.58,
+        "text": "Meera was betrayed by her own contact in the district office, who had warned the employer.",
+        "event_type": "betrayal",
+        "source_text": "Meera was betrayed by her own contact",
+        "polarity": "negative",
+        "status": "asserted",
+        "annotated_stage": "rising_action",
+        "rationale": "Betrayal in 20-70% range — increasing personal cost."
+      },
+      {
+        "passage_index": 8,
+        "position": 0.68,
+        "text": "Meera confronted the employer at his estate. He denied everything. She showed him the constable's signed statement.",
+        "event_type": "confrontation",
+        "source_text": "Meera confronted the employer at his estate",
+        "polarity": "positive",
+        "status": "asserted",
+        "annotated_stage": "climax",
+        "rationale": "Confrontation at 68% with high-tension evidence. The decisive showdown."
+      },
+      {
+        "passage_index": 9,
+        "position": 0.72,
+        "text": "The employer's son called the district magistrate. The employer was taken for questioning that evening.",
+        "event_type": "loss",
+        "source_text": "The employer was taken for questioning",
+        "polarity": "negative",
+        "status": "asserted",
+        "annotated_stage": "climax",
+        "rationale": "Loss for the antagonist at 72% — climax resolution moment."
+      },
+      {
+        "passage_index": 10,
+        "position": 0.78,
+        "text": "Meera surrendered the land records to the district archive. She signed her name as the delivering party.",
+        "event_type": "surrender",
+        "source_text": "Meera surrendered the land records",
+        "polarity": "positive",
+        "status": "asserted",
+        "annotated_stage": "falling_action",
+        "rationale": "Surrender cue after position 0.65 — post-climax action."
+      },
+      {
+        "passage_index": 11,
+        "position": 0.85,
+        "text": "The constable's family was compensated from the zamindar's estate. Meera attended the ceremony.",
+        "event_type": "reconciliation",
+        "source_text": "The constable's family was compensated",
+        "polarity": "positive",
+        "status": "asserted",
+        "annotated_stage": "falling_action",
+        "rationale": "Reconciliation in post-climax zone, before final 25%."
+      },
+      {
+        "passage_index": 12,
+        "position": 0.92,
+        "text": "Meera drove back to the city. The house sold the following week. She forwarded the keys to the new owners by post.",
+        "event_type": "achievement",
+        "source_text": "Meera drove back to the city. The house sold",
+        "polarity": "positive",
+        "status": "asserted",
+        "annotated_stage": "resolution",
+        "rationale": "Achievement in final 25% — closure."
+      },
+      {
+        "passage_index": 13,
+        "position": 0.98,
+        "text": "The district court published its finding. The dead man's name was added to the official record.",
+        "event_type": "reconciliation",
+        "source_text": "district court published its finding",
+        "polarity": "positive",
+        "status": "asserted",
+        "annotated_stage": "resolution",
+        "rationale": "Final reconciliation — justice served."
+      }
+    ],
+    "stage_coverage_expected": {
+      "exposition": 1,
+      "inciting_incident": 1,
+      "rising_action": 5,
+      "major_revelation": 1,
+      "climax": 2,
+      "falling_action": 2,
+      "resolution": 2
+    }
+  },
+  "how_to_validate": {
+    "command": "python -B -m scripts.verification.validate_heuristics --mode stages --annotation evaluation/fixtures/heuristic-validation/plot_stage_annotated.json",
+    "acceptance": "All 7 stage types fire at least once AND >= 70% of annotated events get the correct stage from classify_plot_stage()",
+    "note": "Until this gate passes, do NOT present plot stage labels as confirmed editorial evidence."
+  }
+}

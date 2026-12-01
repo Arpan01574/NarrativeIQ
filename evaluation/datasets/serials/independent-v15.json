@@ -1,0 +1,90 @@
+[
+  {
+    "name": "lost score",
+    "language": "en",
+    "to": "hi",
+    "format": "Screenplay",
+    "source": "A violinist finds a lullaby stitched inside her bow case.|Her conductor orders her to play it as his composition.|She recognizes the melody her missing sister used to whistle.|She broadcasts only the first half from the concert hall.|A prison choir calls in with the missing bars.|She trades her solo for permission to visit the jail.|The sisters finish the song on opposite sides of the glass.",
+    "parallel": "A cellist discovers sheet music sewn into the lining of a case.|The orchestra leader claims authorship and demands a performance.|The tune belongs to the younger sibling she has been searching for.|During a live recital she stops midway through the song.|Inmates telephone the station and sing the rest.|She surrenders a starring role for a visitor pass to the detention centre.|Two sisters complete their duet through the partition.",
+    "cross": "कलाकार को वायलिन के खोल की सिलाई में एक लोरी मिली।|संगीत निर्देशक ने कहा कि इसे मेरी रचना बताकर बजाओ।|धुन तो उसकी लापता बहन सीटी पर बजाती थी।|सीधे प्रसारण में उसने आधी लोरी बजाकर रोक दी।|जेल के गायन दल ने फोन पर बाकी सुर गाए।|कैदियों से मिलने की अनुमति के लिए उसने अपना एकल कार्यक्रम छोड़ दिया।|शीशे के आर पार दोनों बहनों ने लोरी पूरी की।",
+    "negative": "A violinist inherits a cracked bow from her sister.|The orchestra has no money for repairs.|She sells seats at an open rehearsal.|An audience member films the conductor insulting a pupil.|The sponsors demand a public apology.|The conductor resigns before the concert.|A pupil conducts the lullaby to a full house.",
+    "ending": "A critic buys the rights to the unfinished piece.|She shreds the score in public.|The orchestra begins a year of improvised concerts."
+  },
+  {
+    "name": "roof shadow",
+    "language": "en",
+    "to": "mr",
+    "format": "Prose",
+    "source": "A rooftop beekeeper sees his hives die at noon.|He blames a neighbour who sprays the roses.|He paints a white square beside each colony.|The squares scorch in the shape of a tower logo.|His daughter traces the glare to her own mirrored billboard.|She gives up her first ad contract and covers the glass.|Fresh bees land on the darkened panels.",
+    "parallel": "A teenager keeping bees on a terrace loses each swarm at midday.|He accuses the gardener next door of poisoning the flowers.|He marks pale test patches alongside the wooden hives.|A corporate emblem burns into every patch.|The reflection comes from an advertising mirror installed by his mother.|She cancels the campaign and drapes cloth over the sign.|A new swarm settles in its shade.",
+    "cross": "दुपारी गच्चीवरच्या मधमाशा मरू लागल्या।|माळ्याने गुलाबावर मारलेल्या औषधाला त्याने दोष दिला।|प्रत्येक पेटीजवळ त्याने पांढरा चौकोन रंगवला।|चौकोनावर उंच इमारतीचे चिन्ह जळून उमटले।|मुलीला स्वतःच्या जाहिरातीच्या आरशातून येणारी चमक दिसली।|तिने पहिला करार मोडून काच झाकली।|सावलीत पुन्हा मधमाशा उतरल्या।",
+    "negative": "A tower gardener finds a hive on the rooftop.|His daughter wants to sell honey to the neighbours.|An inspector forbids food sales without a licence.|The residents vote to open a flower garden.|The gardener teaches children to grow roses.|A storm tears out the new beds.|Everyone replants on sheltered balconies.",
+    "ending": "The gardener admits he planted the mark as a joke.|A doctor discovers a parasite in the queen.|The family moves into breeding resistant insects."
+  },
+  {
+    "name": "clay vote",
+    "language": "hi",
+    "to": "mixed",
+    "format": "Dialogue or Transcript",
+    "source": "कुम्हारिन को हर घड़े में एक काला कंकड़ मिला।|मुखिया ने इसे बच्चों की शरारत बताया।|उसने रात में खाली घड़े चौपाल पर रखे।|घूँघट वाली औरतों ने उनमें चुपचाप पत्थर डाले।|यह तो बंद कुएँ को खोलने का गुप्त मतदान था।|उसने पंचायत के सामने अपना सबसे महँगा घड़ा तोड़ा।|मत गिनकर चौकीदार ने कुएँ का ताला खोल दिया।",
+    "parallel": "मिट्टी के बरतनों में कारीगर को काली गिट्टियाँ मिलीं।|सरपंच ने कहा कि लड़के खेल रहे होंगे।|अँधेरे में उसने गाँव के बीच नए मटके छोड़े।|चेहरा ढके महिलाएँ आकर उनमें रोड़े डाल गईं।|पानी के बंद स्रोत पर यह छिपा हुआ चुनाव था।|उसने सभा में अपना सबसे कीमती मटका फोड़ दिया।|गिनती के बाद पहरेदार ने कुएँ की जंजीर हटा दी।",
+    "cross": "Potter ko har matke mein black patthar mila.|Pradhan bola bachchon ka prank hai.|Raat ko usne chowk mein khaali pots rakhe.|Parda karke aayi women ne andar kankar daale.|Band kuan kholne ke liye secret voting chal rahi thi.|Sabha mein usne sabse costly ghada toda.|Votes gin ke guard ne well ka lock khola.",
+    "negative": "कुम्हारिन ने कुएँ के लिए बड़े घड़े बनाए।|मुखिया ने कीमत देने से इनकार किया।|बच्चे घड़ों पर रंग लगाने लगे।|बारिश से सारे रंग बह गए।|एक महिला ने पत्थर पीसकर रंग बनाया।|गाँव ने रंगीन घड़ों का मेला लगाया।|कमाई से कुम्हारिन ने नई भट्ठी खरीदी।",
+    "ending": "रोड़ों पर पुराने मकानों के नंबर लिखे थे।|कारीगर ने बाढ़ में खोए घरों का नक्शा बनाया।|बस्ती को नदी के पार जमीन मिली।"
+  },
+  {
+    "name": "midnight bell",
+    "language": "hi",
+    "to": "en",
+    "format": "Audio Script",
+    "source": "आधी रात को बंद स्कूल की घंटी बजी।|मास्टर पर चोरी का शक हुआ।|उसने घंटी की रस्सी पर मेहंदी लगा दी।|सुबह दूधवाले की हथेली लाल थी।|वह बहरी बच्ची को फर्श की कंपन से समय सिखाता था।|मास्टर ने शिकायत वापस लेकर अपनी घड़ी बेच दी।|बच्ची ने नई कंपन वाली घड़ी पहनकर पहली बस पकड़ी।",
+    "parallel": "रात बारह बजे खाली विद्यालय में घंटा सुनाई दिया।|सबने शिक्षक को चोर समझा।|उसने डोरी को लाल रंग से पोत दिया।|दूध बाँटने वाले के हाथ पर वही निशान था।|वह सुन नहीं सकने वाली लड़की को जमीन की थरथराहट से वक्त समझाता था।|अध्यापक ने मुकदमा हटाया और अपनी कलाई घड़ी बेच दी।|कंपन देने वाली घड़ी की मदद से लड़की सुबह की बस तक पहुँच गई।",
+    "cross": "The shuttered school bell rang at midnight.|The teacher became a theft suspect.|He smeared dye on the bell rope.|At dawn the milk vendor had a red palm.|He used floor vibrations to teach a deaf child to tell time.|The teacher withdrew the complaint and sold his watch.|A vibrating wristwatch helped the child catch the first bus.",
+    "negative": "स्कूल की घंटी परीक्षा के बीच टूट गई।|मास्टर ने दूधवाले की साइकिल उधार ली।|एक बच्ची ने साइकिल की घंटी बजाई।|बस का ड्राइवर गलती से रुक गया।|बच्चे परीक्षा छोड़कर बस में चढ़ गए।|शिक्षक ने रास्ते में ही सवाल पूछे।|विद्यालय में पहली चलती कक्षा को मंजूरी मिली।",
+    "ending": "दूधवाले ने चोरी कबूल कर ली।|पुलिस ने छत से ताँबे के तार निकाले।|विद्यालय को बीमे की रकम मिल गई।"
+  },
+  {
+    "name": "last stamp",
+    "language": "mr",
+    "to": "hi",
+    "format": "Mixed Script",
+    "source": "पोस्टमनला स्वतःच्या नावे कोरे पत्र आले।|तिकिटावर वडिलांच्या बंद कारखान्याचा शिक्का होता।|त्याने लिफाफा वाफेवर धरला।|कागदावर कामगारांच्या अंगठ्यांचे ठसे दिसले।|वडिलांनी पेन्शनचे अर्ज लपवले होते।|घर विकून त्याने थकबाकी भरली।|कामगारांनी त्याला पहिली पावती टपालाने पाठवली।",
+    "parallel": "टपाल कर्मचाऱ्याला रिकामी चिठ्ठी मिळाली।|पाकिटावर बाबांच्या जुन्या गिरणीची मोहोर होती।|त्याने पत्र गरम पाण्याच्या वाफेत उघडले।|मजुरांच्या बोटांचे निशाण उमटले।|बाबांनी निवृत्तिवेतनाची कागदपत्रे दडवली होती।|त्याने राहते घर विकले आणि सर्व देणी फेडली।|मजुरांनी पहिली रसिद त्यालाच पोस्ट केली।",
+    "cross": "डाकिए को अपने नाम खाली चिट्ठी मिली।|टिकट पर पिता की बंद मिल की मुहर थी।|उसने लिफाफे को भाप दिखाई।|मजदूरों के अंगूठों के निशान उभर आए।|पिता ने पेंशन की अर्जियाँ छिपाई थीं।|उसने घर बेचकर बकाया चुकाया।|मजदूरों ने पहली रसीद उसे डाक से भेजी।",
+    "negative": "पोस्टमनने गिरणीच्या कामगारांना पत्रे वाटली।|वडिलांचे घर लिलावात निघाले।|मजुरांनी घरात वाचनालय सुरू केले।|गावातली मुले जुनी तिकिटे जमवू लागली।|एका तिकिटाला मोठी किंमत मिळाली।|मुलांनी छापखाना घेतला।|गावचे पहिले वर्तमानपत्र निघाले।",
+    "ending": "चित्रकाराने ठशांचे चित्र काढले।|संग्रहालयाने प्रदर्शन भरवले।|गिरणीत कलाशाळा सुरू झाली।"
+  },
+  {
+    "name": "cold stage",
+    "language": "mr",
+    "to": "en",
+    "format": "Screenplay",
+    "source": "नाटकात राजाचा मुकुट गायब झाला।|नटीने सफाईवाल्याची झडती थांबवली।|तिने रंगमंचावर पीठ पसरले।|पावलांचे ठसे बर्फाच्या पेटीपर्यंत गेले।|मुकुटात लपवलेले औषध थंड ठेवण्यासाठी मुलाने तो नेला होता।|नटीने स्वतःचा प्रयोग रद्द करून रुग्णवाहिका बोलावली।|मुलाची आई वाचली आणि तिने नवा मुकुट विणला।",
+    "parallel": "नाट्यगृहात राजाचा शिरपेच हरवला।|अभिनेत्रीने झाडूवाल्याची तपासणी रोखली।|तिने फळ्यांवर पांढरी भुकटी टाकली।|खुणा थेट थंड कपाटाजवळ गेल्या।|एका पोराने शिरपेचातील औषध गरम होऊ नये म्हणून तो उचलला।|तिने खेळ बंद केला आणि दवाखान्याची गाडी मागवली।|बरी झालेल्या आईने दुसरा शिरपेच बनवला।",
+    "cross": "The royal crown vanished during a play.|The actress stopped the search of a cleaner.|She scattered flour across the stage.|Footprints ended at a cooler.|A boy had taken the crown to chill medicine hidden inside it.|She cancelled the performance and called an ambulance.|His mother recovered and knitted a new crown.",
+    "negative": "अभिनेत्रीने राजाची भूमिका मागितली।|दिग्दर्शकाने जुना मुकुट दाखवला।|मुलाने रंगमंच साफ केला।|बर्फाच्या दृश्यात दिवे गेले।|प्रेक्षकांनी मोबाईलचा प्रकाश दिला।|नटीने अंधारात संवाद म्हटले।|नाटकाला पुरस्कार मिळाला।",
+    "ending": "कपाटात कराराची दुसरी प्रत मिळाली।|दिग्दर्शकाने खोटी सही कबूल केली।|कलाकारांनी नवी संस्था काढली।"
+  },
+  {
+    "name": "off air",
+    "language": "mixed",
+    "to": "mr",
+    "format": "Audio Script",
+    "source": "Radio jockey ko roz ek silent call aata hai.|Producer number block karne bolta hai.|Woh silence ko slow karke sunti hai.|Background mein teen train whistles milti hain.|Uska missing intern yard mein locked hai.|Woh paid ad rok kar guard ko signal deti hai.|Intern bahar aake apna first live show karta hai.",
+    "parallel": "FM host ka phone daily bajta hai par koi bolta nahi.|Boss caller ko ban karna chahta hai.|Host khaali recording half speed pe chalati hai.|Peechhe rail ki seeti teen baar bajti hai.|Gum hua trainee station ki shed mein phansa tha.|Sponsor break kaat ke woh chowkidar ko bulati hai.|Rescue ke baad trainee pehli baar mic sambhalta hai.",
+    "cross": "निवेदिकेला रोज एक मूक फोन आला।|निर्मात्याने नंबर बंद करायला सांगितले।|तिने ध्वनिमुद्रण कमी वेगाने ऐकले।|मागे रेल्वेच्या तीन शिट्या होत्या।|हरवलेला प्रशिक्षणार्थी रेल्वे आवारात कोंडला होता।|जाहिरात थांबवून तिने पहारेकऱ्याला इशारा केला।|सुटल्यावर त्याने पहिला थेट कार्यक्रम केला।",
+    "negative": "FM host train mein live show karti hai.|Ek intern station pe mic bhoolta hai.|Producer khud phone se gaana record karta hai.|Callers rail ki awaaz pe dance karte hain.|Guard unhe quiet coach se nikalta hai.|Sponsor open concert ke paise deta hai.|Station par naya radio booth khulta hai.",
+    "ending": "Host us sound ka remix banati hai.|Rail company copyright claim bhejti hai.|Court mein host apna channel bech deti hai."
+  },
+  {
+    "name": "green ticket",
+    "language": "mixed",
+    "to": "hi",
+    "format": "Prose",
+    "source": "Bus conductor ko har stop pe green ticket milta hai.|Driver fake pass ka fine maangta hai.|Conductor tickets ko window par chipkata hai.|Dhoop mein ek hidden map dikhta hai.|Map old age home se bhaage couple ka route hai.|Woh job risk karke bus ko registry office le jaata hai.|Dono shaadi karke usko witness banate hain.",
+    "parallel": "Har stand par collector ko hara coupon milta hai.|Bus ka pilot nakli slip ki penalty leta hai.|Woh saari slips sheeshe pe lagata hai.|Sunlight padte hi secret raasta ubharta hai.|Shelter se nikle do seniors isi raaste chale the.|Duty ki parwah chhod woh coach ko registrar tak modta hai.|Buzurg lovers use apni wedding ka gawah banate hain.",
+    "cross": "परिचालक को हर पड़ाव पर हरा टिकट मिला।|चालक ने नकली पास पर जुर्माना माँगा।|उसने टिकट खिड़की पर चिपकाए।|धूप में छिपा नक्शा दिखा।|वृद्धाश्रम से भागे जोड़े ने अपना रास्ता बनाया था।|नौकरी दाँव पर लगाकर वह बस को पंजीकरण कार्यालय ले गया।|बुजुर्गों ने शादी की और उसे गवाह बनाया।",
+    "negative": "Conductor ko bus mein do seniors milte hain.|Unka green pass expire ho gaya hai.|Woh khud unke tickets kharidta hai.|Driver stop par chai peeta hai.|Elderly couple bus mein sweater bechta hai.|Ek passenger bulk order deta hai.|Conductor winter uniform ka business kholta hai.",
+    "ending": "Map pe ek buried drum ka address hai.|Police usmein se stolen coins nikalti hai.|Reward se collector apni taxi kharidta hai."
+  }
+]

@@ -1,0 +1,382 @@
+[
+  {
+    "name": "The counterfeit bell",
+    "language": "en",
+    "format": "Screenplay",
+    "to": "hi",
+    "actions": [
+      "discovery",
+      "confrontation",
+      "threat",
+      "rejection",
+      "revelation",
+      "reconciliation"
+    ],
+    "source": "The abbey bell cracked at dawn.|Iona discovered brass beneath the silver.|She confronted the foundry owner.|He threatened to evict her father.|Iona refused his offer of silence.|She exposed the switch during evening prayers.|Her father forgave her beside the broken bell.",
+    "parallel": "The champion's medal split at dinner.|Seth found tin inside the gold shell.|He accused the mint director of fraud.|The director vowed to fire Seth's mother.|Seth turned down a bribe.|He showed both halves to the Olympic committee.|His mother made peace with him at the gates.",
+    "cross": "सुबह मंदिर का घंटा टूट गया।|राधा को चाँदी के अंदर पीतल मिला।|उसने कारीगर से जवाब माँगा।|उसने राधा के पिता को घर से निकालने की धमकी दी।|राधा ने चुप रहने से मना किया।|शाम की पूजा में उसने धोखा उजागर किया।|पिता ने उसे माफ कर दिया।",
+    "negative": "The abbey bell cracked at dawn.|Iona blamed the icy wind.|The foundry supplied a new silver bell.|A deaf child felt the tower shake.|His warning cleared the square.|The empty tower collapsed at noon.|The town planted an oak in its place.",
+    "ending": "Seth pocketed the money.|His mother reported the bribe.|Seth surrendered the medal and left alone."
+  },
+  {
+    "name": "The silent channel",
+    "language": "en",
+    "format": "Audio Script",
+    "to": "mr",
+    "actions": [
+      "arrival",
+      "discovery",
+      "protection",
+      "deception",
+      "confession",
+      "sacrifice"
+    ],
+    "source": "The research vessel stopped answering.|A diver arrived with a sealed black box.|Kira found her brother's distress call inside.|She hid his position to protect him from pirates.|Kira lied to the coastguard about the channel.|She confessed when the divers ran out of air.|She sacrificed her licence to lead the rescue.",
+    "parallel": "The avalanche silenced the survey team.|A courier brought a damaged tracker.|Vik heard his sister asking for help.|He concealed the coordinates from armed smugglers.|He gave the patrol a false route.|As oxygen ran low he admitted the deception.|He gave up his commission to guide rescuers.",
+    "cross": "जहाजाचा संपर्क तुटला.|पाणबुडा काळी पेटी घेऊन आला.|मीराला भावाचा मदतीचा संदेश सापडला.|समुद्री चाच्यांपासून भावाला वाचवायला तिने पत्ता लपवला.|ती तटरक्षकांशी खोटे बोलली.|हवा संपताच तिने चूक कबूल केली.|बचावासाठी तिने स्वतःचा परवाना सोडला.",
+    "negative": "The research vessel fell silent.|Kira heard bells through the static.|A diver recognized a submerged chapel.|Her brother photographed the flooded nave.|The team mapped a lost village.|The bells stopped as the tide turned.|Kira broadcast the recording at the village reunion.",
+    "ending": "Vik auctioned the coordinates.|The smugglers delivered a ransom demand.|His sister escaped through a ventilation tunnel."
+  },
+  {
+    "name": "The borrowed plot",
+    "language": "en",
+    "format": "Prose",
+    "to": "mixed",
+    "actions": [
+      "inheritance",
+      "rejection",
+      "threat",
+      "alliance",
+      "confrontation",
+      "achievement"
+    ],
+    "source": "The garden had survived three wars.|Luz inherited the only remaining orchard.|She refused an offer to pave it.|The buyer threatened to shut the irrigation gate.|Luz joined forces with the beekeepers.|They challenged the buyer at the land office.|They won permanent water rights.",
+    "parallel": "A dance school outlived the old quarter.|The last studio passed to Sol.|He declined to sell it for parking.|A builder promised to cut the power.|Sol enlisted the neighbouring theatre company.|Together they contested the cutoff before a judge.|They secured a permanent electricity connection.",
+    "cross": "Jung ke baad ek hi bagicha bacha.|Noor ko viraasat mein bagicha mila.|Noor ne parking ka offer thukra diya.|Buyer ne paani rokne ki dhamki di.|Noor ne honey farmers se haath milaya.|Sabne land office mein buyer ko challenge kiya.|Unhe paani ka haq mil gaya.",
+    "negative": "The orchard survived three wars.|Luz inherited trees that bore no fruit.|A buyer offered her imported seeds.|Beekeepers identified a rare blight.|Luz burned the infected branches.|The ash enriched a neighbouring vineyard.|The first fruit was a bunch of grapes.",
+    "ending": "Sol sold tickets for a last candlelit performance.|The building caught fire.|The dancers took their show on the road."
+  },
+  {
+    "name": "The unsigned apology",
+    "language": "en",
+    "format": "Dialogue or Transcript",
+    "to": "hi",
+    "actions": [
+      "confrontation",
+      "rejection",
+      "separation",
+      "return",
+      "confession",
+      "reconciliation"
+    ],
+    "source": "An unsigned apology turned up under my door.|I accused my twin of forging it.|She denied writing a single word.|We parted without finishing dinner.|She returned with our childhood diary.|I admitted the writing was mine.|We made peace over the forgotten entry.",
+    "parallel": "Someone left a love note in my locker.|I blamed my old roommate for the prank.|He rejected the charge.|We stopped sharing a room.|He came back carrying our school yearbook.|I recognized my own handwriting and owned up.|We laughed together at the younger me.",
+    "cross": "बिना नाम की माफी मेरे दरवाजे पर थी।|मैंने जुड़वाँ बहन पर जालसाजी का आरोप लगाया।|उसने लिखने से इनकार किया।|हम अलग हो गए।|वह बचपन की डायरी लेकर लौटी।|मैंने कबूल किया कि लिखावट मेरी थी।|पुरानी बात पर हमारी सुलह हुई।",
+    "negative": "Someone slipped a note under my door.|My twin saw the name of a missing neighbour.|We delivered it to her husband.|He recognized the address of a shelter.|A volunteer answered the phone.|Our neighbour arranged to meet us there.|She asked us to keep her location private.",
+    "ending": "I tore the yearbook apart.|One photograph revealed a hidden locker number.|We opened the locker and found the stolen exams."
+  },
+  {
+    "name": "Second watch",
+    "language": "en",
+    "format": "Mixed Script",
+    "to": "mr",
+    "actions": [
+      "discovery",
+      "command",
+      "rejection",
+      "protection",
+      "expulsion",
+      "return"
+    ],
+    "source": "A night nurse weighed an empty cot.|She discovered a newborn in the laundry cart.|The matron ordered her to stay silent.|Ruth refused to obey.|She protected the baby during a police raid.|The board dismissed Ruth from the ward.|She returned years later as the child's guardian.",
+    "parallel": "A ranger counted empty cages.|He spotted a cub beneath a fruit crate.|His boss told him to keep quiet.|Ali would not agree.|He sheltered the cub from hunters.|The reserve threw him out.|He came back with papers naming him keeper.",
+    "cross": "रात्रीचा पाळणा रिकामा होता.|नर्सला कपड्यांत बाळ सापडले.|प्रमुखाने तिला शांत राहण्याची आज्ञा दिली.|तिने नकार दिला.|धाडीत तिने बाळाला वाचवले.|मंडळाने तिला कामावरून काढले.|ती बाळाची पालक बनून परत आली.",
+    "negative": "A night nurse found an empty cot.|The laundry cart blocked the corridor.|A faulty wheel squealed on every turn.|The matron recognized a tune in the noise.|She followed it to a sleeping father.|His daughter was safe in his arms.|Ruth pulled up another chair.",
+    "ending": "Ali followed the hunters instead.|Their trail led to a corrupt border post.|He traded his badge for a smuggler's map."
+  },
+  {
+    "name": "बर्फ का किराया",
+    "language": "hi",
+    "format": "Screenplay",
+    "to": "mixed",
+    "actions": [
+      "threat",
+      "rejection",
+      "sacrifice",
+      "alliance",
+      "achievement",
+      "return"
+    ],
+    "source": "पहाड़ी स्कूल की छत बर्फ से दब गई।|ठेकेदार ने कमरा खाली कराने की धमकी दी।|नील ने बच्चों को भेजने से मना किया।|उसने किराए के लिए अपनी खिड़कियाँ बेच दीं।|गाँव के मिस्त्री उसके साथ जुड़ गए।|सबने मिलकर नई छत बना ली।|बच्चे अपनी कक्षा में लौट आए।",
+    "parallel": "बारिश में अखाड़े की दीवार गिरी।|मालिक ने पहलवानों को निकालने का डर दिखाया।|गुरु ने दल तोड़ने का प्रस्ताव ठुकराया।|किराया देने को उसने अपने पदक बेच दिए।|पुराने शिष्यों ने हाथ मिलाया।|दीवार खड़ी हो गई।|पहलवान फिर मैदान में उतरे।",
+    "cross": "School ki chhat baraf mein dab gayi.|Owner ne kamra khaali karne ki dhamki di.|Teacher ne bachchon ko bhejne se mana kiya.|Rent ke liye khidkiyan bech di.|Gaon ke carpenters saath aaye.|Milkar nayi roof bana li.|Bachche class mein laut aaye.",
+    "negative": "पहाड़ी स्कूल की छत बर्फ में धँसी।|मिस्त्री को दीवार में एक नक्शा मिला।|बच्चों ने नक्शे पर लाल निशान देखा।|शिक्षक उन्हें पुरानी सुरंग तक ले गया।|बर्फ के भीतर गर्म पानी था।|गाँव ने सोता साफ किया।|स्कूल में पहली बार नल चला।",
+    "ending": "गुरु ने खाली मैदान किराए पर दे दिया।|वहाँ सब्जी मंडी लगी।|पहलवानों ने दुकानें बाँट लीं।"
+  },
+  {
+    "name": "रुकी हुई धुन",
+    "language": "hi",
+    "format": "Audio Script",
+    "to": "en",
+    "actions": [
+      "discovery",
+      "confrontation",
+      "confession",
+      "rejection",
+      "sacrifice",
+      "reconciliation"
+    ],
+    "source": "रिकॉर्ड में गाना बीच में रुक गया।|अनु को बीच में माँ की आवाज मिली।|उसने पिता से उस आवाज का हिसाब माँगा।|पिता ने माँ की धुन चुराना कबूल किया।|अनु ने समारोह में गाने से इनकार किया।|उसने माँ के नाम के लिए अपना पुरस्कार छोड़ दिया।|माँ ने बेटी को माफ किया।",
+    "parallel": "फिल्म का आखिरी दृश्य कट गया।|राज को बहन की बनाई तस्वीर मिली।|उसने निर्देशक को घेरा।|निर्देशक ने चोरी मानी।|राज मंच पर नहीं गया।|बहन को श्रेय दिलाने के लिए उसने पदक त्यागा।|बहन ने उसे गले लगा लिया।",
+    "cross": "A song broke off on the record.|Nia recognized her mother's voice in the pause.|She confronted her father over the sound.|He confessed to stealing the tune.|Nia refused to perform at the awards.|She forfeited her prize to credit her mother.|Her mother forgave her.",
+    "negative": "रिकॉर्ड में धुन बीच में रुक गई।|अनु ने पुराने गायक को फोन किया।|गायक को आखिरी बोल याद नहीं थे।|पिता ने शहर में प्रतियोगिता रखी।|एक बच्चे ने नया अंत गाया।|अनु ने उसका गीत रिकॉर्ड किया।|गायक ने नई धुन पर नृत्य किया।",
+    "ending": "राज ने चोरी की कीमत माँगी।|निर्देशक ने फिल्म रोक दी।|बहन ने खुद अपनी फिल्म बनाई।"
+  },
+  {
+    "name": "नमक की सीमा",
+    "language": "hi",
+    "format": "Prose",
+    "to": "mr",
+    "actions": [
+      "arrival",
+      "betrayal",
+      "loss",
+      "pursuit",
+      "discovery",
+      "escape"
+    ],
+    "source": "रात को नमक के खेत सफेद चमकते थे।|एक मुसाफिर सीमा पर आया।|साथी ने उसे पहरेदार को बेच दिया।|मुसाफिर का पास छिन गया।|सिपाही उसके पीछे दौड़े।|उसे नमक में सूखा रास्ता मिला।|वह उसी राह भाग निकला।",
+    "parallel": "जंगल में जुगनू जगमगा रहे थे।|एक लड़की चौकी पर पहुँची।|गाइड ने पैसे लेकर उसका पता बता दिया।|उसका पहचान पत्र जब्त हुआ।|वनरक्षकों ने पीछा किया।|उसे पेड़ की खोखली जड़ दिखी।|जड़ के नीचे से वह बच निकली।",
+    "cross": "रात्री मिठागर चमकत होते.|प्रवासी सीमेवर आला.|सोबत्याने त्याला विकले.|त्याचा परवाना गेला.|सैनिकांनी पाठलाग केला.|मिठात कोरडी वाट सापडली.|तो त्याच वाटेने पळाला.",
+    "negative": "नमक के खेत सफेद थे।|मुसाफिर सीमा पर पहुँचा।|पहरेदार ने पानी माँगा।|उसने अपनी बोतल बाँट ली।|हवा में नमक का तूफान उठा।|दोनों ने चौकी के दरवाजे बाँध दिए।|सुबह साथ बैठकर चाय पी।",
+    "ending": "लड़की ने आवाज लगाकर पिता को बुलाया।|पिता ने सबके सामने अपना पद बताया।|गाइड को नौकरी मिली।"
+  },
+  {
+    "name": "गुमशुदा वोट",
+    "language": "hi",
+    "format": "Dialogue or Transcript",
+    "to": "mixed",
+    "actions": [
+      "discovery",
+      "threat",
+      "rejection",
+      "revelation",
+      "expulsion",
+      "achievement"
+    ],
+    "source": "मतपेटी मेरे कमरे में बंद थी।|मुझे ताले की दूसरी चाबी मिली।|सरपंच ने मुझे बदनाम करने की धमकी दी।|मैंने रिश्वत ठुकरा दी।|सभा में मैंने दोनों चाबियाँ दिखाईं।|लोगों ने सरपंच को निकाल दिया।|नया चुनाव निष्पक्ष हुआ।",
+    "parallel": "तिजोरी मेरी निगरानी में थी।|मुझे पासवर्ड की एक और प्रति दिखी।|अध्यक्ष ने मेरी नौकरी पर सवाल उठाया।|मैंने उसके पैसे नहीं लिए।|मैंने सबके सामने नकल दिखाई।|सदस्यों ने अध्यक्ष को हटा दिया।|बैंक का हिसाब सही निकला।",
+    "cross": "Agreement par mere sign ulte the.|Maine dost par ilzaam lagaya.|Usne mera hissa bech diya.|Meri key kho gayi.|Mirror mein asli stamp mila.|Maine owner ka naam reveal kiya.|Humne sulah ki.",
+    "negative": "मतपेटी मेरे कमरे में बंद थी।|दरवाजे पर दादी ने दस्तक दी।|उनका वोट छूट गया था।|सरपंच ने समय देखा।|दादी ने घड़ी की गलत सुई बताई।|लाइन फिर शुरू हुई।|दादी ने आखिरी वोट डाला।",
+    "ending": "मैंने पासवर्ड बदल दिया।|खाते से रकम गायब हो गई।|मुझे ही गिरफ्तार किया गया।"
+  },
+  {
+    "name": "उड़ती छतरी",
+    "language": "hi",
+    "format": "Mixed Script",
+    "to": "mixed",
+    "actions": [
+      "loss",
+      "arrival",
+      "plea",
+      "protection",
+      "confession",
+      "return"
+    ],
+    "source": "मंच पर लाल छतरी खुली।|छतरी के साथ हार खो गया।|एक बच्चा हार लेकर आया।|उसने अपनी माँ के लिए दया की भीख माँगी।|रानी ने माँ को सिपाहियों से बचाया।|बच्चे ने अपनी शरारत कबूल की।|रानी ने हार बच्चे को लौटा दिया।",
+    "parallel": "मेले में हरा गुब्बारा उड़ा।|दुकानदार की अंगूठी गायब हुई।|एक लड़की अंगूठी लाई।|उसने पिता को छोड़ने की विनती की।|सेठ ने पिता को भीड़ से निकाला।|लड़की ने मजाक मान लिया।|अंगूठी उसी को वापस मिली।",
+    "cross": "Stage par laal umbrella khula.|Necklace kho gaya.|Ek bachcha haar lekar aaya.|Usne maa ke liye daya maangi.|Queen ne maa ko guards se bachaya.|Bachche ne prank kabool kiya.|Queen ne necklace use wapas diya.",
+    "negative": "मंच पर लाल छतरी खुली।|हार हवा में उछला।|बाज उसे लेकर उड़ गया।|रानी ने पेड़ पर घोंसला देखा।|बच्चों ने चाँदी के तार बिछाए।|बाज ने हार छोड़ दिया।|रानी ने घोंसले को सुरक्षित रखा।",
+    "ending": "सेठ ने पिता से काम माँगा।|दोनों ने नई दुकान खोली।|लड़की मेले की मालकिन बनी।"
+  },
+  {
+    "name": "कुंपण",
+    "language": "mr",
+    "format": "Screenplay",
+    "to": "en",
+    "actions": [
+      "inheritance",
+      "confrontation",
+      "discovery",
+      "sacrifice",
+      "alliance",
+      "achievement"
+    ],
+    "source": "खाडीवर जुने कुंपण होते.|ओमला काकांचा किनारा वारशाने मिळाला.|त्याने नावाड्यांना अडवल्याचा आरोप केला.|त्याला कुंपणात अडकलेली कासवे सापडली.|त्याने कमाई सोडून कुंपण तोडले.|नावाडी त्याच्या मदतीला आले.|कासवांना समुद्राची वाट मिळाली.",
+    "parallel": "माळावर लोखंडी जाळी होती.|राधाला आजीचे शेत मिळाले.|तिने गुराख्यांना अतिक्रमणाचा जाब विचारला.|जाळीत हरणे तडफडताना दिसली.|तिने नफा सोडून जाळी काढली.|गुराख्यांनी हात दिला.|हरणे जंगलात पोहोचली.",
+    "cross": "A fence crossed the inlet.|Jay inherited his aunt's beach.|He accused boatmen of trespassing.|He discovered turtles tangled in the wire.|He sacrificed his income and cut the fence.|The boatmen joined him.|The turtles reached the sea.",
+    "negative": "खाडीवर जुने कुंपण होते.|ओमला काकांचा किनारा मिळाला.|त्याला कुंपणावर तारखेची खूण दिसली.|नावाड्यांनी भरतीचे गणित सांगितले.|त्या दिवशी समुद्र मागे गेला.|खडकावर कोरलेले देऊळ दिसले.|गावाने तिथे यात्रा भरवली.",
+    "ending": "राधाने शेत विकले.|खरेदीदाराने मैदान सपाट केले.|माळावर विमानतळ झाला."
+  },
+  {
+    "name": "दोन आवाज",
+    "language": "mr",
+    "format": "Audio Script",
+    "to": "hi",
+    "actions": [
+      "revelation",
+      "threat",
+      "flight",
+      "protection",
+      "confession",
+      "reconciliation"
+    ],
+    "source": "फोनवर एकच वाक्य दोनदा ऐकू आले.|रवीने जुळ्या भावाचे गुपित उघड केले.|सावकाराने दोघांना धमकी दिली.|भाऊ घरातून पळाला.|रवीने भावाला गोठ्यात लपवून वाचवले.|त्याने कर्ज स्वतः घेतल्याचे कबूल केले.|भावाने त्याला माफ केले.",
+    "parallel": "ध्वनिफितीत एकाच नावाची दोन माणसे होती.|लीनाने बहिणीची ओळख उघड केली.|मालकाने दोघींना घाबरवले.|बहीण शहर सोडून गेली.|लीनाने तिला मावशीकडे आसरा दिला.|चूक आपली होती असे लीनाने मान्य केले.|दोघींची पुन्हा मैत्री झाली.",
+    "cross": "फोन पर वही बात दो बार सुनाई दी।|अजय ने जुड़वाँ भाई का राज खोल दिया।|साहूकार ने दोनों को धमकी दी।|भाई घर से भाग गया।|अजय ने उसे तबेले में बचाया।|अजय ने अपना कर्ज कबूल किया।|भाई ने उसे माफ किया।",
+    "negative": "फोनवर एक वाक्य दोनदा आले.|रवीने तार तपासली.|भावाने शेजारचा फोन उचलला.|दोन्ही घरे एकाच तारेवर होती.|सावकाराचे बोलणे दोघांना ऐकू आले.|त्यांनी त्याचा सौदा ध्वनिमुद्रित केला.|गावाचा लिलाव थांबला.",
+    "ending": "लीनाने मालकाशी हातमिळवणी केली.|त्यांनी बहिणीचा पत्ता विकला.|बहीण कायमची गायब झाली."
+  },
+  {
+    "name": "उधार उजेड",
+    "language": "mr",
+    "format": "Prose",
+    "to": "mixed",
+    "actions": [
+      "arrival",
+      "command",
+      "rejection",
+      "expulsion",
+      "return",
+      "achievement"
+    ],
+    "source": "दुष्काळात गाव अंधारात होते.|सौर दिवे घेऊन सई आली.|पाटलांनी आधी वाडा उजळण्याची आज्ञा दिली.|सईने नकार दिला.|तिला गावातून बाहेर काढले.|ती फिरते दिवे घेऊन परत आली.|रस्त्यावरची शाळा चालू झाली.",
+    "parallel": "पावसात वस्तीची वीज गेली.|समीर बॅटरी घेऊन पोहोचला.|नगरसेवकाने स्वतःच्या घराला वीज मागितली.|समीर तयार झाला नाही.|त्याला हाकलले.|तो चार्ज केलेले कंदील घेऊन आला.|मुलांचा रात्रीचा वर्ग भरला.",
+    "cross": "Gaon mein andhera tha.|Rani solar lights lekar aayi.|Chief ne pehle apna ghar roshan karne ka order diya.|Rani ne mana kiya.|Use gaon se nikaal diya.|Woh portable lights ke saath lauti.|Sadak par school chal pada.",
+    "negative": "गावात वीज गेली.|सई सौर दिवे घेऊन आली.|ढगांमुळे दिवे पेटले नाहीत.|मुलांनी काजवे पकडले.|सईने त्यांना सोडले.|काजव्यांच्या मागे मुले जंगलात गेली.|तिथे त्यांना हरवलेली गाय सापडली.",
+    "ending": "समीरने बॅटरी तोडली.|त्याने धातू बाजारात विकला.|पैशातून त्याने शहराचे तिकीट घेतले."
+  },
+  {
+    "name": "उलटी सही",
+    "language": "mr",
+    "format": "Dialogue or Transcript",
+    "to": "hi",
+    "actions": [
+      "confrontation",
+      "betrayal",
+      "loss",
+      "discovery",
+      "revelation",
+      "reconciliation"
+    ],
+    "source": "करारावर माझी उलटी सही होती.|मी मित्राला जाब विचारला.|त्याने माझा हिस्सा परस्पर विकला.|माझी दुकानाची चावी गेली.|मला आरशात मूळ शिक्का दिसला.|मी खरी मालकी उघड केली.|आम्ही समझोता केला.",
+    "parallel": "पत्रावर माझे नाव उलटे होते.|मी भागीदारावर आरोप केला.|तिने गुपचूप जागा दिली.|माझी खोली हातची गेली.|काचेत मला खरा पुरावा दिसला.|मी सगळ्यांना मालकाचे नाव दाखवले.|आमचे भांडण मिटले.",
+    "cross": "करार पर मेरे दस्तखत उलटे थे।|मैंने दोस्त पर आरोप लगाया।|उसने मेरा हिस्सा बेच दिया।|मैं चाबी खो बैठा।|आईने में असली मुहर मिली।|मैंने मालिक का नाम उजागर किया।|हमने सुलह की।",
+    "negative": "करारावर माझी सही उलटी होती.|मित्राने डॉक्टरला बोलावले.|मला सारे शब्द उलटे दिसत होते.|डॉक्टरने माझा चष्मा काढला.|काचेला चिकटलेला कागद निघाला.|त्यावर एका खेळाचे आमंत्रण होते.|दोघेही खेळायला गेलो.",
+    "ending": "मी जुनी खोली विसरले.|रेल्वेत एका गायकाशी भेट झाली.|आम्ही फिरती मैफल सुरू केली."
+  },
+  {
+    "name": "पितळी घुंगरू",
+    "language": "mr",
+    "format": "Mixed Script",
+    "to": "en",
+    "actions": [
+      "discovery",
+      "plea",
+      "deception",
+      "threat",
+      "confession",
+      "surrender"
+    ],
+    "source": "देवळात रात्री घुंगरू वाजले.|गौरीला चोराच्या पायात वडिलांचे घुंगरू दिसले.|चोराने शांत राहण्याची विनंती केली.|गौरीने पहारेकऱ्याला खोटे सांगितले.|पुजाऱ्याने रक्षकाला धमकी दिली.|गौरीने आपली चूक कबूल केली.|चोर स्वतः शरण आला.",
+    "parallel": "रात्री शाळेची घंटा झाली.|अजयला मुलाच्या हातात आईचे घड्याळ दिसले.|मुलाने गुपित ठेवण्याची भीक मागितली.|अजयने शिपायाची दिशाभूल केली.|मुख्याध्यापकाने शिपायाला घाबरवले.|अजयने खरे सांगितले.|मुलगा स्वतः पोलिसांकडे गेला.",
+    "cross": "Anklets rang in the empty shrine.|Tia spotted her father's bells on a thief.|He begged her to stay quiet.|She lied to the watchman.|The priest threatened the watchman.|Tia confessed her lie.|The thief surrendered.",
+    "negative": "रात्री देवळात घुंगरू वाजले.|गौरीला जुन्या नर्तकीचा फोटो दिसला.|पुजाऱ्याने फोटोवरची धूळ पुसली.|ती तिची आजी होती.|गौरीने आजीची खोली उघडली.|खोलीत नृत्याचे धडे होते.|गौरीने पहिला धडा शिकवला.",
+    "ending": "अजयने मुलाकडून घड्याळ घेतले.|घड्याळात संदेश होता.|अजय आईला शोधायला गेला."
+  },
+  {
+    "name": "Paid witness",
+    "language": "mixed",
+    "format": "Screenplay",
+    "to": "mr",
+    "actions": [
+      "command",
+      "rejection",
+      "threat",
+      "protection",
+      "sacrifice",
+      "achievement"
+    ],
+    "source": "Court ke bahar chai thandi ho gayi.|Boss ne driver ko jhooth bolne ka order diya.|Driver ne mana kar diya.|Boss ne uski job ki dhamki di.|Driver ne gawah ko apni gaadi mein bachaya.|Usne gawahi dene ke liye naukri chhod di.|Gawah case jeet gaya.",
+    "parallel": "Station par coffee reh gayi.|Manager bola ki porter fake statement de.|Porter ne offer thukraya.|Manager ne badge chheenne ki baat ki.|Porter ne passenger ko safe room mein rakha.|Sach bolne ke liye usne resign kiya.|Passenger ko muawza mila.",
+    "cross": "न्यायालयाबाहेर चहा गार झाला.|मालकाने चालकाला खोटे बोलण्याचा आदेश दिला.|चालकाने नकार दिला.|मालकाने कामावरून काढण्याची धमकी दिली.|चालकाने साक्षीदाराला गाडीत वाचवले.|साक्ष देण्यासाठी त्याने नोकरी सोडली.|साक्षीदार खटला जिंकला.",
+    "negative": "Court ke bahar chai thandi thi.|Driver ko cup mein paper mila.|Witness ne paper par map banaya tha.|Boss ne gaadi start ki.|Map purane court tak gaya.|Building mein purani files mili.|Driver ne dada ka land record nikala.",
+    "ending": "Porter ne passenger se fare maanga.|Passenger bina ticket bhaag gaya.|Manager ne porter ko promotion diya."
+  },
+  {
+    "name": "Kiska mic",
+    "language": "mixed",
+    "format": "Audio Script",
+    "to": "en",
+    "actions": [
+      "discovery",
+      "confrontation",
+      "rejection",
+      "alliance",
+      "revelation",
+      "achievement"
+    ],
+    "source": "Podcast studio mein ek khali mic tha.|Ria ko edit mein apna joke mila.|Usne host ko challenge kiya.|Host ne credit dene se mana kiya.|Ria ne writers se haath milaya.|Writers ne asli recording dikha di.|Ria ko pehla byline mila.",
+    "parallel": "Comedy club mein ek seat khaali thi.|Jay ne poster par apni line dekhi.|Usne comedian se sawaal kiya.|Comedian ne naam lagana thukraya.|Jay ne backstage team ko saath liya.|Team ne original rehearsal dikha di.|Jay ko writing credit mil gaya.",
+    "cross": "A microphone stood idle in the studio.|Mae recognized her joke in the final cut.|She confronted the host.|He refused to credit her.|She recruited the writers.|They revealed the original recording.|Mae earned a writing credit.",
+    "negative": "Podcast studio mein ek khali mic tha.|Ria ko mic par kharoch dikhi.|Host ne purana concert yaad kiya.|Ria ne concert ka guest dhoonda.|Guest ne ek lori sunayi.|Baby ki hansi record hui.|Show bachchon ka favourite bana.",
+    "ending": "Jay ne line ka copyright bech diya.|Club do hisson mein bant gaya.|Comedy show kabhi release nahi hua."
+  },
+  {
+    "name": "Aakhri locker",
+    "language": "mixed",
+    "format": "Prose",
+    "to": "hi",
+    "actions": [
+      "arrival",
+      "inheritance",
+      "rejection",
+      "loss",
+      "discovery",
+      "return"
+    ],
+    "source": "Bank merge ho raha tha.|Neha locker ki key le kar aayi.|Papa ki viraasat mein ek khali box tha.|Usne box lene se mana kiya.|Locker ka haq kho gaya.|Usse key ke andar ek address mila.|Woh papa ke ghar laut aayi.",
+    "parallel": "Post office band hone wala tha.|Karan ek purana token laya.|Dadi ne khaali envelope chhoda tha.|Karan ne envelope thukra diya.|Uska claim cancel hua.|Token ke peeche ghar ka number dikha.|Karan dadi ki gali mein wapas aaya.",
+    "cross": "बैंक का विलय हो रहा था।|नेहा चाबी लेकर आई।|पिता की विरासत में खाली डिब्बा मिला।|नेहा ने लेने से इनकार किया।|लॉकर पर हक खो गया।|चाबी में पता मिला।|वह घर लौट आई।",
+    "negative": "Bank merge ho raha tha.|Neha locker ki key lekar aayi.|Cashier ne do lockers khole.|Dono mein ek jaise dolls the.|Neha ne twins ki photo nikali.|Cashier ne apni behen ko pehchana.|Dono ne reunion arrange kiya.",
+    "ending": "Karan ne token collector ko diya.|Collector ne use rare stamp dikhaya.|Karan stamp ki auction mein gaya."
+  },
+  {
+    "name": "Stunt double",
+    "language": "mixed",
+    "format": "Dialogue or Transcript",
+    "to": "mr",
+    "actions": [
+      "threat",
+      "flight",
+      "pursuit",
+      "protection",
+      "revelation",
+      "reconciliation"
+    ],
+    "source": "Set par meri duplicate khadi thi.|Director ne mujhe dhamki di.|Main studio se bhaagi.|Duplicate ne mera peecha kiya.|Usne mujhe traffic se bachaya.|Usne stunt ka sach bata diya.|Maine usko maaf kiya.",
+    "parallel": "Ring mein meri jagah naya boxer tha.|Coach ne mera career khatam karne ko kaha.|Main arena chhod gaya.|Boxer mere peeche dauda.|Usne mujhe truck se kheench liya.|Usne rigged fight ka raaz khola.|Maine usse sulah ki.",
+    "cross": "सेटवर माझी प्रतिरूप होती.|दिग्दर्शकाने धमकी दिली.|मी पळाले.|तिने पाठलाग केला.|तिने मला अपघातातून वाचवले.|तिने खेळाचा खरा प्रकार उघड केला.|मी तिला माफ केले.",
+    "negative": "Set par meri duplicate thi.|Director ne costume badla.|Duplicate ne dance shuru kiya.|Mera pair galat beat par gaya.|Music teacher ne tabla nikala.|Humne milkar naya step banaya.|Song ek take mein shoot hua.",
+    "ending": "Maine gate band kar diya.|Boxer ne contract phaad diya.|Mujhe coach ki kursi mili."
+  },
+  {
+    "name": "No return ticket",
+    "language": "mixed",
+    "format": "Mixed Script",
+    "to": "en",
+    "actions": [
+      "rejection",
+      "abduction",
+      "pursuit",
+      "escape",
+      "return",
+      "confrontation"
+    ],
+    "source": "Tour bus par mera naam nahi tha.|Guide ne mujhe chadhne se mana kiya.|Ek van ne guide ko kidnap kiya.|Maine van ka peecha kiya.|Guide khidki se bach nikla.|Hum dono bus par wapas aaye.|Maine driver par saazish ka ilzaam lagaya.",
+    "parallel": "Boat ki list se Ira gayab thi.|Captain ne entry thukra di.|Do log captain ko utha le gaye.|Ira unke peeche daudi.|Captain paani mein kood kar nikla.|Dono jetty par laut aaye.|Ira ne sailor ko zimmedar bataya.",
+    "cross": "My name was missing from the coach list.|The tour guide refused me a seat.|Men in a van abducted him.|I chased the van.|He escaped through a window.|We returned to the bus.|I accused the driver of arranging the attack.",
+    "negative": "Tour bus par mera naam nahi tha.|Guide ne booking date check ki.|Tour ek saal pehle tha.|Maine purana ticket ulta kiya.|Papa ka message likha tha.|Guide unka school friend nikla.|Hum papa ke gaon gaye.",
+    "ending": "Ira ne boat bech di.|Captain ne nayi ferry service kholi.|Dono ke beech fare war shuru hua."
+  }
+]

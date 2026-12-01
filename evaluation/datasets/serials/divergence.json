@@ -1,0 +1,38 @@
+{
+  "pivots": [
+    ["B was accused of theft. A demanded a recount.","B पर चोरी का आरोप लगा। A ने दोबारा गिनती मांगी।","Bवर चोरीचा आरोप झाला. Aने पुन्हा मोजायला सांगितलं.","B par theft ka ilzaam tha. A ne recount maanga."],
+    ["The accountant found the money under a loose tile.","मुंशी को पैसे टूटी टाइल के नीचे मिले।","कारकुनाला पैसे फरशीखाली सापडले.","Accountant ko loose tile ke neeche cash mila."],
+    ["B stayed in charge and hired A to guard the safe.","B ने अपनी कुर्सी रखी और A को पहरे पर लगाया।","Bने पद राखलं आणि Aला पहारा दिला.","B boss raha aur A ko security job di."],
+    ["The owner threatened to evict his mother. B agreed to sign.","माँ को निकालने की धमकी मिली। B राजी हुआ।","आईला घालवण्याची धमकी आली. Bने सही केली.","Maa ko nikalne ki threat aayi. B maan gaya."],
+    ["A took the promotion and sold the rooms.","A ने तरक्की ली और कमरे बेच दिए।","Aने बढती घेतली आणि खोल्या विकल्या.","A ne promotion lekar rooms bech diye."],
+    ["His mother used her savings to buy her own house.","माँ ने बचत से अपना घर खरीदा।","आईने बचतीतून घर घेतलं.","Maa ne savings se ghar liya."],
+    ["The account carried the name of A’s father.","खाते पर A के पिता का नाम था।","खात्यावर Aच्या वडिलांचं नाव होतं.","Account par A ke papa ka naam tha."],
+    ["A found a second man with the same name.","A को उसी नाम का दूसरा आदमी मिला।","Aला त्याच नावाचा दुसरा माणूस सापडला.","A ko same name wala aadmi mila."],
+    ["He collected his pay. Nobody owed a penny.","वह वेतन ले गया। उधार था ही नहीं।","त्याने पगार घेतला. देणं बाकी नव्हतं.","Woh pay lekar gaya. Koi debt nahi tha."],
+    ["B offered money for the accounts. A agreed.","B ने खाते मांगे। A मान गई।","Bने हिशेब मागितला. A तयार झाली.","B ne accounts maange. A maan gayi."],
+    ["A published the records instead and kept the fee.","A ने खाते प्रकाशित किए और फीस रखी।","Aने नोंदी प्रकाशित केल्या आणि पैसे ठेवले.","A ne records publish karke fees rakhi."],
+    ["B sued her and won the money back.","B मुकदमा जीतकर पैसे वापस लाया।","Bने दावा जिंकून पैसे मिळवले.","B ne case jeetkar paise wapas liye."],
+    ["B asked for work but A refused.","B ने काम मांगा पर A ने मना किया।","Bने काम मागितलं पण Aने नकार दिला.","B ne job maangi par A ne mana kiya."],
+    ["He formed a union and called a strike.","उसने संघ बनाकर हड़ताल बुलाई।","त्याने संघटना काढून संप केला.","Usne union banakar strike ki."],
+    ["The strike ended with a four day week.","चार दिन का हफ्ता तय हुआ।","चार दिवसांचा आठवडा ठरला.","Four day week final hua."],
+    ["A announced a reward. B brought a sealed bag.","A ने इनाम रखा। B थैली लाया।","Aने बक्षीस ठेवलं. B पिशवी घेऊन आला.","A ne reward rakha. B bag laya."],
+    ["The seals matched the bank report.","मुहर बैंक की रिपोर्ट से मिल गई।","शिक्के बँकेच्या नोंदीशी जुळले.","Seal bank report se match hui."],
+    ["B used the prize to open a small shop.","इनाम से B ने दुकान खोली।","बक्षिसातून Bने दुकान उघडलं.","B ne prize se shop kholi."],
+    ["A received the business. She made B her partner.","A को कारोबार मिला। B साझेदार बना।","Aला धंदा मिळाला. B भागीदार झाला.","A owner bani. B partner bana."],
+    ["Together they borrowed against the land.","दोनों ने जमीन पर कर्ज लिया।","दोघांनी जमीन गहाण ठेवली.","Dono ne land par loan liya."],
+    ["They paid every worker and closed the office forever.","सबको पैसे दिए और दफ्तर बंद किया।","पगार देऊन कार्यालय बंद केलं.","Salary dekar office band kiya."],
+    ["A heard a child crying on the phone.","A ने फोन पर रोती बच्ची सुनी।","Aला फोनवर रडणारी मुलगी ऐकू आली.","A ne call par bachchi ko rote suna."],
+    ["B led a search party to an abandoned warehouse.","B तलाश करते हुए गोदाम पहुंचा।","B शोध घेत गोदामात पोहोचला.","B search team ke saath godown pahuncha."],
+    ["The girl had locked herself in. B carried her home.","बच्ची ने खुद दरवाजा बंद किया था। B उसे घर लाया।","मुलीने स्वतः कडी लावली होती. B तिला घरी घेऊन आला.","Bachchi ne khud lock kiya tha. B use ghar laya."]
+  ],
+  "differences": [
+    "A recount clears the accused without a betrayal.",
+    "The promotion is taken and the mother buys a home.",
+    "A namesake is paid legitimately.",
+    "A civil dispute over the fee replaces a sting.",
+    "The refused shift leads to a strike.",
+    "The reward is real and finances a business.",
+    "Joint borrowing replaces a dispute over control.",
+    "An accidental lock-in is mistaken for abduction."
+  ]
+}

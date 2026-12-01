@@ -1,0 +1,59 @@
+{
+  "families": [
+    {
+      "id": "family-1",
+      "left": {
+        "language": "hx",
+        "folder": "family-1/left"
+      },
+      "right": {
+        "language": "hx",
+        "folder": "family-1/right"
+      }
+    },
+    {
+      "id": "family-2",
+      "left": {
+        "language": "hx",
+        "folder": "family-2/left"
+      },
+      "right": {
+        "language": "hx",
+        "folder": "family-2/right"
+      }
+    },
+    {
+      "id": "family-3",
+      "left": {
+        "language": "hx",
+        "folder": "family-3/left"
+      },
+      "right": {
+        "language": "hx",
+        "folder": "family-3/right"
+      }
+    },
+    {
+      "id": "family-4",
+      "left": {
+        "language": "mr",
+        "folder": "family-4/left"
+      },
+      "right": {
+        "language": "hx",
+        "folder": "family-4/right"
+      }
+    },
+    {
+      "id": "family-5",
+      "left": {
+        "language": "mr",
+        "folder": "family-5/left"
+      },
+      "right": {
+        "language": "hx",
+        "folder": "family-5/right"
+      }
+    }
+  ]
+}

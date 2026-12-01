@@ -1,0 +1,38 @@
+[
+  {
+    "id": "REC-01",
+    "evidence_type": "wording",
+    "draft_excerpt": "The opal ring rolled under the piano. They fell in love.",
+    "reference_title": "Copy",
+    "reference_excerpt": "The opal ring rolled under the piano. They fell in love.",
+    "suggestion_text": "The phrase 'opal ring rolled under the piano' appears verbatim in the reference work 'Copy'. Consider rephrasing this detail or replacing the object with something that serves a different narrative purpose in your story.",
+    "matched_phrase": "opal ring rolled under the piano",
+    "assessor": "",
+    "grade": "",
+    "rationale": ""
+  },
+  {
+    "id": "REC-02",
+    "evidence_type": "sequence",
+    "draft_excerpt": "Mira protected Ravi in the first episode. Later Mira betrayed Ravi.",
+    "reference_title": "Serial",
+    "reference_excerpt": "Tara protected Ravi. Tara betrayed Ravi.",
+    "suggestion_text": "Both works share the consecutive sequence protection → betrayal by the same participant. Consider changing the second action: instead of a betrayal after protection, the participant could face an external threat that forces a different choice, changing who the aggrieved party is.",
+    "event_sequence": ["protection", "betrayal"],
+    "assessor": "",
+    "grade": "",
+    "rationale": ""
+  },
+  {
+    "id": "REC-03",
+    "evidence_type": "insufficient",
+    "draft_excerpt": "They fell in love beside a bakery.",
+    "reference_title": "Trope",
+    "reference_excerpt": "They fell in love beside a bakery.",
+    "suggestion_text": null,
+    "insufficient_reason": "The shared element 'fell in love' is a common genre convention. No distinctive consecutive event sequence qualifies. No suggestion is offered.",
+    "assessor": "",
+    "grade": "",
+    "rationale": ""
+  }
+]

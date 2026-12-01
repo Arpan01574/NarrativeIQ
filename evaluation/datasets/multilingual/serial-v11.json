@@ -1,0 +1,1260 @@
+{
+  "basis": "authored three-beat comparison controls",
+  "selection": {
+    "source": "b27f5971ded3b7b4aca57919df36c60e7bd4c75dbd795cc9a18914028a78642a",
+    "max_development_fpr": 0.2,
+    "selected": "bge_m3",
+    "models": {
+      "wording": {
+        "rule": {
+          "signal": "similarity",
+          "threshold": 2.01
+        },
+        "calibration": {
+          "positives": 36,
+          "negatives": 36,
+          "retellings": {
+            "top1": 9,
+            "top3": 16,
+            "top5": 20
+          },
+          "same_topic": {
+            "top1": 18,
+            "top3": 18,
+            "top5": 21
+          },
+          "tp": 0,
+          "fp": 0,
+          "fn": 36,
+          "tn": 36,
+          "precision": null,
+          "recall": 0,
+          "false_positive_rate": 0,
+          "f1": 0
+        },
+        "sha256": "3e24c25787b1854a10bede3174cfe7285784d03cd95c2bb68dbacc294d4af321",
+        "collection": "word-counts-2048-v1",
+        "algorithm": "staged-narrative-v11"
+      },
+      "minilm": {
+        "rule": {
+          "signal": "ending",
+          "threshold": 0.15
+        },
+        "calibration": {
+          "positives": 36,
+          "negatives": 36,
+          "retellings": {
+            "top1": 22,
+            "top3": 30,
+            "top5": 36
+          },
+          "same_topic": {
+            "top1": 20,
+            "top3": 32,
+            "top5": 33
+          },
+          "tp": 13,
+          "fp": 6,
+          "fn": 23,
+          "tn": 30,
+          "precision": 0.6842105263157895,
+          "recall": 0.3611111111111111,
+          "false_positive_rate": 0.16666666666666666,
+          "f1": 0.4727272727272727
+        },
+        "sha256": "798a3a99cd42525dce1ad2575c79195a35cd354e51a68848f51b3b4c83f45cfa",
+        "collection": "multilingual_e8f8c211226b894fcb81acc59f3b34ba3efd5f42_passages_v1",
+        "algorithm": "staged-narrative-v11"
+      },
+      "bge_m3": {
+        "rule": {
+          "signal": "ending",
+          "threshold": 0.07
+        },
+        "calibration": {
+          "positives": 36,
+          "negatives": 36,
+          "retellings": {
+            "top1": 31,
+            "top3": 35,
+            "top5": 35
+          },
+          "same_topic": {
+            "top1": 26,
+            "top3": 33,
+            "top5": 34
+          },
+          "tp": 23,
+          "fp": 6,
+          "fn": 13,
+          "tn": 30,
+          "precision": 0.7931034482758621,
+          "recall": 0.6388888888888888,
+          "false_positive_rate": 0.16666666666666666,
+          "f1": 0.7076923076923077
+        },
+        "sha256": "225df8afc3cf93f9bb6387762f3e84c8feef7e2936537c1a51d41524455cf56d",
+        "collection": "bge_m3_5617a9f61b028005a4858fdac845db406aefb181_passages_v1",
+        "algorithm": "staged-narrative-v11"
+      }
+    }
+  },
+  "test": {
+    "wording": {
+      "sha256": "c0c97278c18f41baf89b3543c2175b53690878cbe2e801876318779606d76d7b",
+      "current": {
+        "positives": 36,
+        "negatives": 36,
+        "retellings": {
+          "top1": 14,
+          "top3": 20,
+          "top5": 21
+        },
+        "same_topic": {
+          "top1": 17,
+          "top3": 20,
+          "top5": 23
+        },
+        "tp": 0,
+        "fp": 0,
+        "fn": 36,
+        "tn": 36,
+        "precision": null,
+        "recall": 0,
+        "false_positive_rate": 0,
+        "f1": 0
+      },
+      "calibrated": {
+        "positives": 36,
+        "negatives": 36,
+        "retellings": {
+          "top1": 14,
+          "top3": 20,
+          "top5": 21
+        },
+        "same_topic": {
+          "top1": 17,
+          "top3": 20,
+          "top5": 23
+        },
+        "tp": 0,
+        "fp": 0,
+        "fn": 36,
+        "tn": 36,
+        "precision": null,
+        "recall": 0,
+        "false_positive_rate": 0,
+        "f1": 0
+      },
+      "cross_language": {
+        "positives": 18,
+        "negatives": 18,
+        "retellings": {
+          "top1": 1,
+          "top3": 2,
+          "top5": 3
+        },
+        "same_topic": {
+          "top1": 0,
+          "top3": 2,
+          "top5": 5
+        },
+        "tp": 0,
+        "fp": 0,
+        "fn": 18,
+        "tn": 18,
+        "precision": null,
+        "recall": 0,
+        "false_positive_rate": 0,
+        "f1": 0
+      },
+      "same_language": {
+        "positives": 18,
+        "negatives": 18,
+        "retellings": {
+          "top1": 13,
+          "top3": 18,
+          "top5": 18
+        },
+        "same_topic": {
+          "top1": 17,
+          "top3": 18,
+          "top5": 18
+        },
+        "tp": 0,
+        "fp": 0,
+        "fn": 18,
+        "tn": 18,
+        "precision": null,
+        "recall": 0,
+        "false_positive_rate": 0,
+        "f1": 0
+      },
+      "recall_at_3_family_interval": [
+        0.5,
+        0.6388888888888888
+      ],
+      "by_language": {
+        "en": {
+          "positives": 10,
+          "negatives": 10,
+          "retellings": {
+            "top1": 2,
+            "top3": 4,
+            "top5": 4
+          },
+          "same_topic": {
+            "top1": 4,
+            "top3": 4,
+            "top5": 7
+          },
+          "tp": 0,
+          "fp": 0,
+          "fn": 10,
+          "tn": 10,
+          "precision": null,
+          "recall": 0,
+          "false_positive_rate": 0,
+          "f1": 0
+        },
+        "hi": {
+          "positives": 8,
+          "negatives": 8,
+          "retellings": {
+            "top1": 5,
+            "top3": 5,
+            "top5": 5
+          },
+          "same_topic": {
+            "top1": 4,
+            "top3": 5,
+            "top5": 5
+          },
+          "tp": 0,
+          "fp": 0,
+          "fn": 8,
+          "tn": 8,
+          "precision": null,
+          "recall": 0,
+          "false_positive_rate": 0,
+          "f1": 0
+        },
+        "mixed": {
+          "positives": 8,
+          "negatives": 8,
+          "retellings": {
+            "top1": 4,
+            "top3": 5,
+            "top5": 5
+          },
+          "same_topic": {
+            "top1": 5,
+            "top3": 6,
+            "top5": 6
+          },
+          "tp": 0,
+          "fp": 0,
+          "fn": 8,
+          "tn": 8,
+          "precision": null,
+          "recall": 0,
+          "false_positive_rate": 0,
+          "f1": 0
+        },
+        "mr": {
+          "positives": 10,
+          "negatives": 10,
+          "retellings": {
+            "top1": 3,
+            "top3": 6,
+            "top5": 7
+          },
+          "same_topic": {
+            "top1": 4,
+            "top3": 5,
+            "top5": 5
+          },
+          "tp": 0,
+          "fp": 0,
+          "fn": 10,
+          "tn": 10,
+          "precision": null,
+          "recall": 0,
+          "false_positive_rate": 0,
+          "f1": 0
+        }
+      },
+      "by_format": {
+        "Audio Fiction": {
+          "positives": 4,
+          "negatives": 4,
+          "retellings": {
+            "top1": 3,
+            "top3": 3,
+            "top5": 3
+          },
+          "same_topic": {
+            "top1": 2,
+            "top3": 2,
+            "top5": 3
+          },
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "tn": 4,
+          "precision": null,
+          "recall": 0,
+          "false_positive_rate": 0,
+          "f1": 0
+        },
+        "Code-Mixed Serial": {
+          "positives": 4,
+          "negatives": 4,
+          "retellings": {
+            "top1": 0,
+            "top3": 2,
+            "top5": 2
+          },
+          "same_topic": {
+            "top1": 2,
+            "top3": 2,
+            "top5": 3
+          },
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "tn": 4,
+          "precision": null,
+          "recall": 0,
+          "false_positive_rate": 0,
+          "f1": 0
+        },
+        "Complete Short Story": {
+          "positives": 4,
+          "negatives": 4,
+          "retellings": {
+            "top1": 2,
+            "top3": 2,
+            "top5": 2
+          },
+          "same_topic": {
+            "top1": 2,
+            "top3": 2,
+            "top5": 2
+          },
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "tn": 4,
+          "precision": null,
+          "recall": 0,
+          "false_positive_rate": 0,
+          "f1": 0
+        },
+        "Dialogue Drama": {
+          "positives": 4,
+          "negatives": 4,
+          "retellings": {
+            "top1": 0,
+            "top3": 3,
+            "top5": 3
+          },
+          "same_topic": {
+            "top1": 2,
+            "top3": 2,
+            "top5": 3
+          },
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "tn": 4,
+          "precision": null,
+          "recall": 0,
+          "false_positive_rate": 0,
+          "f1": 0
+        },
+        "Hybrid Serial": {
+          "positives": 4,
+          "negatives": 4,
+          "retellings": {
+            "top1": 2,
+            "top3": 2,
+            "top5": 2
+          },
+          "same_topic": {
+            "top1": 2,
+            "top3": 2,
+            "top5": 2
+          },
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "tn": 4,
+          "precision": null,
+          "recall": 0,
+          "false_positive_rate": 0,
+          "f1": 0
+        },
+        "Multi-Part Mini-Series": {
+          "positives": 4,
+          "negatives": 4,
+          "retellings": {
+            "top1": 2,
+            "top3": 2,
+            "top5": 3
+          },
+          "same_topic": {
+            "top1": 1,
+            "top3": 3,
+            "top5": 3
+          },
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "tn": 4,
+          "precision": null,
+          "recall": 0,
+          "false_positive_rate": 0,
+          "f1": 0
+        },
+        "Serialized Prose": {
+          "positives": 4,
+          "negatives": 4,
+          "retellings": {
+            "top1": 2,
+            "top3": 2,
+            "top5": 2
+          },
+          "same_topic": {
+            "top1": 2,
+            "top3": 2,
+            "top5": 2
+          },
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "tn": 4,
+          "precision": null,
+          "recall": 0,
+          "false_positive_rate": 0,
+          "f1": 0
+        },
+        "Timed Vertical Screenplay": {
+          "positives": 4,
+          "negatives": 4,
+          "retellings": {
+            "top1": 1,
+            "top3": 2,
+            "top5": 2
+          },
+          "same_topic": {
+            "top1": 2,
+            "top3": 3,
+            "top5": 3
+          },
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "tn": 4,
+          "precision": null,
+          "recall": 0,
+          "false_positive_rate": 0,
+          "f1": 0
+        },
+        "Vertical Screenplay": {
+          "positives": 4,
+          "negatives": 4,
+          "retellings": {
+            "top1": 2,
+            "top3": 2,
+            "top5": 2
+          },
+          "same_topic": {
+            "top1": 2,
+            "top3": 2,
+            "top5": 2
+          },
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "tn": 4,
+          "precision": null,
+          "recall": 0,
+          "false_positive_rate": 0,
+          "f1": 0
+        }
+      }
+    },
+    "minilm": {
+      "sha256": "a5e15f89cd7c5cb5a2342072f184787d34fbf4ffb31185746bc509bb95c3ae1b",
+      "current": {
+        "positives": 36,
+        "negatives": 36,
+        "retellings": {
+          "top1": 21,
+          "top3": 32,
+          "top5": 34
+        },
+        "same_topic": {
+          "top1": 21,
+          "top3": 31,
+          "top5": 36
+        },
+        "tp": 23,
+        "fp": 7,
+        "fn": 13,
+        "tn": 29,
+        "precision": 0.7666666666666667,
+        "recall": 0.6388888888888888,
+        "false_positive_rate": 0.19444444444444445,
+        "f1": 0.696969696969697
+      },
+      "calibrated": {
+        "positives": 36,
+        "negatives": 36,
+        "retellings": {
+          "top1": 21,
+          "top3": 32,
+          "top5": 34
+        },
+        "same_topic": {
+          "top1": 21,
+          "top3": 31,
+          "top5": 36
+        },
+        "tp": 20,
+        "fp": 6,
+        "fn": 16,
+        "tn": 30,
+        "precision": 0.7692307692307693,
+        "recall": 0.5555555555555556,
+        "false_positive_rate": 0.16666666666666666,
+        "f1": 0.6451612903225806
+      },
+      "cross_language": {
+        "positives": 18,
+        "negatives": 18,
+        "retellings": {
+          "top1": 10,
+          "top3": 14,
+          "top5": 16
+        },
+        "same_topic": {
+          "top1": 11,
+          "top3": 16,
+          "top5": 18
+        },
+        "tp": 10,
+        "fp": 2,
+        "fn": 8,
+        "tn": 16,
+        "precision": 0.8333333333333334,
+        "recall": 0.5555555555555556,
+        "false_positive_rate": 0.1111111111111111,
+        "f1": 0.6666666666666666
+      },
+      "same_language": {
+        "positives": 18,
+        "negatives": 18,
+        "retellings": {
+          "top1": 11,
+          "top3": 18,
+          "top5": 18
+        },
+        "same_topic": {
+          "top1": 10,
+          "top3": 15,
+          "top5": 18
+        },
+        "tp": 10,
+        "fp": 4,
+        "fn": 8,
+        "tn": 14,
+        "precision": 0.7142857142857143,
+        "recall": 0.5555555555555556,
+        "false_positive_rate": 0.2222222222222222,
+        "f1": 0.625
+      },
+      "recall_at_3_family_interval": [
+        0.7777777777777778,
+        0.9722222222222222
+      ],
+      "by_language": {
+        "en": {
+          "positives": 10,
+          "negatives": 10,
+          "retellings": {
+            "top1": 3,
+            "top3": 8,
+            "top5": 9
+          },
+          "same_topic": {
+            "top1": 7,
+            "top3": 10,
+            "top5": 10
+          },
+          "tp": 7,
+          "fp": 1,
+          "fn": 3,
+          "tn": 9,
+          "precision": 0.875,
+          "recall": 0.7,
+          "false_positive_rate": 0.1,
+          "f1": 0.7777777777777778
+        },
+        "hi": {
+          "positives": 8,
+          "negatives": 8,
+          "retellings": {
+            "top1": 4,
+            "top3": 8,
+            "top5": 8
+          },
+          "same_topic": {
+            "top1": 4,
+            "top3": 8,
+            "top5": 8
+          },
+          "tp": 4,
+          "fp": 1,
+          "fn": 4,
+          "tn": 7,
+          "precision": 0.8,
+          "recall": 0.5,
+          "false_positive_rate": 0.125,
+          "f1": 0.6153846153846154
+        },
+        "mixed": {
+          "positives": 8,
+          "negatives": 8,
+          "retellings": {
+            "top1": 5,
+            "top3": 6,
+            "top5": 7
+          },
+          "same_topic": {
+            "top1": 3,
+            "top3": 5,
+            "top5": 8
+          },
+          "tp": 1,
+          "fp": 1,
+          "fn": 7,
+          "tn": 7,
+          "precision": 0.5,
+          "recall": 0.125,
+          "false_positive_rate": 0.125,
+          "f1": 0.2
+        },
+        "mr": {
+          "positives": 10,
+          "negatives": 10,
+          "retellings": {
+            "top1": 9,
+            "top3": 10,
+            "top5": 10
+          },
+          "same_topic": {
+            "top1": 7,
+            "top3": 8,
+            "top5": 10
+          },
+          "tp": 8,
+          "fp": 3,
+          "fn": 2,
+          "tn": 7,
+          "precision": 0.7272727272727273,
+          "recall": 0.8,
+          "false_positive_rate": 0.3,
+          "f1": 0.7619047619047619
+        }
+      },
+      "by_format": {
+        "Audio Fiction": {
+          "positives": 4,
+          "negatives": 4,
+          "retellings": {
+            "top1": 2,
+            "top3": 3,
+            "top5": 4
+          },
+          "same_topic": {
+            "top1": 2,
+            "top3": 3,
+            "top5": 4
+          },
+          "tp": 3,
+          "fp": 0,
+          "fn": 1,
+          "tn": 4,
+          "precision": 1,
+          "recall": 0.75,
+          "false_positive_rate": 0,
+          "f1": 0.8571428571428571
+        },
+        "Code-Mixed Serial": {
+          "positives": 4,
+          "negatives": 4,
+          "retellings": {
+            "top1": 4,
+            "top3": 4,
+            "top5": 4
+          },
+          "same_topic": {
+            "top1": 2,
+            "top3": 3,
+            "top5": 4
+          },
+          "tp": 1,
+          "fp": 0,
+          "fn": 3,
+          "tn": 4,
+          "precision": 1,
+          "recall": 0.25,
+          "false_positive_rate": 0,
+          "f1": 0.4
+        },
+        "Complete Short Story": {
+          "positives": 4,
+          "negatives": 4,
+          "retellings": {
+            "top1": 2,
+            "top3": 4,
+            "top5": 4
+          },
+          "same_topic": {
+            "top1": 4,
+            "top3": 4,
+            "top5": 4
+          },
+          "tp": 1,
+          "fp": 0,
+          "fn": 3,
+          "tn": 4,
+          "precision": 1,
+          "recall": 0.25,
+          "false_positive_rate": 0,
+          "f1": 0.4
+        },
+        "Dialogue Drama": {
+          "positives": 4,
+          "negatives": 4,
+          "retellings": {
+            "top1": 2,
+            "top3": 3,
+            "top5": 3
+          },
+          "same_topic": {
+            "top1": 1,
+            "top3": 3,
+            "top5": 4
+          },
+          "tp": 3,
+          "fp": 1,
+          "fn": 1,
+          "tn": 3,
+          "precision": 0.75,
+          "recall": 0.75,
+          "false_positive_rate": 0.25,
+          "f1": 0.75
+        },
+        "Hybrid Serial": {
+          "positives": 4,
+          "negatives": 4,
+          "retellings": {
+            "top1": 2,
+            "top3": 4,
+            "top5": 4
+          },
+          "same_topic": {
+            "top1": 1,
+            "top3": 3,
+            "top5": 4
+          },
+          "tp": 2,
+          "fp": 0,
+          "fn": 2,
+          "tn": 4,
+          "precision": 1,
+          "recall": 0.5,
+          "false_positive_rate": 0,
+          "f1": 0.6666666666666666
+        },
+        "Multi-Part Mini-Series": {
+          "positives": 4,
+          "negatives": 4,
+          "retellings": {
+            "top1": 3,
+            "top3": 4,
+            "top5": 4
+          },
+          "same_topic": {
+            "top1": 2,
+            "top3": 4,
+            "top5": 4
+          },
+          "tp": 3,
+          "fp": 1,
+          "fn": 1,
+          "tn": 3,
+          "precision": 0.75,
+          "recall": 0.75,
+          "false_positive_rate": 0.25,
+          "f1": 0.75
+        },
+        "Serialized Prose": {
+          "positives": 4,
+          "negatives": 4,
+          "retellings": {
+            "top1": 2,
+            "top3": 4,
+            "top5": 4
+          },
+          "same_topic": {
+            "top1": 4,
+            "top3": 4,
+            "top5": 4
+          },
+          "tp": 4,
+          "fp": 2,
+          "fn": 0,
+          "tn": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1,
+          "false_positive_rate": 0.5,
+          "f1": 0.8
+        },
+        "Timed Vertical Screenplay": {
+          "positives": 4,
+          "negatives": 4,
+          "retellings": {
+            "top1": 3,
+            "top3": 3,
+            "top5": 3
+          },
+          "same_topic": {
+            "top1": 3,
+            "top3": 4,
+            "top5": 4
+          },
+          "tp": 1,
+          "fp": 1,
+          "fn": 3,
+          "tn": 3,
+          "precision": 0.5,
+          "recall": 0.25,
+          "false_positive_rate": 0.25,
+          "f1": 0.3333333333333333
+        },
+        "Vertical Screenplay": {
+          "positives": 4,
+          "negatives": 4,
+          "retellings": {
+            "top1": 1,
+            "top3": 3,
+            "top5": 4
+          },
+          "same_topic": {
+            "top1": 2,
+            "top3": 3,
+            "top5": 4
+          },
+          "tp": 2,
+          "fp": 1,
+          "fn": 2,
+          "tn": 3,
+          "precision": 0.6666666666666666,
+          "recall": 0.5,
+          "false_positive_rate": 0.25,
+          "f1": 0.5714285714285714
+        }
+      }
+    },
+    "bge_m3": {
+      "sha256": "4223b3b608d79f7d259f0e96b1483077ccbf5eb98d55eaf8de51126c8ea4f383",
+      "current": {
+        "positives": 36,
+        "negatives": 36,
+        "retellings": {
+          "top1": 31,
+          "top3": 33,
+          "top5": 33
+        },
+        "same_topic": {
+          "top1": 22,
+          "top3": 32,
+          "top5": 36
+        },
+        "tp": 25,
+        "fp": 7,
+        "fn": 11,
+        "tn": 29,
+        "precision": 0.78125,
+        "recall": 0.6944444444444444,
+        "false_positive_rate": 0.19444444444444445,
+        "f1": 0.7352941176470589
+      },
+      "calibrated": {
+        "positives": 36,
+        "negatives": 36,
+        "retellings": {
+          "top1": 31,
+          "top3": 33,
+          "top5": 33
+        },
+        "same_topic": {
+          "top1": 22,
+          "top3": 32,
+          "top5": 36
+        },
+        "tp": 21,
+        "fp": 6,
+        "fn": 15,
+        "tn": 30,
+        "precision": 0.7777777777777778,
+        "recall": 0.5833333333333334,
+        "false_positive_rate": 0.16666666666666666,
+        "f1": 0.6666666666666666
+      },
+      "cross_language": {
+        "positives": 18,
+        "negatives": 18,
+        "retellings": {
+          "top1": 14,
+          "top3": 16,
+          "top5": 16
+        },
+        "same_topic": {
+          "top1": 13,
+          "top3": 17,
+          "top5": 18
+        },
+        "tp": 10,
+        "fp": 1,
+        "fn": 8,
+        "tn": 17,
+        "precision": 0.9090909090909091,
+        "recall": 0.5555555555555556,
+        "false_positive_rate": 0.05555555555555555,
+        "f1": 0.6896551724137931
+      },
+      "same_language": {
+        "positives": 18,
+        "negatives": 18,
+        "retellings": {
+          "top1": 17,
+          "top3": 17,
+          "top5": 17
+        },
+        "same_topic": {
+          "top1": 9,
+          "top3": 15,
+          "top5": 18
+        },
+        "tp": 11,
+        "fp": 5,
+        "fn": 7,
+        "tn": 13,
+        "precision": 0.6875,
+        "recall": 0.6111111111111112,
+        "false_positive_rate": 0.2777777777777778,
+        "f1": 0.6470588235294118
+      },
+      "recall_at_3_family_interval": [
+        0.8326388888888889,
+        1
+      ],
+      "by_language": {
+        "en": {
+          "positives": 10,
+          "negatives": 10,
+          "retellings": {
+            "top1": 8,
+            "top3": 8,
+            "top5": 8
+          },
+          "same_topic": {
+            "top1": 6,
+            "top3": 9,
+            "top5": 10
+          },
+          "tp": 5,
+          "fp": 1,
+          "fn": 5,
+          "tn": 9,
+          "precision": 0.8333333333333334,
+          "recall": 0.5,
+          "false_positive_rate": 0.1,
+          "f1": 0.625
+        },
+        "hi": {
+          "positives": 8,
+          "negatives": 8,
+          "retellings": {
+            "top1": 7,
+            "top3": 7,
+            "top5": 7
+          },
+          "same_topic": {
+            "top1": 4,
+            "top3": 7,
+            "top5": 8
+          },
+          "tp": 5,
+          "fp": 1,
+          "fn": 3,
+          "tn": 7,
+          "precision": 0.8333333333333334,
+          "recall": 0.625,
+          "false_positive_rate": 0.125,
+          "f1": 0.7142857142857143
+        },
+        "mixed": {
+          "positives": 8,
+          "negatives": 8,
+          "retellings": {
+            "top1": 6,
+            "top3": 8,
+            "top5": 8
+          },
+          "same_topic": {
+            "top1": 5,
+            "top3": 8,
+            "top5": 8
+          },
+          "tp": 4,
+          "fp": 2,
+          "fn": 4,
+          "tn": 6,
+          "precision": 0.6666666666666666,
+          "recall": 0.5,
+          "false_positive_rate": 0.25,
+          "f1": 0.5714285714285714
+        },
+        "mr": {
+          "positives": 10,
+          "negatives": 10,
+          "retellings": {
+            "top1": 10,
+            "top3": 10,
+            "top5": 10
+          },
+          "same_topic": {
+            "top1": 7,
+            "top3": 8,
+            "top5": 10
+          },
+          "tp": 7,
+          "fp": 2,
+          "fn": 3,
+          "tn": 8,
+          "precision": 0.7777777777777778,
+          "recall": 0.7,
+          "false_positive_rate": 0.2,
+          "f1": 0.7368421052631579
+        }
+      },
+      "by_format": {
+        "Audio Fiction": {
+          "positives": 4,
+          "negatives": 4,
+          "retellings": {
+            "top1": 3,
+            "top3": 3,
+            "top5": 3
+          },
+          "same_topic": {
+            "top1": 2,
+            "top3": 4,
+            "top5": 4
+          },
+          "tp": 2,
+          "fp": 0,
+          "fn": 2,
+          "tn": 4,
+          "precision": 1,
+          "recall": 0.5,
+          "false_positive_rate": 0,
+          "f1": 0.6666666666666666
+        },
+        "Code-Mixed Serial": {
+          "positives": 4,
+          "negatives": 4,
+          "retellings": {
+            "top1": 4,
+            "top3": 4,
+            "top5": 4
+          },
+          "same_topic": {
+            "top1": 2,
+            "top3": 3,
+            "top5": 4
+          },
+          "tp": 2,
+          "fp": 0,
+          "fn": 2,
+          "tn": 4,
+          "precision": 1,
+          "recall": 0.5,
+          "false_positive_rate": 0,
+          "f1": 0.6666666666666666
+        },
+        "Complete Short Story": {
+          "positives": 4,
+          "negatives": 4,
+          "retellings": {
+            "top1": 4,
+            "top3": 4,
+            "top5": 4
+          },
+          "same_topic": {
+            "top1": 4,
+            "top3": 4,
+            "top5": 4
+          },
+          "tp": 2,
+          "fp": 1,
+          "fn": 2,
+          "tn": 3,
+          "precision": 0.6666666666666666,
+          "recall": 0.5,
+          "false_positive_rate": 0.25,
+          "f1": 0.5714285714285714
+        },
+        "Dialogue Drama": {
+          "positives": 4,
+          "negatives": 4,
+          "retellings": {
+            "top1": 3,
+            "top3": 3,
+            "top5": 3
+          },
+          "same_topic": {
+            "top1": 2,
+            "top3": 3,
+            "top5": 4
+          },
+          "tp": 2,
+          "fp": 0,
+          "fn": 2,
+          "tn": 4,
+          "precision": 1,
+          "recall": 0.5,
+          "false_positive_rate": 0,
+          "f1": 0.6666666666666666
+        },
+        "Hybrid Serial": {
+          "positives": 4,
+          "negatives": 4,
+          "retellings": {
+            "top1": 2,
+            "top3": 3,
+            "top5": 3
+          },
+          "same_topic": {
+            "top1": 1,
+            "top3": 4,
+            "top5": 4
+          },
+          "tp": 3,
+          "fp": 0,
+          "fn": 1,
+          "tn": 4,
+          "precision": 1,
+          "recall": 0.75,
+          "false_positive_rate": 0,
+          "f1": 0.8571428571428571
+        },
+        "Multi-Part Mini-Series": {
+          "positives": 4,
+          "negatives": 4,
+          "retellings": {
+            "top1": 4,
+            "top3": 4,
+            "top5": 4
+          },
+          "same_topic": {
+            "top1": 1,
+            "top3": 2,
+            "top5": 4
+          },
+          "tp": 3,
+          "fp": 0,
+          "fn": 1,
+          "tn": 4,
+          "precision": 1,
+          "recall": 0.75,
+          "false_positive_rate": 0,
+          "f1": 0.8571428571428571
+        },
+        "Serialized Prose": {
+          "positives": 4,
+          "negatives": 4,
+          "retellings": {
+            "top1": 4,
+            "top3": 4,
+            "top5": 4
+          },
+          "same_topic": {
+            "top1": 3,
+            "top3": 4,
+            "top5": 4
+          },
+          "tp": 3,
+          "fp": 1,
+          "fn": 1,
+          "tn": 3,
+          "precision": 0.75,
+          "recall": 0.75,
+          "false_positive_rate": 0.25,
+          "f1": 0.75
+        },
+        "Timed Vertical Screenplay": {
+          "positives": 4,
+          "negatives": 4,
+          "retellings": {
+            "top1": 4,
+            "top3": 4,
+            "top5": 4
+          },
+          "same_topic": {
+            "top1": 4,
+            "top3": 4,
+            "top5": 4
+          },
+          "tp": 2,
+          "fp": 1,
+          "fn": 2,
+          "tn": 3,
+          "precision": 0.6666666666666666,
+          "recall": 0.5,
+          "false_positive_rate": 0.25,
+          "f1": 0.5714285714285714
+        },
+        "Vertical Screenplay": {
+          "positives": 4,
+          "negatives": 4,
+          "retellings": {
+            "top1": 3,
+            "top3": 4,
+            "top5": 4
+          },
+          "same_topic": {
+            "top1": 3,
+            "top3": 4,
+            "top5": 4
+          },
+          "tp": 2,
+          "fp": 3,
+          "fn": 2,
+          "tn": 1,
+          "precision": 0.4,
+          "recall": 0.5,
+          "false_positive_rate": 0.75,
+          "f1": 0.4444444444444444
+        }
+      }
+    }
+  }
+}

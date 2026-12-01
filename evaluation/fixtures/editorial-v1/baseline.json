@@ -1,0 +1,365 @@
+{
+  "algorithm": "semantic-retrieval-and-ordered-event-pairs-v2",
+  "model": "multilingual_e8f8c211226b894fcb81acc59f3b34ba3efd5f42_passages_v1",
+  "top_k": 3,
+  "source_sha256": {
+    "__init__.py": "d29b5136924ff5cc3489cff2c72ece2dd52e0b45a4ce95619226755cfebad501",
+    "analysis_job.py": "f7d2d446584d98b661ff9dda0363ed1491095abc2e7b1b1f6775a0ec5964d186",
+    "audience.py": "dcce6ab4def70fc4bf9e9238ca0b32024d9e438723dd7a46d86db524f507f7d1",
+    "audience_page.py": "2549eeb2088b30b912a83b4ed89402621c6983aded883e769e9ea1571ee78060",
+    "backup.py": "17c9b673b77e9f51221634bbe214c8097c5ce81c7e9283f6b32afab82db4e653",
+    "benchmark.py": "aca675f9dc37ff45de0e6ce25ee6c5642b3bb42534cb772322b571332061ff6e",
+    "collector.py": "c179d4ce7681acf82b05dfa0f72ad11ed08c1ba4193324db9a1c08585639d193",
+    "compare.py": "793649bb0d40fa16f8e60ac402bd5593f5e11ec168a09b282288b74864bb8222",
+    "editor_pages.py": "288aab357eecf890d4867bc387608569791ab45b6c4161c5caac4a8a0b635643",
+    "editorial.py": "fa6ae126e0f7d5007c8ceabdb1aac97b85dc4631a30dec1dce204078bfa4f5c4",
+    "engagement.py": "529087562379f14429e644b459f2e9661043cdbeea65c2d5690cf95fadf07b9b",
+    "evaluate.py": "86c580d90660a193563b5028c3c298cb0aa71463bb47035f4cfa41a5529a05bd",
+    "events.py": "24bcbb741720f1b295313c1a0ed87f2e72e1f6d9d2b63e90da618ac63ba41bc5",
+    "forecast.py": "d458a1489c96dbb9bf8d5d14b4cf589ec178f9e3749749f1670315789d86ad4f",
+    "imports.py": "17ff93d04da81ef961c5a2b9eb461197f7254269f575af68347d729417179b34",
+    "ingest_service.py": "365161b33f40c15c7a0a632defc8637f108c62152060548f056ffaad502eeb2f",
+    "intelligence.py": "c9159f2411e94a65a5cf7310ead1f4a31697511eeeb064068b1ae387b9699650",
+    "manuscript_upload.py": "ce934f3b348b580348dcfaed2f8c3410a239af7e04cd3a6ea89363221dc069a7",
+    "narrative.py": "f4be548fbc3d4a37a44373635d6135dd794e623bb61d81202967e06b21572e6a",
+    "parser.py": "937a7d99a61269ab87662735372a556b18e0f41b082aef51b487da49cff996f9",
+    "plot_alignment.py": "7ee81423e439ce3bd3b1ff98e4b9d08d6c33460e6a328fe25aa8f2d3200e79f5",
+    "plot_page.py": "c0768fb256c8fde5120af7b19c26b12b9f057c694e524c1c24c6e439134912ba",
+    "reader_eval.py": "f5f67d0a8673dce41cc5fc0024d9dc37766a95d603e85ffaa3beaf217e787a86",
+    "recommendation.py": "75897fd976511ce3091ded1bf7011a6cde311141bb7c3d991aefbaf0f088aab1",
+    "revision_loop.py": "795342bf718807b42f38f734b63cbb493229b51d98db4d6edb733b4b17c2f3b5",
+    "story_search.py": "a44c108efd7e36fc5c62988039cd726a49ca00fdedd79d3af339bc3f6b197b98",
+    "structural_eval.py": "83061f292f595605b3e136f32b4162b4dfba14e45ebd759c85bd353f151a9afc",
+    "vault.py": "ef6c05a6d37b9f398fb38071197d066e251b39876051bc4e2e9a0c8f65c58896",
+    "vault_storage.py": "65d956fb4babd06fe77c3d76122a5e6adf7ba0199a923f35d8a908741d1e6258"
+  },
+  "checkpoint_sha256": {
+    "1_Pooling/config.json": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23",
+    "config.json": "6300193cb75e01cf80c96decef7187dfb33094d97cc1490b7ead6ff134476e4e",
+    "config_sentence_transformers.json": "b8c64b5cece00d8424b4896ea75b512b6008576088497609dfeb6bd63e6d36b8",
+    "model.safetensors": "eaa086f0ffee582aeb45b36e34cdd1fe2d6de2bef61f8a559a1bbc9bd955917b",
+    "modules.json": "8f4b264b80206c830bebbdcae377e137925650a433b689343a63bdc9b3145460",
+    "sentence_bert_config.json": "70f4448f31320443fe3557cacea5abf2dcc4915dda8c80646bec9f3bb0aa5a1f",
+    "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+    "special_tokens_map.json": "378eb3bf733eb16e65792d7e3fda5b8a4631387ca04d2015199c4d4f22ae554d",
+    "tokenizer.json": "2c3387be76557bd40970cec13153b3bbf80407865484b209e655e5e4729076b8",
+    "tokenizer_config.json": "5036ea374ffedd706e3bef33e2e0d6953cb868ef8a490e76e32ba0faa37a6b9b",
+    "unigram.json": "71b44701d7efd054205115acfa6ef126c5d2f84bd3affe0c59e48163674d19a6"
+  },
+  "python": "3.13.1",
+  "packages": {
+    "numpy": "2.5.5",
+    "sentence-transformers": "6.3.0",
+    "transformers": "5.23.0",
+    "torch": "2.15.0",
+    "qdrant-client": "1.20.0"
+  },
+  "revisions": {
+    "Q11": {
+      "id": 1,
+      "sha256": "9645d2bbae1edee60414e0ca833bc9cbe722044e5f622d1a007b44f94c611d2e"
+    },
+    "Q24": {
+      "id": 2,
+      "sha256": "f8c22ad4ae5fa7e029a18814f4eb2dfefbe33a3cc0fa8a82e6a879b0d840a4b7"
+    },
+    "Q39": {
+      "id": 3,
+      "sha256": "bc233e9674071ceafde1d78752a141810570ce1b651b27392a0775cb6884f08f"
+    },
+    "Q43": {
+      "id": 4,
+      "sha256": "a73d34d734e468b17c4927b7742b0ee21988301458059b801edc2f93603aa9af"
+    },
+    "Q57": {
+      "id": 5,
+      "sha256": "4626c5ee055abdbcab1669b9e66b61516b7d805a009f3a1152c1adb9a03fcc3b"
+    },
+    "Q64": {
+      "id": 6,
+      "sha256": "67219c88745ad89a3cbaa5fce563d4b9880a4a18de5d747ded18391ddf602b3a"
+    },
+    "Q72": {
+      "id": 7,
+      "sha256": "2d23b0e798c562849fdf0a57715509858497e7aed070d2892e1b6d3de0a3186c"
+    },
+    "Q86": {
+      "id": 8,
+      "sha256": "8235de5cd5fc40e4283d031e889a576c98c47a55937ae901a1a0e58022c72817"
+    },
+    "R14": {
+      "id": 9,
+      "sha256": "02d4657bb74004d6b0d0555be76af6a6a3df2445ef31335d2217c5c77200a569"
+    },
+    "R27": {
+      "id": 10,
+      "sha256": "e3016b01c2b19cc58e7c1510fa018cf8e85a29e5d411d8b1b716d77b84f65ac4"
+    },
+    "R35": {
+      "id": 11,
+      "sha256": "f34e19e9484c91a569e0a54b9bf394fbeb9bc9943e098b85ece37b102b69bfd6"
+    },
+    "R46": {
+      "id": 12,
+      "sha256": "5b157f51a152fc7ced5b70f4aff7acecfcb6f4e91d7f9a777efae8635c21d389"
+    },
+    "R52": {
+      "id": 13,
+      "sha256": "81fb45d5b64469e3e6217d873ebcb1db30bd7e07b4f55f236789431489606c0a"
+    },
+    "R68": {
+      "id": 14,
+      "sha256": "e25f0ebef22143f68addce0a3d0568c621205d1a8ccef61bd13d6ff8712b697c"
+    }
+  },
+  "cases": [
+    {
+      "query": "Q11",
+      "scope": [
+        "R14",
+        "R27",
+        "R35",
+        "R46",
+        "R52",
+        "R68"
+      ],
+      "ranked": [
+        {
+          "work": "R52",
+          "section_similarity": 0.5792684766694229,
+          "event_overlap": null,
+          "ranking_score": 0.03278688524590164
+        },
+        {
+          "work": "R14",
+          "section_similarity": 0.5308278627335488,
+          "event_overlap": null,
+          "ranking_score": 0.03225806451612903
+        },
+        {
+          "work": "R46",
+          "section_similarity": 0.4839769174463544,
+          "event_overlap": null,
+          "ranking_score": 0.031746031746031744
+        }
+      ]
+    },
+    {
+      "query": "Q24",
+      "scope": [
+        "R14",
+        "R27",
+        "R35",
+        "R46",
+        "R52",
+        "R68"
+      ],
+      "ranked": [
+        {
+          "work": "R52",
+          "section_similarity": 0.3109261527656026,
+          "event_overlap": null,
+          "ranking_score": 0.03278688524590164
+        },
+        {
+          "work": "R35",
+          "section_similarity": 0.2537212796087975,
+          "event_overlap": null,
+          "ranking_score": 0.03225806451612903
+        },
+        {
+          "work": "R14",
+          "section_similarity": 0.2313217629772078,
+          "event_overlap": null,
+          "ranking_score": 0.031746031746031744
+        }
+      ]
+    },
+    {
+      "query": "Q39",
+      "scope": [
+        "R14",
+        "R27",
+        "R35",
+        "R46",
+        "R52",
+        "R68"
+      ],
+      "ranked": [
+        {
+          "work": "R46",
+          "section_similarity": 0.46287376107993006,
+          "event_overlap": null,
+          "ranking_score": 0.03278688524590164
+        },
+        {
+          "work": "R14",
+          "section_similarity": 0.4594873512892561,
+          "event_overlap": null,
+          "ranking_score": 0.03225806451612903
+        },
+        {
+          "work": "R35",
+          "section_similarity": 0.2388045270733671,
+          "event_overlap": null,
+          "ranking_score": 0.031746031746031744
+        }
+      ]
+    },
+    {
+      "query": "Q43",
+      "scope": [
+        "R14",
+        "R27",
+        "R35",
+        "R46",
+        "R52",
+        "R68"
+      ],
+      "ranked": [
+        {
+          "work": "R46",
+          "section_similarity": 0.495557165051567,
+          "event_overlap": null,
+          "ranking_score": 0.03278688524590164
+        },
+        {
+          "work": "R14",
+          "section_similarity": 0.36814508211577224,
+          "event_overlap": null,
+          "ranking_score": 0.03225806451612903
+        },
+        {
+          "work": "R68",
+          "section_similarity": 0.17889680526113463,
+          "event_overlap": 0.0,
+          "ranking_score": 0.03177805800756621
+        }
+      ]
+    },
+    {
+      "query": "Q57",
+      "scope": [
+        "R14",
+        "R27",
+        "R35",
+        "R46",
+        "R52",
+        "R68"
+      ],
+      "ranked": [
+        {
+          "work": "R46",
+          "section_similarity": 0.42361187382590476,
+          "event_overlap": null,
+          "ranking_score": 0.03278688524590164
+        },
+        {
+          "work": "R35",
+          "section_similarity": 0.3535806404970509,
+          "event_overlap": null,
+          "ranking_score": 0.03225806451612903
+        },
+        {
+          "work": "R68",
+          "section_similarity": 0.3091421611826969,
+          "event_overlap": null,
+          "ranking_score": 0.031746031746031744
+        }
+      ]
+    },
+    {
+      "query": "Q64",
+      "scope": [
+        "R14",
+        "R27",
+        "R35",
+        "R46",
+        "R52",
+        "R68"
+      ],
+      "ranked": [
+        {
+          "work": "R46",
+          "section_similarity": 0.5462765976645061,
+          "event_overlap": null,
+          "ranking_score": 0.03278688524590164
+        },
+        {
+          "work": "R35",
+          "section_similarity": 0.4231118931082919,
+          "event_overlap": null,
+          "ranking_score": 0.03225806451612903
+        },
+        {
+          "work": "R68",
+          "section_similarity": 0.26148873647946264,
+          "event_overlap": null,
+          "ranking_score": 0.031746031746031744
+        }
+      ]
+    },
+    {
+      "query": "Q72",
+      "scope": [
+        "R14",
+        "R27",
+        "R35",
+        "R46",
+        "R52",
+        "R68"
+      ],
+      "ranked": [
+        {
+          "work": "R52",
+          "section_similarity": 0.3324275857685799,
+          "event_overlap": null,
+          "ranking_score": 0.03278688524590164
+        },
+        {
+          "work": "R35",
+          "section_similarity": 0.30496021243795607,
+          "event_overlap": null,
+          "ranking_score": 0.03225806451612903
+        },
+        {
+          "work": "R14",
+          "section_similarity": 0.29151175150080244,
+          "event_overlap": null,
+          "ranking_score": 0.031746031746031744
+        }
+      ]
+    },
+    {
+      "query": "Q86",
+      "scope": [
+        "R14",
+        "R27",
+        "R35",
+        "R46",
+        "R52",
+        "R68"
+      ],
+      "ranked": [
+        {
+          "work": "R27",
+          "section_similarity": 0.2988103705494578,
+          "event_overlap": null,
+          "ranking_score": 0.03278688524590164
+        },
+        {
+          "work": "R14",
+          "section_similarity": 0.2132097261224059,
+          "event_overlap": null,
+          "ranking_score": 0.03225806451612903
+        },
+        {
+          "work": "R46",
+          "section_similarity": 0.1877958295624904,
+          "event_overlap": null,
+          "ranking_score": 0.031746031746031744
+        }
+      ]
+    }
+  ]
+}

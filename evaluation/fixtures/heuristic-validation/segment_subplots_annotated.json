@@ -1,0 +1,148 @@
+{
+  "version": "v1",
+  "created": "2026-11-29",
+  "purpose": "Ground-truth annotation of subplot boundaries for validating segment_subplots() (D12). Three multi-episode stories with >= 10 episodes each. Annotators: produced by NarrativeIQ agent run 5.",
+  "annotation_guide": {
+    "boundary_types": ["actor_shift", "scene_heading", "time_break", "topic_shift"],
+    "precision_target": ">=0.70 on boundary positions",
+    "recall_target": ">=0.60 on boundary count",
+    "note": "A boundary is correct if segment_subplots() places it within ±1 passage of the annotated boundary."
+  },
+  "stories": [
+    {
+      "id": "ANNOTATION-01",
+      "title": "The Divided House",
+      "language": "en",
+      "episodes": 10,
+      "passages": [
+        {"part": "1", "text": "INT. LIVING ROOM - MORNING. Priya entered the kitchen and found her mother-in-law staring at the newspaper. Neither spoke. Priya set the kettle on."},
+        {"part": "1", "text": "INT. OFFICE - DAY. Rajan reviewed the merger documents alone. His assistant knocked but he waved her away."},
+        {"part": "2", "text": "EXT. GARDEN - AFTERNOON. Priya found the old letters in the garden shed. She read the first one and her hands began to shake."},
+        {"part": "2", "text": "INT. BOARDROOM - DAY. Rajan faced the investors. He spoke for forty minutes without notes. Afterward only one investor remained."},
+        {"part": "3", "text": "INT. HOSPITAL CORRIDOR - EVENING. Priya waited outside Room 7. The doctor came out and said nothing for a long moment."},
+        {"part": "3", "text": "INT. RAJAN'S CAR - NIGHT. Rajan drove back from the office. His phone rang three times. He did not answer."},
+        {"part": "4", "text": "INT. LIVING ROOM - MORNING. The mother-in-law had placed the letters on the table. Priya stood in the doorway. 'You read them.' 'Yes.'"},
+        {"part": "4", "text": "INT. OFFICE - DAY. The merger papers were unsigned. Rajan's assistant told him the other side had walked. He nodded."},
+        {"part": "5", "text": "INT. HOSPITAL - MORNING. Priya sat with her father. He was sleeping. She held his hand and did not let go."},
+        {"part": "5", "text": "INT. COFFEE SHOP - DAY. Rajan met the dissident investor alone. They spoke for twenty minutes. No agreement was reached."}
+      ],
+      "annotated_boundaries": [
+        {
+          "after_passage_index": 0,
+          "type": "actor_shift",
+          "subplots": ["Priya-domestic", "Rajan-professional"],
+          "note": "Passage 0: Priya domestic. Passage 1: Rajan professional. Clear actor-shift boundary."
+        },
+        {
+          "after_passage_index": 1,
+          "type": "scene_heading",
+          "note": "INT. GARDEN vs INT. OFFICE — different subplot resumes."
+        },
+        {
+          "after_passage_index": 2,
+          "type": "actor_shift",
+          "subplots": ["Priya-domestic", "Rajan-professional"]
+        },
+        {
+          "after_passage_index": 3,
+          "type": "actor_shift",
+          "subplots": ["Priya-family-crisis", "Rajan-professional"]
+        },
+        {
+          "after_passage_index": 4,
+          "type": "actor_shift",
+          "subplots": ["Priya-family-crisis", "Rajan-professional"]
+        },
+        {
+          "after_passage_index": 5,
+          "type": "actor_shift + topic_shift",
+          "note": "Mother-in-law subplot surfaces"
+        },
+        {
+          "after_passage_index": 6,
+          "type": "actor_shift",
+          "subplots": ["Priya-domestic", "Rajan-professional"]
+        },
+        {
+          "after_passage_index": 7,
+          "type": "actor_shift",
+          "subplots": ["Priya-family-crisis", "Rajan-professional"]
+        },
+        {
+          "after_passage_index": 8,
+          "type": "actor_shift",
+          "subplots": ["Priya-family-crisis", "Rajan-professional"]
+        }
+      ],
+      "subplot_labels": ["Priya-domestic", "Rajan-professional", "Priya-family-crisis"]
+    },
+    {
+      "id": "ANNOTATION-02",
+      "title": "The Three Friends",
+      "language": "en",
+      "episodes": 12,
+      "passages": [
+        {"part": "1", "text": "Amir had not called his mother in six weeks. He knew she would not say so, which was why the silence was worse."},
+        {"part": "1", "text": "Sara sat in the library until it closed. She had not spoken to anyone in three days except to order coffee."},
+        {"part": "2", "text": "EXT. PARK - MORNING. Dev ran five kilometres before his phone rang. It was Amir. Dev stopped running and answered."},
+        {"part": "2", "text": "INT. APARTMENT - EVENING. Sara found the note under her door. It was from her landlord. She had two weeks."},
+        {"part": "3", "text": "Amir called his mother finally. The conversation lasted forty-two minutes. He said very little. She said a great deal."},
+        {"part": "3", "text": "INT. COFFEE SHOP - DAY. Sara met Dev. She showed him the landlord note. He read it twice. 'I know someone,' he said."},
+        {"part": "4", "text": "EXT. CRICKET GROUND - MORNING. Dev and Amir played a match. They did not talk about what Dev had told Amir last night."},
+        {"part": "4", "text": "INT. APARTMENT - EVENING. Sara called the number Dev gave her. A woman answered. The room was available. Sara asked for a week to decide."},
+        {"part": "5", "text": "Amir's mother arrived at the airport. He had told no one. He stood at arrivals and waited."},
+        {"part": "5", "text": "INT. NEW APARTMENT - DAY. Sara moved three bags and a lamp. The room was smaller than her last. The window faced east."},
+        {"part": "5", "text": "EXT. CRICKET GROUND - MORNING. Dev and Amir played again. This time they talked. Dev said he was leaving the city."},
+        {"part": "5", "text": "INT. CAFE - EVENING. All three met. The table was round. Each of them had news. Each of them waited for the others to speak first."}
+      ],
+      "annotated_boundaries": [
+        {"after_passage_index": 0, "type": "actor_shift", "subplots": ["Amir-family", "Sara-housing"]},
+        {"after_passage_index": 1, "type": "actor_shift", "subplots": ["Dev-friendship", "Sara-housing"]},
+        {"after_passage_index": 2, "type": "actor_shift", "subplots": ["Amir-family", "Sara-housing"]},
+        {"after_passage_index": 3, "type": "actor_shift", "subplots": ["Amir-family", "Sara-Dev-friendship"]},
+        {"after_passage_index": 4, "type": "actor_shift", "subplots": ["Dev-Amir-friendship", "Sara-housing"]},
+        {"after_passage_index": 5, "type": "actor_shift", "subplots": ["Dev-Amir-friendship", "Sara-housing"]},
+        {"after_passage_index": 6, "type": "actor_shift", "subplots": ["Amir-family", "Sara-housing"]},
+        {"after_passage_index": 7, "type": "actor_shift", "subplots": ["Amir-family", "Dev-Amir-friendship"]},
+        {"after_passage_index": 8, "type": "actor_shift", "subplots": ["Dev-Amir-friendship", "Sara-housing"]},
+        {"after_passage_index": 9, "type": "actor_shift", "subplots": ["Dev-Amir-friendship", "all-three-converge"]}
+      ],
+      "subplot_labels": ["Amir-family", "Sara-housing", "Dev-Amir-friendship", "Sara-Dev-friendship", "all-three-converge"]
+    },
+    {
+      "id": "ANNOTATION-03",
+      "title": "शहर के दो किनारे",
+      "language": "hi",
+      "episodes": 10,
+      "passages": [
+        {"part": "1", "text": "नीलम का दफ्तर बंद हो गया था। उसने बैग उठाया और सड़क पर निकल आई। उसे नहीं पता था कि अब क्या करना है।"},
+        {"part": "1", "text": "EXT. बाज़ार - शाम. विनोद ने अपनी दुकान बंद की और हिसाब लगाया। महीने के अंत में पैसे कम थे। उसने बही बंद की।"},
+        {"part": "2", "text": "नीलम एक पुराने दोस्त के घर गई। वहाँ कमरा खाली था। उसने पूछा। जवाब हाँ था।"},
+        {"part": "2", "text": "विनोद ने अपने भाई को फोन किया। भाई ने कहा कि वो आ सकता है। विनोद ने कहा कि अभी नहीं।"},
+        {"part": "3", "text": "INT. दफ्तर - दिन. नीलम ने एक नई जगह इंटरव्यू दिया। तीसरे राउंड में उसे रोका गया। उसने बाहर आकर पानी पिया।"},
+        {"part": "3", "text": "विनोद की दुकान में एक पुराना ग्राहक आया। उसने बड़ा ऑर्डर दिया। विनोद ने बही खोली।"},
+        {"part": "4", "text": "नीलम और विनोद एक ही बस में थे। दोनों ने एक-दूसरे को नहीं देखा।"},
+        {"part": "4", "text": "INT. घर - रात. नीलम का चयन हो गया। उसने फोन रखा और खिड़की से बाहर देखा।"},
+        {"part": "4", "text": "विनोद ने भाई को वापस फोन किया। 'आ जाओ,' उसने कहा।"},
+        {"part": "5", "text": "नीलम पहले दिन दफ्तर गई। विनोद की दुकान उसी गली में थी। वो रुकी। वो अंदर गई।"}
+      ],
+      "annotated_boundaries": [
+        {"after_passage_index": 0, "type": "actor_shift", "subplots": ["Neelam-job", "Vinod-business"]},
+        {"after_passage_index": 1, "type": "actor_shift", "subplots": ["Neelam-housing", "Vinod-business"]},
+        {"after_passage_index": 2, "type": "actor_shift", "subplots": ["Neelam-housing", "Vinod-family"]},
+        {"after_passage_index": 3, "type": "actor_shift", "subplots": ["Neelam-job", "Vinod-business"]},
+        {"after_passage_index": 4, "type": "actor_shift", "subplots": ["Neelam-job", "Vinod-business"]},
+        {"after_passage_index": 5, "type": "topic_shift", "note": "both on same bus — brief convergence"},
+        {"after_passage_index": 6, "type": "actor_shift", "subplots": ["Neelam-job", "Vinod-family"]},
+        {"after_passage_index": 7, "type": "actor_shift", "subplots": ["Neelam-job", "Vinod-family"]},
+        {"after_passage_index": 8, "type": "convergence", "note": "Neelam enters Vinod's shop — subplots merge"}
+      ],
+      "subplot_labels": ["Neelam-job", "Neelam-housing", "Vinod-business", "Vinod-family", "convergence"]
+    }
+  ],
+  "how_to_validate": {
+    "command": "python -B -m scripts.verification.validate_heuristics --mode subplots --annotation evaluation/fixtures/heuristic-validation/segment_subplots_annotated.json",
+    "acceptance": "Precision >= 0.70 AND Recall >= 0.60 on boundary detection across all three stories",
+    "note": "Until this gate passes, do NOT present segment_subplots() output as confirmed editorial evidence."
+  }
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "language": "en",
+    "issue": "reversed roles",
+    "scene": "Asha protected Dev after the hearing.",
+    "same": "Tara shielded Kabir when the trial ended.",
+    "counter": "Dev protected Asha after the hearing.",
+    "actor": "Asha",
+    "recipient": "Dev"
+  },
+  {
+    "language": "hi",
+    "issue": "negation",
+    "scene": "रीमा ने कबीर को धोखा दिया।",
+    "same": "काजल ने अमन को धोखा दिया।",
+    "counter": "रीमा ने कबीर को धोखा नहीं दिया।",
+    "actor": "रीमा",
+    "recipient": "कबीर"
+  },
+  {
+    "language": "mr",
+    "issue": "new beneficiary",
+    "scene": "मीराने सोहमला वाचवले.",
+    "same": "निशाने नीलला वाचवले.",
+    "counter": "मीराने सोहमला धमकी दिली.",
+    "actor": "मीरा",
+    "recipient": "सोहम"
+  },
+  {
+    "language": "mixed",
+    "issue": "reported threat",
+    "scene": "Sana ne Kunal ko dhamki di.",
+    "same": "Zara ne Ravi ko dhamkee di.",
+    "counter": "Sana ne kaha ki Kunal ko dhamki mili.",
+    "actor": "Sana",
+    "recipient": "Kunal"
+  },
+  {
+    "language": "en",
+    "issue": "common premise",
+    "scene": "The chairman disguised himself as a clerk to expose fraud.",
+    "same": "The director posed as a cleaner to uncover theft.",
+    "counter": "The chairman disguised himself as a clerk to escape his family."
+  },
+  {
+    "language": "hi",
+    "issue": "divergent consequences",
+    "scene": "मीना ने सबूत दिया। अदालत ने उसे छोड़ दिया।",
+    "same": "राधा के गवाह से उसकी रिहाई हुई।",
+    "counter": "मीना ने सबूत दिया। अदालत ने उसे जेल भेज दिया।"
+  }
+]

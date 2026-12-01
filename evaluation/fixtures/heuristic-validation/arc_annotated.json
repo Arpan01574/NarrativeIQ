@@ -1,0 +1,107 @@
+{
+  "version": "v1",
+  "created": "2026-11-29",
+  "purpose": "Ground-truth arc annotations for validating _infer_arc() (E9). Three test stories with ground-truth character arcs. Annotated by NarrativeIQ agent run 5.",
+  "annotation_guide": {
+    "arc_types": ["growth", "fall", "redemption", "static", "unknown"],
+    "acceptance": "Predicted arc matches annotated arc for >= 70% of characters across all stories",
+    "note": "Until this gate passes, do NOT present arc labels as confirmed editorial evidence."
+  },
+  "stories": [
+    {
+      "id": "ARC-01",
+      "title": "The Surgeon's Progress",
+      "language": "en",
+      "episodes": 5,
+      "passages": [
+        {"episode": "1", "text": "Dr. Chen entered the ward. He was impatient with nurses. He made two errors that morning. No patient suffered, but the charge nurse noted the incidents.", "speaker": ""},
+        {"episode": "1", "text": "'Dr. Chen,' said the registrar. 'The board wants a word.'", "speaker": "REGISTRAR"},
+        {"episode": "2", "text": "Chen attended the review panel alone. He answered every question directly. He acknowledged the errors without qualification.", "speaker": ""},
+        {"episode": "2", "text": "'You could have deflected,' the charge nurse told him afterward. 'I know,' said Chen.", "speaker": "CHEN"},
+        {"episode": "3", "text": "Chen requested a supervised rotation. His supervisor was twenty years younger. Chen said nothing about this to anyone.", "speaker": ""},
+        {"episode": "3", "text": "In his first supervised ward round Chen stopped twice to explain his reasoning to the junior doctors. This had not been his habit.", "speaker": ""},
+        {"episode": "4", "text": "The charge nurse noticed the difference. She said nothing formally, but she stopped noting incidents.", "speaker": ""},
+        {"episode": "4", "text": "'You've changed,' said the registrar. Chen said: 'I had to.'", "speaker": "CHEN"},
+        {"episode": "5", "text": "Chen was offered the ward lead position. He accepted. He called a staff meeting on his first day and asked for feedback.", "speaker": ""},
+        {"episode": "5", "text": "The charge nurse spoke first. What she said was difficult. Chen wrote it down.", "speaker": ""}
+      ],
+      "annotated_arcs": [
+        {
+          "character": "Chen",
+          "arc": "growth",
+          "evidence": "Multi-episode speaker, errors in ep1, acknowledgement in ep2, supervised rotation in ep3, changed behaviour by ep4, ward lead in ep5. Classic growth arc.",
+          "episodes_active": ["1", "2", "3", "4", "5"]
+        },
+        {
+          "character": "REGISTRAR",
+          "arc": "static",
+          "evidence": "Appears in ep1 and ep4. Low mention count. Functional role, no personal development.",
+          "episodes_active": ["1", "4"]
+        }
+      ]
+    },
+    {
+      "id": "ARC-02",
+      "title": "The Investor's Retreat",
+      "language": "en",
+      "episodes": 6,
+      "passages": [
+        {"episode": "1", "text": "Marcus led three companies. He was in every meeting. His assistant scheduled his calls six weeks in advance. He ate at his desk.", "speaker": ""},
+        {"episode": "2", "text": "'You're the most important person in the room at every room,' said his doctor. 'That's the problem.'", "speaker": "DOCTOR"},
+        {"episode": "2", "text": "Marcus dismissed the remark and took the next call.", "speaker": ""},
+        {"episode": "3", "text": "The first company's board voted to remove him. He had not seen it coming. The vote was 7 to 2.", "speaker": ""},
+        {"episode": "3", "text": "Marcus called his assistant. She did not answer. She had given two weeks' notice the previous Friday.", "speaker": ""},
+        {"episode": "4", "text": "The second company accepted his resignation by email while he was on the way to the third. He turned the car around.", "speaker": ""},
+        {"episode": "5", "text": "Marcus was in the third company's lobby when security asked for his lanyard. He handed it over.", "speaker": ""},
+        {"episode": "5", "text": "He went home at 2pm on a Tuesday for the first time in eleven years.", "speaker": ""},
+        {"episode": "6", "text": "Marcus appeared at no meeting that month. He read three books. He called his daughter twice.", "speaker": ""},
+        {"episode": "6", "text": "His daughter said: 'You sound different.' He said: 'I am. I think.'", "speaker": "MARCUS"}
+      ],
+      "annotated_arcs": [
+        {
+          "character": "Marcus",
+          "arc": "fall",
+          "evidence": "High presence in early episodes (ep1-3), loses all three companies, absent from public life by ep5-6. Classic fall arc — not redemption, as the story ends at the beginning of possible change, not after demonstrated change.",
+          "episodes_active": ["1", "2", "3", "4", "5", "6"],
+          "note": "Borderline growth/fall at end. Fall is correct because the professional loss is the arc driver. Any growth is implied, not shown."
+        },
+        {
+          "character": "DOCTOR",
+          "arc": "static",
+          "evidence": "Single-episode appearance (ep2), one line. No arc.",
+          "episodes_active": ["2"]
+        }
+      ]
+    },
+    {
+      "id": "ARC-03",
+      "title": "माफी का सफर",
+      "language": "hi",
+      "episodes": 5,
+      "passages": [
+        {"episode": "1", "text": "कविता ने अपनी बहन से दस साल से बात नहीं की थी। उसे याद था क्यों। उसे ये भी याद था कि गलती किसकी थी।", "speaker": ""},
+        {"episode": "2", "text": "कविता ने माँ के श्राद्ध में बहन को देखा। दोनों ने एक-दूसरे को नहीं पहचाना, या पहचानने का नाटक नहीं किया।", "speaker": ""},
+        {"episode": "2", "text": "शाम को कविता ने अपनी डायरी में लिखा: 'वो पहले से ज़्यादा थकी लगती है।'", "speaker": "KAVITA"},
+        {"episode": "3", "text": "कविता ने बहन के घर का पता निकाला। उसने तीन बार पत्र लिखा। तीनों को फाड़ दिया।", "speaker": ""},
+        {"episode": "3", "text": "चौथी बार उसने पत्र नहीं फाड़ा। उसने लिफाफे में डाला और बाहर जाकर डाकखाने में डाल दिया।", "speaker": ""},
+        {"episode": "4", "text": "बहन का जवाब तीन हफ्ते में आया। उसमें एक लाइन थी: 'मुझे खुशी हुई तुमने लिखा।'", "speaker": ""},
+        {"episode": "4", "text": "कविता ने वो पत्र बार-बार पढ़ा। फिर जवाब लिखा। इस बार बिना फाड़े।", "speaker": "KAVITA"},
+        {"episode": "5", "text": "दोनों बहनें मिलीं। वो जगह वही थी जहाँ उन्होंने आखिरी बार झगड़ा किया था।", "speaker": ""},
+        {"episode": "5", "text": "कविता ने माफी माँगी। बहन ने कहा, 'मुझे भी माफ करना।' वो काफी देर तक वहाँ रहीं।", "speaker": "KAVITA"}
+      ],
+      "annotated_arcs": [
+        {
+          "character": "KAVITA",
+          "arc": "redemption",
+          "evidence": "Estrangement in ep1, avoidance in ep2, three failed attempts then success in ep3, reconciliation in ep4-5. Clear redemption arc: past guilt, deliberate action, resolution.",
+          "episodes_active": ["1", "2", "3", "4", "5"]
+        }
+      ]
+    }
+  ],
+  "how_to_validate": {
+    "command": "python -B -m scripts.verification.validate_heuristics --mode arcs --annotation evaluation/fixtures/heuristic-validation/arc_annotated.json",
+    "acceptance": "Predicted arc matches annotated arc for >= 70% of characters (not 'unknown' predicted) across all three stories",
+    "note": "Until this gate passes, do NOT present _infer_arc() arc labels as confirmed editorial evidence."
+  }
+}
