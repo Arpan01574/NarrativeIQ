@@ -1,0 +1,529 @@
+dataset,catalogue,encoder,version,query,group,lang,kind,length,fmt,source_language,split_error,rank,flag,partial,other_flags,other_partials,citations,retrieval,shortlist,detailed,reason,split,any_warning
+final,25,minilm,v14,f3974903e6a9d73e0e60,9bdf10489123103816b3,en,parallel,compact,Screenplay,en,,1,1,0,2,0,450,3,3,1,Similar order and ending,,1
+final,25,minilm,v14,1278d6935d12b5561e2c,9bdf10489123103816b3,hi,cross,compact,Screenplay,en,,1,1,0,2,0,445,1,1,1,Shared sequence,,1
+final,25,minilm,v14,535a7ae664e07833c6a4,9bdf10489123103816b3,en,negative,compact,Screenplay,en,,,0,0,0,0,311,11,11,0,,,0
+final,25,minilm,v14,7f30b630958a3f5527fa,9bdf10489123103816b3,en,partial,compact,Screenplay,en,0,2,0,1,0,0,348,1,1,1,,5,1
+final,25,minilm,v14,880a9fa3ff601ad85631,072ee6c40200b184427e,en,parallel,compact,Audio Script,en,,1,1,0,0,0,454,1,1,1,Similar order and ending,,1
+final,25,minilm,v14,5a422a9b33d3b93c241b,072ee6c40200b184427e,mr,cross,compact,Audio Script,en,,1,1,0,1,0,365,1,1,1,Similar order and ending,,1
+final,25,minilm,v14,adf224402271ad640ac0,072ee6c40200b184427e,en,negative,compact,Audio Script,en,,,0,0,0,0,400,18,18,0,,,0
+final,25,minilm,v14,a5577bac324ca038fb6e,072ee6c40200b184427e,en,partial,compact,Audio Script,en,0,4,0,1,0,0,400,1,1,1,,5,1
+final,25,minilm,v14,68d8dbea84deb5e3e1fd,b4dc69087fd0318edf05,en,parallel,compact,Prose,en,,1,1,0,0,0,260,1,1,1,Similar order and ending,,1
+final,25,minilm,v14,60b62d4ac37b3fd67009,b4dc69087fd0318edf05,mixed,cross,compact,Prose,en,,,0,0,1,1,253,,,0,,,1
+final,25,minilm,v14,289f40ab8bcc2dee4d1b,b4dc69087fd0318edf05,en,negative,compact,Prose,en,,,0,0,0,0,214,12,12,0,,,0
+final,25,minilm,v14,22d35907990fdc8c61c0,b4dc69087fd0318edf05,en,partial,compact,Prose,en,,,0,0,0,0,287,13,13,0,,,0
+final,25,minilm,v14,3f6b3ae60f1687870920,1bd17ceb22b0be1e31b4,en,parallel,compact,Dialogue or Transcript,en,,1,1,0,0,1,328,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,minilm,v14,41a2e08e733efacfe2dc,1bd17ceb22b0be1e31b4,hi,cross,compact,Dialogue or Transcript,en,,1,1,0,0,0,323,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,minilm,v14,1ea5363b826959d30c10,1bd17ceb22b0be1e31b4,en,negative,compact,Dialogue or Transcript,en,,,0,0,0,1,362,,,0,,,1
+final,25,minilm,v14,ad81c569eafec2c70948,1bd17ceb22b0be1e31b4,en,partial,compact,Dialogue or Transcript,en,0,5,0,1,0,0,370,1,1,1,,5,1
+final,25,minilm,v14,e27babb82afc78b2c152,7574d3225c636136684f,en,parallel,compact,Mixed Script,en,,1,1,0,1,0,289,1,1,1,Similar order and ending,,1
+final,25,minilm,v14,b514da5bce0144e70e1b,7574d3225c636136684f,mr,cross,compact,Mixed Script,en,,1,0,0,0,0,391,1,1,1,,,0
+final,25,minilm,v14,4aa6c9154ce64c6a303f,7574d3225c636136684f,en,negative,compact,Mixed Script,en,,,0,0,0,0,364,,,0,,,0
+final,25,minilm,v14,c0a986875957fccad418,7574d3225c636136684f,en,partial,compact,Mixed Script,en,0,1,0,1,0,0,299,1,1,1,,5,1
+final,25,minilm,v14,6afecad863357d820b44,d60d21c13d66a142af75,hi,parallel,compact,Screenplay,hi,,1,0,1,0,0,336,1,1,1,,5,1
+final,25,minilm,v14,2c4887e53f424455bb05,d60d21c13d66a142af75,mixed,cross,compact,Screenplay,hi,,,0,0,0,0,283,2,2,1,,,0
+final,25,minilm,v14,bb5d3d4fc617cd8cec89,d60d21c13d66a142af75,hi,negative,compact,Screenplay,hi,,,0,0,0,0,262,17,17,0,,,0
+final,25,minilm,v14,6833e107505943290cba,d60d21c13d66a142af75,hi,partial,compact,Screenplay,hi,0,1,0,1,0,0,334,1,1,1,,5,1
+final,25,minilm,v14,99381afab68413e1514c,50c9ed4113c02ac99a03,hi,parallel,compact,Audio Script,hi,,1,1,0,1,0,304,1,1,1,Similar order and ending,,1
+final,25,minilm,v14,deeb7081590d4e08c2db,50c9ed4113c02ac99a03,en,cross,compact,Audio Script,hi,,1,1,0,0,0,391,1,1,1,Similar order and ending,,1
+final,25,minilm,v14,13d6660ce6084070cfac,50c9ed4113c02ac99a03,hi,negative,compact,Audio Script,hi,,,0,0,0,0,276,,,0,,,0
+final,25,minilm,v14,830e700d82589f02de33,50c9ed4113c02ac99a03,hi,partial,compact,Audio Script,hi,,1,1,0,0,0,270,1,1,1,Similar order and ending,,1
+final,25,minilm,v14,dba2b2d9741d669308b7,dbf33c046124d72e6ec2,hi,parallel,compact,Prose,hi,,,0,0,0,1,220,13,13,0,,,1
+final,25,minilm,v14,7f1bf005055a1a96a7a5,dbf33c046124d72e6ec2,mr,cross,compact,Prose,hi,,1,1,0,0,1,191,1,1,1,Similar order and ending,,1
+final,25,minilm,v14,f82a8319275fe9721fab,dbf33c046124d72e6ec2,hi,negative,compact,Prose,hi,,,0,0,0,0,178,,,0,,,0
+final,25,minilm,v14,e920303e80093b717f3e,dbf33c046124d72e6ec2,hi,partial,compact,Prose,hi,,,0,0,0,1,201,,,0,,,1
+final,25,minilm,v14,b642402331ff8771ea4c,6d50fe140a0fb9821512,hi,parallel,compact,Dialogue or Transcript,hi,,1,1,0,0,1,297,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,minilm,v14,2eaae159aab5568fc569,6d50fe140a0fb9821512,mixed,cross,compact,Dialogue or Transcript,hi,,,0,0,0,0,292,,,0,,,0
+final,25,minilm,v14,f8883feb31e9f0dd2103,6d50fe140a0fb9821512,hi,negative,compact,Dialogue or Transcript,hi,,,0,0,0,0,310,7,7,1,,,0
+final,25,minilm,v14,a96a069eec6fabb5147b,6d50fe140a0fb9821512,hi,partial,compact,Dialogue or Transcript,hi,0,4,0,1,0,0,313,1,1,1,,5,1
+final,25,minilm,v14,24d92b5858bb6a6eca55,d5a9dd7ab5de8662ed6e,hi,parallel,compact,Mixed Script,hi,,2,0,0,0,0,284,5,5,1,,,0
+final,25,minilm,v14,a4d92e9eda2b76e935bf,d5a9dd7ab5de8662ed6e,mixed,cross,compact,Mixed Script,hi,,,0,0,0,0,303,13,13,0,,,0
+final,25,minilm,v14,08fb70810d474af2282d,d5a9dd7ab5de8662ed6e,hi,negative,compact,Mixed Script,hi,,1,0,1,0,0,275,1,1,1,,5,1
+final,25,minilm,v14,e254cb4245ed3ae4e6be,d5a9dd7ab5de8662ed6e,hi,partial,compact,Mixed Script,hi,,,0,0,1,0,385,9,9,1,,,1
+final,25,minilm,v14,00bf25263a204a0b0da0,bf8f4d1f42142b8986a2,mr,parallel,compact,Screenplay,mr,,1,0,1,0,0,245,1,1,1,,5,1
+final,25,minilm,v14,4b019118211ce8c48c7e,bf8f4d1f42142b8986a2,en,cross,compact,Screenplay,mr,,1,1,0,0,0,394,1,1,1,Similar order and ending,,1
+final,25,minilm,v14,19ff17710dfb1fdda993,bf8f4d1f42142b8986a2,mr,negative,compact,Screenplay,mr,,,0,0,0,0,269,,,0,,,0
+final,25,minilm,v14,dc87d2f3f08f74c4ec35,bf8f4d1f42142b8986a2,mr,partial,compact,Screenplay,mr,,1,1,0,1,0,293,1,1,1,Similar order and ending,,1
+final,25,minilm,v14,86718f950254228bb8d9,fab1c49e1c8a54b50153,mr,parallel,compact,Audio Script,mr,,1,1,0,0,0,279,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,minilm,v14,76432bbc019c0f01d541,fab1c49e1c8a54b50153,hi,cross,compact,Audio Script,mr,,1,0,0,0,0,367,1,1,1,,,0
+final,25,minilm,v14,ed1e952ce3108cd50f98,fab1c49e1c8a54b50153,mr,negative,compact,Audio Script,mr,,,0,0,0,0,268,19,19,0,,,0
+final,25,minilm,v14,21d2c01aeb16926ee383,fab1c49e1c8a54b50153,mr,partial,compact,Audio Script,mr,0,1,0,1,0,0,272,1,1,1,,5,1
+final,25,minilm,v14,b363c058aaf1f78da68e,561c91e988e84b7ad3c8,mr,parallel,compact,Prose,mr,,1,1,0,0,0,233,1,1,1,Similar order and ending,,1
+final,25,minilm,v14,87afe1250018a9470d3e,561c91e988e84b7ad3c8,mixed,cross,compact,Prose,mr,,1,1,0,0,0,169,8,8,1,Sustained episode parallels through the resolution,,1
+final,25,minilm,v14,ff81324eeb809823506b,561c91e988e84b7ad3c8,mr,negative,compact,Prose,mr,,,0,0,0,0,212,,,0,,,0
+final,25,minilm,v14,25dcc11caf1e6bddf1d4,561c91e988e84b7ad3c8,mr,partial,compact,Prose,mr,0,2,0,1,0,0,141,1,1,1,,5,1
+final,25,minilm,v14,ee15d0f9162f993dbf29,44ccdc1e448263a76b57,mr,parallel,compact,Dialogue or Transcript,mr,,1,1,0,0,0,341,3,3,1,Similar order and ending,,1
+final,25,minilm,v14,27a04dff41e06385accc,44ccdc1e448263a76b57,hi,cross,compact,Dialogue or Transcript,mr,,1,0,1,1,0,313,1,1,1,,5,1
+final,25,minilm,v14,9622e571861e2529d9ef,44ccdc1e448263a76b57,mr,negative,compact,Dialogue or Transcript,mr,,,0,0,0,1,298,10,10,1,,,1
+final,25,minilm,v14,01dbb84c6b01561a2def,44ccdc1e448263a76b57,mr,partial,compact,Dialogue or Transcript,mr,,,0,0,0,0,324,10,10,1,,,0
+final,25,minilm,v14,61609d6c6e0277d3b4d5,1c9449b4835a69700f72,mr,parallel,compact,Mixed Script,mr,,1,1,0,1,1,242,1,1,1,Similar order and ending,,1
+final,25,minilm,v14,ca4276ecfcd67ecd6296,1c9449b4835a69700f72,en,cross,compact,Mixed Script,mr,,1,1,0,1,1,465,1,1,1,Shared sequence,,1
+final,25,minilm,v14,f562326e7d1852dc435b,1c9449b4835a69700f72,mr,negative,compact,Mixed Script,mr,,3,0,1,0,0,254,1,1,1,,5,1
+final,25,minilm,v14,206484aa5db6397d038f,1c9449b4835a69700f72,mr,partial,compact,Mixed Script,mr,0,5,0,1,1,0,320,1,1,1,,5,1
+final,25,minilm,v14,f8a9ffd5884a2016aabe,80fea1e4e2f6f8751e30,mixed,parallel,compact,Screenplay,mixed,,,0,0,2,0,381,,,0,,,1
+final,25,minilm,v14,b684eacc423d8437ae61,80fea1e4e2f6f8751e30,mr,cross,compact,Screenplay,mixed,,1,1,0,0,1,400,1,1,1,Shared sequence,,1
+final,25,minilm,v14,ec49959aa089b77c7a86,80fea1e4e2f6f8751e30,mixed,negative,compact,Screenplay,mixed,,,0,0,0,1,265,13,13,0,,,1
+final,25,minilm,v14,0625ba1543611af4c0c8,80fea1e4e2f6f8751e30,mixed,partial,compact,Screenplay,mixed,,,0,0,0,0,293,,,0,,,0
+final,25,minilm,v14,a36ad11b2fa342dd6dbd,ca950989d7696e5c35a0,mixed,parallel,compact,Audio Script,mixed,,,0,0,0,0,312,12,12,0,,,0
+final,25,minilm,v14,5634ca8b6ef2abda7a6d,ca950989d7696e5c35a0,en,cross,compact,Audio Script,mixed,,1,1,0,0,1,319,2,2,1,Sustained episode parallels through the resolution,,1
+final,25,minilm,v14,52065b3c2eb1d0a325e5,ca950989d7696e5c35a0,mixed,negative,compact,Audio Script,mixed,,2,0,1,0,0,284,1,1,1,,5,1
+final,25,minilm,v14,7dda7a9a297f2b58408f,ca950989d7696e5c35a0,mixed,partial,compact,Audio Script,mixed,,,0,0,0,1,306,,,0,,,1
+final,25,minilm,v14,928a6a6648f1b7bbd63c,6442ed54bef6d4ff4829,mixed,parallel,compact,Prose,mixed,,,0,0,0,0,213,,,0,,,0
+final,25,minilm,v14,e8217d4e29669b410036,6442ed54bef6d4ff4829,hi,cross,compact,Prose,mixed,,1,1,0,0,0,268,13,10,1,Sustained episode parallels through the resolution,,1
+final,25,minilm,v14,e416c07940faee63efd0,6442ed54bef6d4ff4829,mixed,negative,compact,Prose,mixed,,,0,0,0,0,149,15,15,0,,,0
+final,25,minilm,v14,80ad162394d7c913d455,6442ed54bef6d4ff4829,mixed,partial,compact,Prose,mixed,,,0,0,0,0,203,,,0,,,0
+final,25,minilm,v14,287bad229546a0eb16a7,f4895444b525a8d288e0,mixed,parallel,compact,Dialogue or Transcript,mixed,,1,1,0,0,0,285,2,2,1,Similar order and ending,,1
+final,25,minilm,v14,65625c917685a9441cec,f4895444b525a8d288e0,mr,cross,compact,Dialogue or Transcript,mixed,,,0,0,1,0,359,4,4,1,,,1
+final,25,minilm,v14,fcb913ff1a98ea1fc049,f4895444b525a8d288e0,mixed,negative,compact,Dialogue or Transcript,mixed,,3,0,1,0,0,268,1,1,1,,5,1
+final,25,minilm,v14,5fc3059b6e92e070d3da,f4895444b525a8d288e0,mixed,partial,compact,Dialogue or Transcript,mixed,,,0,0,0,0,267,9,9,1,,,0
+final,25,minilm,v14,572bcea2aca155efeaf7,20670d06db9a683fa182,mixed,parallel,compact,Mixed Script,mixed,,,0,0,0,0,257,20,10,1,,,0
+final,25,minilm,v14,8870ffb2c9f66ea75182,20670d06db9a683fa182,en,cross,compact,Mixed Script,mixed,,,0,0,0,0,335,,,0,,,0
+final,25,minilm,v14,4aecc774c85a912eb43b,20670d06db9a683fa182,mixed,negative,compact,Mixed Script,mixed,,,0,0,0,0,307,3,3,1,,,0
+final,25,minilm,v14,e79d86cc23c41878d1cf,20670d06db9a683fa182,mixed,partial,compact,Mixed Script,mixed,,,0,0,0,0,321,16,16,0,,,0
+final,25,minilm,v14,3222ec1f6bf53ce4464d,1a8526540cd3acbef036,en,parallel,full,Screenplay,en,,1,1,0,3,1,2098,1,1,1,Similar order and ending,,1
+final,25,minilm,v14,7f14b42de4ec06538bd6,1a8526540cd3acbef036,mixed,cross,full,Screenplay,en,,4,1,0,2,1,310,5,5,1,Similar order and ending,,1
+final,25,minilm,v14,639c351f73cb1416109f,1a8526540cd3acbef036,en,negative,full,Screenplay,en,,1,1,0,3,1,2088,1,1,1,Similar order and ending,,1
+final,25,minilm,v14,6fa7d99326a220cad240,1a8526540cd3acbef036,en,partial,full,Screenplay,en,,1,1,0,1,1,2013,1,1,1,Similar order and ending,,1
+final,25,minilm,v14,cef127cce8b9669c2875,a47a1a1fe12c7e05a9b5,mixed,parallel,full,Audio Script,mixed,,1,0,0,1,1,352,1,1,1,,,1
+final,25,minilm,v14,ad553d9724e4f689b3d5,a47a1a1fe12c7e05a9b5,hi,cross,full,Audio Script,mixed,,5,0,0,4,0,339,5,5,1,,,1
+final,25,minilm,v14,eb5b3bbd164418837668,a47a1a1fe12c7e05a9b5,mixed,negative,full,Audio Script,mixed,,1,1,0,1,1,342,1,1,1,Similar order and ending,,1
+final,25,minilm,v14,ca5cd0888bf92627d95a,a47a1a1fe12c7e05a9b5,mixed,partial,full,Audio Script,mixed,,1,0,0,1,1,350,1,1,1,,,1
+final,25,minilm,v14,9c00075ab45c6f20a683,96a7898389bec278c1c1,hi,parallel,full,Prose,hi,,1,0,0,1,0,279,1,1,1,,,1
+final,25,minilm,v14,5e6bee98be406de44f71,96a7898389bec278c1c1,mr,cross,full,Prose,hi,,2,0,0,1,0,465,2,2,1,,,1
+final,25,minilm,v14,797ccfd12901f1045ce9,96a7898389bec278c1c1,hi,negative,full,Prose,hi,,1,1,0,2,1,221,1,1,1,Similar order and ending,,1
+final,25,minilm,v14,823d39da25e3af8b37ac,96a7898389bec278c1c1,hi,partial,full,Prose,hi,,1,0,0,1,0,299,1,1,1,,,1
+final,25,minilm,v14,341c1d1a86f9e28bc64c,f06cdc3b8a42103a7d74,mr,parallel,full,Dialogue or Transcript,mr,,1,0,0,1,0,486,1,1,1,,,1
+final,25,minilm,v14,918535cc55cd023a7370,f06cdc3b8a42103a7d74,en,cross,full,Dialogue or Transcript,mr,,3,1,0,3,0,2132,3,3,1,Similar order and ending,,1
+final,25,minilm,v14,882a45a2ae6aa986d063,f06cdc3b8a42103a7d74,mr,negative,full,Dialogue or Transcript,mr,,1,1,0,3,0,531,1,1,1,Shared sequence,,1
+final,25,minilm,v14,f5d4d4024b84943a1ca4,f06cdc3b8a42103a7d74,mr,partial,full,Dialogue or Transcript,mr,,1,1,0,3,0,518,1,1,1,Shared sequence,,1
+final,25,minilm,v14,4f02386cbb333c020748,56b0c8e840bd052c7dcf,en,parallel,full,Mixed Script,en,,1,1,0,2,1,2130,2,2,1,Similar order and ending,,1
+final,25,minilm,v14,39ae4917ad8fedcc1c71,56b0c8e840bd052c7dcf,mixed,cross,full,Mixed Script,en,,2,1,0,1,1,289,3,3,1,Similar order and ending,,1
+final,25,minilm,v14,355c12f67fa164ba7bc2,56b0c8e840bd052c7dcf,en,negative,full,Mixed Script,en,,1,0,0,2,0,1696,2,2,1,,,1
+final,25,minilm,v14,2bbaa0a48188bcbe2b42,56b0c8e840bd052c7dcf,en,partial,full,Mixed Script,en,,1,1,0,3,1,2153,2,2,1,Similar order and ending,,1
+final,25,minilm,v15,f3974903e6a9d73e0e60,9bdf10489123103816b3,en,parallel,compact,Screenplay,en,,1,1,0,0,1,419,1,1,1,Similar order and ending,,1
+final,25,minilm,v15,1278d6935d12b5561e2c,9bdf10489123103816b3,hi,cross,compact,Screenplay,en,,1,1,0,0,0,442,1,1,1,Shared sequence,,1
+final,25,minilm,v15,535a7ae664e07833c6a4,9bdf10489123103816b3,en,negative,compact,Screenplay,en,,,0,0,0,0,272,11,11,0,,,0
+final,25,minilm,v15,7f30b630958a3f5527fa,9bdf10489123103816b3,en,partial,compact,Screenplay,en,0,2,0,1,1,0,349,2,2,1,,5,1
+final,25,minilm,v15,880a9fa3ff601ad85631,072ee6c40200b184427e,en,parallel,compact,Audio Script,en,,1,1,0,0,1,418,1,1,1,Similar order and ending,,1
+final,25,minilm,v15,5a422a9b33d3b93c241b,072ee6c40200b184427e,mr,cross,compact,Audio Script,en,,1,1,0,0,0,364,1,1,1,Similar order and ending,,1
+final,25,minilm,v15,adf224402271ad640ac0,072ee6c40200b184427e,en,negative,compact,Audio Script,en,,,0,0,0,0,412,18,18,0,,,0
+final,25,minilm,v15,a5577bac324ca038fb6e,072ee6c40200b184427e,en,partial,compact,Audio Script,en,0,4,0,1,0,0,400,1,1,1,,5,1
+final,25,minilm,v15,68d8dbea84deb5e3e1fd,b4dc69087fd0318edf05,en,parallel,compact,Prose,en,,1,1,0,0,1,250,1,1,1,Similar order and ending,,1
+final,25,minilm,v15,60b62d4ac37b3fd67009,b4dc69087fd0318edf05,mixed,cross,compact,Prose,en,,4,1,0,1,0,255,2,2,1,Sustained episode parallels through the resolution,,1
+final,25,minilm,v15,289f40ab8bcc2dee4d1b,b4dc69087fd0318edf05,en,negative,compact,Prose,en,,,0,0,0,0,214,8,8,1,,,0
+final,25,minilm,v15,22d35907990fdc8c61c0,b4dc69087fd0318edf05,en,partial,compact,Prose,en,0,4,0,1,1,0,279,2,2,1,,5,1
+final,25,minilm,v15,3f6b3ae60f1687870920,1bd17ceb22b0be1e31b4,en,parallel,compact,Dialogue or Transcript,en,,1,1,0,0,1,323,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,minilm,v15,41a2e08e733efacfe2dc,1bd17ceb22b0be1e31b4,hi,cross,compact,Dialogue or Transcript,en,,1,1,0,0,1,321,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,minilm,v15,1ea5363b826959d30c10,1bd17ceb22b0be1e31b4,en,negative,compact,Dialogue or Transcript,en,,,0,0,0,1,362,18,18,0,,,1
+final,25,minilm,v15,ad81c569eafec2c70948,1bd17ceb22b0be1e31b4,en,partial,compact,Dialogue or Transcript,en,0,5,0,1,0,0,370,1,1,1,,5,1
+final,25,minilm,v15,e27babb82afc78b2c152,7574d3225c636136684f,en,parallel,compact,Mixed Script,en,,1,1,0,0,1,292,1,1,1,Similar order and ending,,1
+final,25,minilm,v15,b514da5bce0144e70e1b,7574d3225c636136684f,mr,cross,compact,Mixed Script,en,,1,0,0,0,1,411,1,1,1,,,1
+final,25,minilm,v15,4aa6c9154ce64c6a303f,7574d3225c636136684f,en,negative,compact,Mixed Script,en,,,0,0,0,0,312,,,0,,,0
+final,25,minilm,v15,c0a986875957fccad418,7574d3225c636136684f,en,partial,compact,Mixed Script,en,0,2,0,1,1,0,294,2,2,1,,5,1
+final,25,minilm,v15,6afecad863357d820b44,d60d21c13d66a142af75,hi,parallel,compact,Screenplay,hi,,1,1,0,0,0,333,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,minilm,v15,2c4887e53f424455bb05,d60d21c13d66a142af75,mixed,cross,compact,Screenplay,hi,,1,1,0,0,0,328,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,minilm,v15,bb5d3d4fc617cd8cec89,d60d21c13d66a142af75,hi,negative,compact,Screenplay,hi,,,0,0,0,0,232,16,16,0,,,0
+final,25,minilm,v15,6833e107505943290cba,d60d21c13d66a142af75,hi,partial,compact,Screenplay,hi,1,1,0,1,0,0,324,1,1,1,,6,1
+final,25,minilm,v15,99381afab68413e1514c,50c9ed4113c02ac99a03,hi,parallel,compact,Audio Script,hi,,1,1,0,0,1,317,1,1,1,Similar order and ending,,1
+final,25,minilm,v15,deeb7081590d4e08c2db,50c9ed4113c02ac99a03,en,cross,compact,Audio Script,hi,,1,1,0,0,1,407,1,1,1,Similar order and ending,,1
+final,25,minilm,v15,13d6660ce6084070cfac,50c9ed4113c02ac99a03,hi,negative,compact,Audio Script,hi,,,0,0,0,0,276,,,0,,,0
+final,25,minilm,v15,830e700d82589f02de33,50c9ed4113c02ac99a03,hi,partial,compact,Audio Script,hi,,1,1,0,0,1,283,1,1,1,Similar order and ending,,1
+final,25,minilm,v15,dba2b2d9741d669308b7,dbf33c046124d72e6ec2,hi,parallel,compact,Prose,hi,,1,1,0,0,1,194,1,1,1,Similar order and ending,,1
+final,25,minilm,v15,7f1bf005055a1a96a7a5,dbf33c046124d72e6ec2,mr,cross,compact,Prose,hi,,1,1,0,0,1,210,1,1,1,Similar order and ending,,1
+final,25,minilm,v15,f82a8319275fe9721fab,dbf33c046124d72e6ec2,hi,negative,compact,Prose,hi,,,0,0,0,1,164,,,0,,,1
+final,25,minilm,v15,e920303e80093b717f3e,dbf33c046124d72e6ec2,hi,partial,compact,Prose,hi,,,0,0,0,1,178,,,0,,,1
+final,25,minilm,v15,b642402331ff8771ea4c,6d50fe140a0fb9821512,hi,parallel,compact,Dialogue or Transcript,hi,,1,1,0,0,1,296,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,minilm,v15,2eaae159aab5568fc569,6d50fe140a0fb9821512,mixed,cross,compact,Dialogue or Transcript,hi,,,0,0,0,0,292,20,20,0,,,0
+final,25,minilm,v15,f8883feb31e9f0dd2103,6d50fe140a0fb9821512,hi,negative,compact,Dialogue or Transcript,hi,,,0,0,0,0,310,7,7,1,,,0
+final,25,minilm,v15,a96a069eec6fabb5147b,6d50fe140a0fb9821512,hi,partial,compact,Dialogue or Transcript,hi,,4,1,0,0,1,314,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,minilm,v15,24d92b5858bb6a6eca55,d5a9dd7ab5de8662ed6e,hi,parallel,compact,Mixed Script,hi,,2,1,0,1,1,231,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,minilm,v15,a4d92e9eda2b76e935bf,d5a9dd7ab5de8662ed6e,mixed,cross,compact,Mixed Script,hi,,,0,0,0,1,270,6,6,1,,,1
+final,25,minilm,v15,08fb70810d474af2282d,d5a9dd7ab5de8662ed6e,hi,negative,compact,Mixed Script,hi,,1,1,0,1,1,261,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,minilm,v15,e254cb4245ed3ae4e6be,d5a9dd7ab5de8662ed6e,hi,partial,compact,Mixed Script,hi,0,3,0,1,1,0,363,2,2,1,,5,1
+final,25,minilm,v15,00bf25263a204a0b0da0,bf8f4d1f42142b8986a2,mr,parallel,compact,Screenplay,mr,,1,0,0,1,1,238,2,2,1,,,1
+final,25,minilm,v15,4b019118211ce8c48c7e,bf8f4d1f42142b8986a2,en,cross,compact,Screenplay,mr,,1,1,0,0,0,394,1,1,1,Similar order and ending,,1
+final,25,minilm,v15,19ff17710dfb1fdda993,bf8f4d1f42142b8986a2,mr,negative,compact,Screenplay,mr,,,0,0,0,0,292,,,0,,,0
+final,25,minilm,v15,dc87d2f3f08f74c4ec35,bf8f4d1f42142b8986a2,mr,partial,compact,Screenplay,mr,,1,1,0,0,1,303,1,1,1,Similar order and ending,,1
+final,25,minilm,v15,86718f950254228bb8d9,fab1c49e1c8a54b50153,mr,parallel,compact,Audio Script,mr,,1,1,0,0,1,267,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,minilm,v15,76432bbc019c0f01d541,fab1c49e1c8a54b50153,hi,cross,compact,Audio Script,mr,,1,1,0,0,1,406,1,1,1,Shared sequence,,1
+final,25,minilm,v15,ed1e952ce3108cd50f98,fab1c49e1c8a54b50153,mr,negative,compact,Audio Script,mr,,,0,0,1,0,261,13,13,0,,,1
+final,25,minilm,v15,21d2c01aeb16926ee383,fab1c49e1c8a54b50153,mr,partial,compact,Audio Script,mr,0,1,0,1,0,0,286,1,1,1,,5,1
+final,25,minilm,v15,b363c058aaf1f78da68e,561c91e988e84b7ad3c8,mr,parallel,compact,Prose,mr,,1,1,0,0,1,202,1,1,1,Similar order and ending,,1
+final,25,minilm,v15,87afe1250018a9470d3e,561c91e988e84b7ad3c8,mixed,cross,compact,Prose,mr,,2,1,0,0,1,158,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,minilm,v15,ff81324eeb809823506b,561c91e988e84b7ad3c8,mr,negative,compact,Prose,mr,,,0,0,0,0,212,,,0,,,0
+final,25,minilm,v15,25dcc11caf1e6bddf1d4,561c91e988e84b7ad3c8,mr,partial,compact,Prose,mr,0,2,0,1,0,0,141,1,1,1,,5,1
+final,25,minilm,v15,ee15d0f9162f993dbf29,44ccdc1e448263a76b57,mr,parallel,compact,Dialogue or Transcript,mr,,,0,0,1,0,338,2,2,1,,,1
+final,25,minilm,v15,27a04dff41e06385accc,44ccdc1e448263a76b57,hi,cross,compact,Dialogue or Transcript,mr,,1,1,0,0,0,306,1,1,1,Similar order and ending,,1
+final,25,minilm,v15,9622e571861e2529d9ef,44ccdc1e448263a76b57,mr,negative,compact,Dialogue or Transcript,mr,,,0,0,0,1,298,2,2,1,,,1
+final,25,minilm,v15,01dbb84c6b01561a2def,44ccdc1e448263a76b57,mr,partial,compact,Dialogue or Transcript,mr,,,0,0,0,0,339,11,11,0,,,0
+final,25,minilm,v15,61609d6c6e0277d3b4d5,1c9449b4835a69700f72,mr,parallel,compact,Mixed Script,mr,,1,1,0,0,1,241,1,1,1,Similar order and ending,,1
+final,25,minilm,v15,ca4276ecfcd67ecd6296,1c9449b4835a69700f72,en,cross,compact,Mixed Script,mr,,1,1,0,0,1,457,1,1,1,Shared sequence,,1
+final,25,minilm,v15,f562326e7d1852dc435b,1c9449b4835a69700f72,mr,negative,compact,Mixed Script,mr,,,0,0,0,0,248,,,0,,,0
+final,25,minilm,v15,206484aa5db6397d038f,1c9449b4835a69700f72,mr,partial,compact,Mixed Script,mr,0,5,0,1,0,0,330,1,1,1,,5,1
+final,25,minilm,v15,f8a9ffd5884a2016aabe,80fea1e4e2f6f8751e30,mixed,parallel,compact,Screenplay,mixed,,,0,0,1,0,373,5,5,1,,,1
+final,25,minilm,v15,b684eacc423d8437ae61,80fea1e4e2f6f8751e30,mr,cross,compact,Screenplay,mixed,,1,1,0,0,1,397,1,1,1,Shared sequence,,1
+final,25,minilm,v15,ec49959aa089b77c7a86,80fea1e4e2f6f8751e30,mixed,negative,compact,Screenplay,mixed,,,0,0,1,1,268,7,7,1,,,1
+final,25,minilm,v15,0625ba1543611af4c0c8,80fea1e4e2f6f8751e30,mixed,partial,compact,Screenplay,mixed,,,0,0,1,1,324,,,0,,,1
+final,25,minilm,v15,a36ad11b2fa342dd6dbd,ca950989d7696e5c35a0,mixed,parallel,compact,Audio Script,mixed,,,0,0,0,1,279,13,13,0,,,1
+final,25,minilm,v15,5634ca8b6ef2abda7a6d,ca950989d7696e5c35a0,en,cross,compact,Audio Script,mixed,,1,1,0,0,1,334,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,minilm,v15,52065b3c2eb1d0a325e5,ca950989d7696e5c35a0,mixed,negative,compact,Audio Script,mixed,,,0,0,0,1,299,6,6,1,,,1
+final,25,minilm,v15,7dda7a9a297f2b58408f,ca950989d7696e5c35a0,mixed,partial,compact,Audio Script,mixed,,,0,0,0,1,306,,,0,,,1
+final,25,minilm,v15,928a6a6648f1b7bbd63c,6442ed54bef6d4ff4829,mixed,parallel,compact,Prose,mixed,,2,1,0,0,1,184,12,10,1,Sustained episode parallels through the resolution,,1
+final,25,minilm,v15,e8217d4e29669b410036,6442ed54bef6d4ff4829,hi,cross,compact,Prose,mixed,,1,1,0,0,0,268,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,minilm,v15,e416c07940faee63efd0,6442ed54bef6d4ff4829,mixed,negative,compact,Prose,mixed,,,0,0,0,0,164,15,15,0,,,0
+final,25,minilm,v15,80ad162394d7c913d455,6442ed54bef6d4ff4829,mixed,partial,compact,Prose,mixed,,,0,0,0,1,206,10,10,1,,,1
+final,25,minilm,v15,287bad229546a0eb16a7,f4895444b525a8d288e0,mixed,parallel,compact,Dialogue or Transcript,mixed,,1,1,0,0,0,294,1,1,1,Similar order and ending,,1
+final,25,minilm,v15,65625c917685a9441cec,f4895444b525a8d288e0,mr,cross,compact,Dialogue or Transcript,mixed,,,0,0,1,1,336,3,3,1,,,1
+final,25,minilm,v15,fcb913ff1a98ea1fc049,f4895444b525a8d288e0,mixed,negative,compact,Dialogue or Transcript,mixed,,,0,0,0,0,275,17,17,0,,,0
+final,25,minilm,v15,5fc3059b6e92e070d3da,f4895444b525a8d288e0,mixed,partial,compact,Dialogue or Transcript,mixed,0,1,0,1,0,0,255,1,1,1,,5,1
+final,25,minilm,v15,572bcea2aca155efeaf7,20670d06db9a683fa182,mixed,parallel,compact,Mixed Script,mixed,,3,1,0,0,1,265,2,2,1,Sustained episode parallels through the resolution,,1
+final,25,minilm,v15,8870ffb2c9f66ea75182,20670d06db9a683fa182,en,cross,compact,Mixed Script,mixed,,1,1,0,0,0,366,1,1,1,Similar order and ending,,1
+final,25,minilm,v15,4aecc774c85a912eb43b,20670d06db9a683fa182,mixed,negative,compact,Mixed Script,mixed,,,0,0,0,0,295,1,1,1,,,0
+final,25,minilm,v15,e79d86cc23c41878d1cf,20670d06db9a683fa182,mixed,partial,compact,Mixed Script,mixed,,,0,0,0,1,282,11,11,0,,,1
+final,25,minilm,v15,3222ec1f6bf53ce4464d,1a8526540cd3acbef036,en,parallel,full,Screenplay,en,,1,1,0,0,0,1595,1,1,1,Similar order and ending,,1
+final,25,minilm,v15,7f14b42de4ec06538bd6,1a8526540cd3acbef036,mixed,cross,full,Screenplay,en,,4,0,0,1,1,292,4,4,1,,,1
+final,25,minilm,v15,639c351f73cb1416109f,1a8526540cd3acbef036,en,negative,full,Screenplay,en,,1,0,0,0,1,1556,1,1,1,,,1
+final,25,minilm,v15,6fa7d99326a220cad240,1a8526540cd3acbef036,en,partial,full,Screenplay,en,,1,0,0,0,0,1095,1,1,1,,,0
+final,25,minilm,v15,cef127cce8b9669c2875,a47a1a1fe12c7e05a9b5,mixed,parallel,full,Audio Script,mixed,,1,0,1,1,0,331,1,1,1,,5,1
+final,25,minilm,v15,ad553d9724e4f689b3d5,a47a1a1fe12c7e05a9b5,hi,cross,full,Audio Script,mixed,,,0,0,3,1,324,5,5,1,,,1
+final,25,minilm,v15,eb5b3bbd164418837668,a47a1a1fe12c7e05a9b5,mixed,negative,full,Audio Script,mixed,,1,0,0,0,0,329,1,1,1,,,0
+final,25,minilm,v15,ca5cd0888bf92627d95a,a47a1a1fe12c7e05a9b5,mixed,partial,full,Audio Script,mixed,,1,0,0,0,1,338,1,1,1,,,1
+final,25,minilm,v15,9c00075ab45c6f20a683,96a7898389bec278c1c1,hi,parallel,full,Prose,hi,,1,0,0,0,0,278,1,1,1,,,0
+final,25,minilm,v15,5e6bee98be406de44f71,96a7898389bec278c1c1,mr,cross,full,Prose,hi,,2,0,0,0,1,410,2,2,1,,,1
+final,25,minilm,v15,797ccfd12901f1045ce9,96a7898389bec278c1c1,hi,negative,full,Prose,hi,,1,0,0,0,1,208,1,1,1,,,1
+final,25,minilm,v15,823d39da25e3af8b37ac,96a7898389bec278c1c1,hi,partial,full,Prose,hi,,1,0,0,0,1,306,1,1,1,,,1
+final,25,minilm,v15,341c1d1a86f9e28bc64c,f06cdc3b8a42103a7d74,mr,parallel,full,Dialogue or Transcript,mr,,1,0,0,0,0,497,1,1,1,,,0
+final,25,minilm,v15,918535cc55cd023a7370,f06cdc3b8a42103a7d74,en,cross,full,Dialogue or Transcript,mr,,2,1,0,0,1,1186,3,3,1,Similar order and ending,,1
+final,25,minilm,v15,882a45a2ae6aa986d063,f06cdc3b8a42103a7d74,mr,negative,full,Dialogue or Transcript,mr,,1,0,0,0,0,484,1,1,1,,,0
+final,25,minilm,v15,f5d4d4024b84943a1ca4,f06cdc3b8a42103a7d74,mr,partial,full,Dialogue or Transcript,mr,,1,0,0,0,0,467,1,1,1,,,0
+final,25,minilm,v15,4f02386cbb333c020748,56b0c8e840bd052c7dcf,en,parallel,full,Mixed Script,en,,1,1,0,0,0,2120,1,1,1,Similar order and ending,,1
+final,25,minilm,v15,39ae4917ad8fedcc1c71,56b0c8e840bd052c7dcf,mixed,cross,full,Mixed Script,en,,3,0,0,1,1,283,2,2,1,,,1
+final,25,minilm,v15,355c12f67fa164ba7bc2,56b0c8e840bd052c7dcf,en,negative,full,Mixed Script,en,,,0,0,0,0,1112,2,2,1,,,0
+final,25,minilm,v15,2bbaa0a48188bcbe2b42,56b0c8e840bd052c7dcf,en,partial,full,Mixed Script,en,1,1,0,1,0,0,1661,1,1,1,,6,1
+final,25,bge_m3,v14,f3974903e6a9d73e0e60,9bdf10489123103816b3,en,parallel,compact,Screenplay,en,,1,1,0,1,0,413,2,2,1,Similar order and ending,,1
+final,25,bge_m3,v14,1278d6935d12b5561e2c,9bdf10489123103816b3,hi,cross,compact,Screenplay,en,,1,1,0,2,0,434,1,1,1,Shared sequence,,1
+final,25,bge_m3,v14,535a7ae664e07833c6a4,9bdf10489123103816b3,en,negative,compact,Screenplay,en,,5,0,1,0,0,379,1,1,1,,5,1
+final,25,bge_m3,v14,7f30b630958a3f5527fa,9bdf10489123103816b3,en,partial,compact,Screenplay,en,0,1,0,1,0,0,349,1,1,1,,5,1
+final,25,bge_m3,v14,880a9fa3ff601ad85631,072ee6c40200b184427e,en,parallel,compact,Audio Script,en,,1,1,0,0,1,434,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v14,5a422a9b33d3b93c241b,072ee6c40200b184427e,mr,cross,compact,Audio Script,en,,1,1,0,0,0,342,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v14,adf224402271ad640ac0,072ee6c40200b184427e,en,negative,compact,Audio Script,en,,,0,0,0,0,415,,,0,,,0
+final,25,bge_m3,v14,a5577bac324ca038fb6e,072ee6c40200b184427e,en,partial,compact,Audio Script,en,0,5,0,1,0,0,380,1,1,1,,5,1
+final,25,bge_m3,v14,68d8dbea84deb5e3e1fd,b4dc69087fd0318edf05,en,parallel,compact,Prose,en,,1,1,0,1,0,296,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v14,60b62d4ac37b3fd67009,b4dc69087fd0318edf05,mixed,cross,compact,Prose,en,,,0,0,1,0,220,,,0,,,1
+final,25,bge_m3,v14,289f40ab8bcc2dee4d1b,b4dc69087fd0318edf05,en,negative,compact,Prose,en,,1,0,0,0,0,233,2,2,1,,,0
+final,25,bge_m3,v14,22d35907990fdc8c61c0,b4dc69087fd0318edf05,en,partial,compact,Prose,en,0,4,0,1,0,0,293,2,2,1,,5,1
+final,25,bge_m3,v14,3f6b3ae60f1687870920,1bd17ceb22b0be1e31b4,en,parallel,compact,Dialogue or Transcript,en,,1,1,0,0,0,367,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,bge_m3,v14,41a2e08e733efacfe2dc,1bd17ceb22b0be1e31b4,hi,cross,compact,Dialogue or Transcript,en,,1,1,0,0,0,355,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v14,1ea5363b826959d30c10,1bd17ceb22b0be1e31b4,en,negative,compact,Dialogue or Transcript,en,,,0,0,0,1,367,,,0,,,1
+final,25,bge_m3,v14,ad81c569eafec2c70948,1bd17ceb22b0be1e31b4,en,partial,compact,Dialogue or Transcript,en,0,1,0,1,0,0,362,1,1,1,,5,1
+final,25,bge_m3,v14,e27babb82afc78b2c152,7574d3225c636136684f,en,parallel,compact,Mixed Script,en,,1,1,0,0,0,415,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v14,b514da5bce0144e70e1b,7574d3225c636136684f,mr,cross,compact,Mixed Script,en,,2,0,0,0,1,359,1,1,1,,,1
+final,25,bge_m3,v14,4aa6c9154ce64c6a303f,7574d3225c636136684f,en,negative,compact,Mixed Script,en,,,0,0,0,0,384,,,0,,,0
+final,25,bge_m3,v14,c0a986875957fccad418,7574d3225c636136684f,en,partial,compact,Mixed Script,en,0,5,0,1,0,0,367,1,1,1,,5,1
+final,25,bge_m3,v14,6afecad863357d820b44,d60d21c13d66a142af75,hi,parallel,compact,Screenplay,hi,,1,1,0,0,0,300,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v14,2c4887e53f424455bb05,d60d21c13d66a142af75,mixed,cross,compact,Screenplay,hi,,1,1,0,0,0,363,3,3,1,Similar order and ending,,1
+final,25,bge_m3,v14,bb5d3d4fc617cd8cec89,d60d21c13d66a142af75,hi,negative,compact,Screenplay,hi,,,0,0,0,0,307,17,17,0,,,0
+final,25,bge_m3,v14,6833e107505943290cba,d60d21c13d66a142af75,hi,partial,compact,Screenplay,hi,0,1,0,1,0,0,320,1,1,1,,5,1
+final,25,bge_m3,v14,99381afab68413e1514c,50c9ed4113c02ac99a03,hi,parallel,compact,Audio Script,hi,,1,1,0,1,0,324,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,bge_m3,v14,deeb7081590d4e08c2db,50c9ed4113c02ac99a03,en,cross,compact,Audio Script,hi,,1,1,0,0,0,447,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v14,13d6660ce6084070cfac,50c9ed4113c02ac99a03,hi,negative,compact,Audio Script,hi,,5,0,1,0,0,304,1,1,1,,5,1
+final,25,bge_m3,v14,830e700d82589f02de33,50c9ed4113c02ac99a03,hi,partial,compact,Audio Script,hi,0,5,0,1,0,0,280,2,2,1,,5,1
+final,25,bge_m3,v14,dba2b2d9741d669308b7,dbf33c046124d72e6ec2,hi,parallel,compact,Prose,hi,,1,1,0,0,0,169,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v14,7f1bf005055a1a96a7a5,dbf33c046124d72e6ec2,mr,cross,compact,Prose,hi,,1,1,0,0,0,231,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v14,f82a8319275fe9721fab,dbf33c046124d72e6ec2,hi,negative,compact,Prose,hi,,5,0,1,0,0,188,1,1,1,,5,1
+final,25,bge_m3,v14,e920303e80093b717f3e,dbf33c046124d72e6ec2,hi,partial,compact,Prose,hi,,,0,0,0,1,175,11,11,0,,,1
+final,25,bge_m3,v14,b642402331ff8771ea4c,6d50fe140a0fb9821512,hi,parallel,compact,Dialogue or Transcript,hi,,1,1,0,0,0,286,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,bge_m3,v14,2eaae159aab5568fc569,6d50fe140a0fb9821512,mixed,cross,compact,Dialogue or Transcript,hi,,,0,0,1,0,337,9,9,1,,,1
+final,25,bge_m3,v14,f8883feb31e9f0dd2103,6d50fe140a0fb9821512,hi,negative,compact,Dialogue or Transcript,hi,,,0,0,0,0,325,7,7,1,,,0
+final,25,bge_m3,v14,a96a069eec6fabb5147b,6d50fe140a0fb9821512,hi,partial,compact,Dialogue or Transcript,hi,0,5,0,1,0,0,307,1,1,1,,5,1
+final,25,bge_m3,v14,24d92b5858bb6a6eca55,d5a9dd7ab5de8662ed6e,hi,parallel,compact,Mixed Script,hi,,1,1,0,0,0,277,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,bge_m3,v14,a4d92e9eda2b76e935bf,d5a9dd7ab5de8662ed6e,mixed,cross,compact,Mixed Script,hi,,1,1,0,0,0,311,6,6,1,Sustained episode parallels through the resolution,,1
+final,25,bge_m3,v14,08fb70810d474af2282d,d5a9dd7ab5de8662ed6e,hi,negative,compact,Mixed Script,hi,,4,0,1,0,0,264,1,1,1,,5,1
+final,25,bge_m3,v14,e254cb4245ed3ae4e6be,d5a9dd7ab5de8662ed6e,hi,partial,compact,Mixed Script,hi,0,1,0,1,0,0,281,1,1,1,,5,1
+final,25,bge_m3,v14,00bf25263a204a0b0da0,bf8f4d1f42142b8986a2,mr,parallel,compact,Screenplay,mr,,1,1,0,0,0,298,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,bge_m3,v14,4b019118211ce8c48c7e,bf8f4d1f42142b8986a2,en,cross,compact,Screenplay,mr,,1,1,0,0,0,410,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v14,19ff17710dfb1fdda993,bf8f4d1f42142b8986a2,mr,negative,compact,Screenplay,mr,,,0,0,0,1,309,,,0,,,1
+final,25,bge_m3,v14,dc87d2f3f08f74c4ec35,bf8f4d1f42142b8986a2,mr,partial,compact,Screenplay,mr,,1,1,0,0,0,309,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,bge_m3,v14,86718f950254228bb8d9,fab1c49e1c8a54b50153,mr,parallel,compact,Audio Script,mr,,1,1,0,0,0,309,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,bge_m3,v14,76432bbc019c0f01d541,fab1c49e1c8a54b50153,hi,cross,compact,Audio Script,mr,,1,0,0,0,0,412,1,1,1,,,0
+final,25,bge_m3,v14,ed1e952ce3108cd50f98,fab1c49e1c8a54b50153,mr,negative,compact,Audio Script,mr,,,0,0,0,0,264,,,0,,,0
+final,25,bge_m3,v14,21d2c01aeb16926ee383,fab1c49e1c8a54b50153,mr,partial,compact,Audio Script,mr,0,1,0,1,1,0,318,1,1,1,,5,1
+final,25,bge_m3,v14,b363c058aaf1f78da68e,561c91e988e84b7ad3c8,mr,parallel,compact,Prose,mr,,1,1,0,0,0,256,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v14,87afe1250018a9470d3e,561c91e988e84b7ad3c8,mixed,cross,compact,Prose,mr,,,0,0,0,1,210,11,11,0,,,1
+final,25,bge_m3,v14,ff81324eeb809823506b,561c91e988e84b7ad3c8,mr,negative,compact,Prose,mr,,,0,0,0,0,221,,,0,,,0
+final,25,bge_m3,v14,25dcc11caf1e6bddf1d4,561c91e988e84b7ad3c8,mr,partial,compact,Prose,mr,0,1,0,1,0,0,165,1,1,1,,5,1
+final,25,bge_m3,v14,ee15d0f9162f993dbf29,44ccdc1e448263a76b57,mr,parallel,compact,Dialogue or Transcript,mr,,1,1,0,0,0,363,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v14,27a04dff41e06385accc,44ccdc1e448263a76b57,hi,cross,compact,Dialogue or Transcript,mr,,1,1,0,0,0,334,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v14,9622e571861e2529d9ef,44ccdc1e448263a76b57,mr,negative,compact,Dialogue or Transcript,mr,,5,0,1,0,0,303,1,1,1,,5,1
+final,25,bge_m3,v14,01dbb84c6b01561a2def,44ccdc1e448263a76b57,mr,partial,compact,Dialogue or Transcript,mr,0,1,0,1,0,0,317,1,1,1,,5,1
+final,25,bge_m3,v14,61609d6c6e0277d3b4d5,1c9449b4835a69700f72,mr,parallel,compact,Mixed Script,mr,,1,1,0,1,1,233,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v14,ca4276ecfcd67ecd6296,1c9449b4835a69700f72,en,cross,compact,Mixed Script,mr,,1,1,0,0,1,431,1,1,1,Shared sequence,,1
+final,25,bge_m3,v14,f562326e7d1852dc435b,1c9449b4835a69700f72,mr,negative,compact,Mixed Script,mr,,5,0,1,0,0,259,1,1,1,,5,1
+final,25,bge_m3,v14,206484aa5db6397d038f,1c9449b4835a69700f72,mr,partial,compact,Mixed Script,mr,0,5,0,1,1,0,253,1,1,1,,5,1
+final,25,bge_m3,v14,f8a9ffd5884a2016aabe,80fea1e4e2f6f8751e30,mixed,parallel,compact,Screenplay,mixed,,2,1,0,0,1,283,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,bge_m3,v14,b684eacc423d8437ae61,80fea1e4e2f6f8751e30,mr,cross,compact,Screenplay,mixed,,1,1,0,0,0,429,1,1,1,Shared sequence,,1
+final,25,bge_m3,v14,ec49959aa089b77c7a86,80fea1e4e2f6f8751e30,mixed,negative,compact,Screenplay,mixed,,5,0,1,0,0,291,1,1,1,,5,1
+final,25,bge_m3,v14,0625ba1543611af4c0c8,80fea1e4e2f6f8751e30,mixed,partial,compact,Screenplay,mixed,0,5,0,1,0,0,274,1,1,1,,5,1
+final,25,bge_m3,v14,a36ad11b2fa342dd6dbd,ca950989d7696e5c35a0,mixed,parallel,compact,Audio Script,mixed,,2,1,0,0,0,289,2,2,1,Sustained episode parallels through the resolution,,1
+final,25,bge_m3,v14,5634ca8b6ef2abda7a6d,ca950989d7696e5c35a0,en,cross,compact,Audio Script,mixed,,1,1,0,0,1,361,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,bge_m3,v14,52065b3c2eb1d0a325e5,ca950989d7696e5c35a0,mixed,negative,compact,Audio Script,mixed,,5,0,1,0,0,284,1,1,1,,5,1
+final,25,bge_m3,v14,7dda7a9a297f2b58408f,ca950989d7696e5c35a0,mixed,partial,compact,Audio Script,mixed,0,5,0,1,0,0,297,2,2,1,,5,1
+final,25,bge_m3,v14,928a6a6648f1b7bbd63c,6442ed54bef6d4ff4829,mixed,parallel,compact,Prose,mixed,,1,1,0,0,0,215,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,bge_m3,v14,e8217d4e29669b410036,6442ed54bef6d4ff4829,hi,cross,compact,Prose,mixed,,1,1,0,0,0,298,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,bge_m3,v14,e416c07940faee63efd0,6442ed54bef6d4ff4829,mixed,negative,compact,Prose,mixed,,,0,0,0,0,222,14,14,0,,,0
+final,25,bge_m3,v14,80ad162394d7c913d455,6442ed54bef6d4ff4829,mixed,partial,compact,Prose,mixed,,,0,0,0,0,244,5,5,1,,,0
+final,25,bge_m3,v14,287bad229546a0eb16a7,f4895444b525a8d288e0,mixed,parallel,compact,Dialogue or Transcript,mixed,,1,1,0,0,0,322,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v14,65625c917685a9441cec,f4895444b525a8d288e0,mr,cross,compact,Dialogue or Transcript,mixed,,1,0,0,0,0,356,3,3,1,,,0
+final,25,bge_m3,v14,fcb913ff1a98ea1fc049,f4895444b525a8d288e0,mixed,negative,compact,Dialogue or Transcript,mixed,,5,0,1,0,0,297,1,1,1,,5,1
+final,25,bge_m3,v14,5fc3059b6e92e070d3da,f4895444b525a8d288e0,mixed,partial,compact,Dialogue or Transcript,mixed,,1,1,0,0,0,252,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,bge_m3,v14,572bcea2aca155efeaf7,20670d06db9a683fa182,mixed,parallel,compact,Mixed Script,mixed,,1,1,0,0,0,319,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,bge_m3,v14,8870ffb2c9f66ea75182,20670d06db9a683fa182,en,cross,compact,Mixed Script,mixed,,1,0,0,0,0,403,6,6,1,,,0
+final,25,bge_m3,v14,4aecc774c85a912eb43b,20670d06db9a683fa182,mixed,negative,compact,Mixed Script,mixed,,5,0,1,1,0,263,1,1,1,,5,1
+final,25,bge_m3,v14,e79d86cc23c41878d1cf,20670d06db9a683fa182,mixed,partial,compact,Mixed Script,mixed,,,0,0,0,0,285,7,7,1,,,0
+final,25,bge_m3,v14,3222ec1f6bf53ce4464d,1a8526540cd3acbef036,en,parallel,full,Screenplay,en,,1,1,0,4,0,2102,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v14,7f14b42de4ec06538bd6,1a8526540cd3acbef036,mixed,cross,full,Screenplay,en,,2,1,0,2,0,317,2,2,1,Similar order and ending,,1
+final,25,bge_m3,v14,639c351f73cb1416109f,1a8526540cd3acbef036,en,negative,full,Screenplay,en,,1,1,0,3,1,2098,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v14,6fa7d99326a220cad240,1a8526540cd3acbef036,en,partial,full,Screenplay,en,,1,1,0,1,0,2000,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v14,cef127cce8b9669c2875,a47a1a1fe12c7e05a9b5,mixed,parallel,full,Audio Script,mixed,,1,0,0,2,0,345,1,1,1,,,1
+final,25,bge_m3,v14,ad553d9724e4f689b3d5,a47a1a1fe12c7e05a9b5,hi,cross,full,Audio Script,mixed,,,0,0,4,1,368,5,5,1,,,1
+final,25,bge_m3,v14,eb5b3bbd164418837668,a47a1a1fe12c7e05a9b5,mixed,negative,full,Audio Script,mixed,,1,1,0,2,0,333,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v14,ca5cd0888bf92627d95a,a47a1a1fe12c7e05a9b5,mixed,partial,full,Audio Script,mixed,,1,0,0,1,0,343,1,1,1,,,1
+final,25,bge_m3,v14,9c00075ab45c6f20a683,96a7898389bec278c1c1,hi,parallel,full,Prose,hi,,1,0,0,1,0,279,1,1,1,,,1
+final,25,bge_m3,v14,5e6bee98be406de44f71,96a7898389bec278c1c1,mr,cross,full,Prose,hi,,2,0,0,1,1,465,2,2,1,,,1
+final,25,bge_m3,v14,797ccfd12901f1045ce9,96a7898389bec278c1c1,hi,negative,full,Prose,hi,,1,1,0,3,1,261,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v14,823d39da25e3af8b37ac,96a7898389bec278c1c1,hi,partial,full,Prose,hi,,1,0,0,1,0,299,1,1,1,,,1
+final,25,bge_m3,v14,341c1d1a86f9e28bc64c,f06cdc3b8a42103a7d74,mr,parallel,full,Dialogue or Transcript,mr,,1,0,0,1,1,500,1,1,1,,,1
+final,25,bge_m3,v14,918535cc55cd023a7370,f06cdc3b8a42103a7d74,en,cross,full,Dialogue or Transcript,mr,,3,1,0,4,0,2149,3,3,1,Similar order and ending,,1
+final,25,bge_m3,v14,882a45a2ae6aa986d063,f06cdc3b8a42103a7d74,mr,negative,full,Dialogue or Transcript,mr,,1,1,0,3,1,579,1,1,1,Shared sequence,,1
+final,25,bge_m3,v14,f5d4d4024b84943a1ca4,f06cdc3b8a42103a7d74,mr,partial,full,Dialogue or Transcript,mr,,1,1,0,3,1,568,1,1,1,Shared sequence,,1
+final,25,bge_m3,v14,4f02386cbb333c020748,56b0c8e840bd052c7dcf,en,parallel,full,Mixed Script,en,,1,1,0,3,0,2139,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v14,39ae4917ad8fedcc1c71,56b0c8e840bd052c7dcf,mixed,cross,full,Mixed Script,en,,2,1,0,3,0,325,2,2,1,Similar order and ending,,1
+final,25,bge_m3,v14,355c12f67fa164ba7bc2,56b0c8e840bd052c7dcf,en,negative,full,Mixed Script,en,,,0,0,3,1,1138,2,2,1,,,1
+final,25,bge_m3,v14,2bbaa0a48188bcbe2b42,56b0c8e840bd052c7dcf,en,partial,full,Mixed Script,en,,1,1,0,4,0,2162,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v15,f3974903e6a9d73e0e60,9bdf10489123103816b3,en,parallel,compact,Screenplay,en,,1,1,0,0,0,381,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v15,1278d6935d12b5561e2c,9bdf10489123103816b3,hi,cross,compact,Screenplay,en,,1,1,0,0,0,394,1,1,1,Shared sequence,,1
+final,25,bge_m3,v15,535a7ae664e07833c6a4,9bdf10489123103816b3,en,negative,compact,Screenplay,en,,,0,0,0,0,387,9,9,1,,,0
+final,25,bge_m3,v15,7f30b630958a3f5527fa,9bdf10489123103816b3,en,partial,compact,Screenplay,en,0,2,0,1,0,0,314,1,1,1,,5,1
+final,25,bge_m3,v15,880a9fa3ff601ad85631,072ee6c40200b184427e,en,parallel,compact,Audio Script,en,,1,1,0,0,0,433,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v15,5a422a9b33d3b93c241b,072ee6c40200b184427e,mr,cross,compact,Audio Script,en,,1,1,0,0,0,346,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v15,adf224402271ad640ac0,072ee6c40200b184427e,en,negative,compact,Audio Script,en,,,0,0,0,0,415,,,0,,,0
+final,25,bge_m3,v15,a5577bac324ca038fb6e,072ee6c40200b184427e,en,partial,compact,Audio Script,en,0,4,0,1,0,0,351,1,1,1,,5,1
+final,25,bge_m3,v15,68d8dbea84deb5e3e1fd,b4dc69087fd0318edf05,en,parallel,compact,Prose,en,,1,1,0,0,0,268,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v15,60b62d4ac37b3fd67009,b4dc69087fd0318edf05,mixed,cross,compact,Prose,en,,2,1,0,0,1,239,2,2,1,Sustained episode parallels through the resolution,,1
+final,25,bge_m3,v15,289f40ab8bcc2dee4d1b,b4dc69087fd0318edf05,en,negative,compact,Prose,en,,1,0,0,0,0,233,1,1,1,,,0
+final,25,bge_m3,v15,22d35907990fdc8c61c0,b4dc69087fd0318edf05,en,partial,compact,Prose,en,0,4,0,1,0,0,286,1,1,1,,5,1
+final,25,bge_m3,v15,3f6b3ae60f1687870920,1bd17ceb22b0be1e31b4,en,parallel,compact,Dialogue or Transcript,en,,1,1,0,0,0,333,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,bge_m3,v15,41a2e08e733efacfe2dc,1bd17ceb22b0be1e31b4,hi,cross,compact,Dialogue or Transcript,en,,1,1,0,0,0,318,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v15,1ea5363b826959d30c10,1bd17ceb22b0be1e31b4,en,negative,compact,Dialogue or Transcript,en,,,0,0,0,0,395,,,0,,,0
+final,25,bge_m3,v15,ad81c569eafec2c70948,1bd17ceb22b0be1e31b4,en,partial,compact,Dialogue or Transcript,en,0,1,0,1,1,0,372,1,1,1,,5,1
+final,25,bge_m3,v15,e27babb82afc78b2c152,7574d3225c636136684f,en,parallel,compact,Mixed Script,en,,1,1,0,0,0,318,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v15,b514da5bce0144e70e1b,7574d3225c636136684f,mr,cross,compact,Mixed Script,en,,2,0,0,0,1,330,1,1,1,,,1
+final,25,bge_m3,v15,4aa6c9154ce64c6a303f,7574d3225c636136684f,en,negative,compact,Mixed Script,en,,,0,0,0,0,384,,,0,,,0
+final,25,bge_m3,v15,c0a986875957fccad418,7574d3225c636136684f,en,partial,compact,Mixed Script,en,0,5,0,1,0,0,295,1,1,1,,5,1
+final,25,bge_m3,v15,6afecad863357d820b44,d60d21c13d66a142af75,hi,parallel,compact,Screenplay,hi,,1,1,0,0,0,300,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v15,2c4887e53f424455bb05,d60d21c13d66a142af75,mixed,cross,compact,Screenplay,hi,,1,1,0,0,0,329,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v15,bb5d3d4fc617cd8cec89,d60d21c13d66a142af75,hi,negative,compact,Screenplay,hi,,,0,0,0,0,307,9,9,1,,,0
+final,25,bge_m3,v15,6833e107505943290cba,d60d21c13d66a142af75,hi,partial,compact,Screenplay,hi,0,1,0,1,0,0,303,1,1,1,,5,1
+final,25,bge_m3,v15,99381afab68413e1514c,50c9ed4113c02ac99a03,hi,parallel,compact,Audio Script,hi,,1,1,0,0,1,288,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,bge_m3,v15,deeb7081590d4e08c2db,50c9ed4113c02ac99a03,en,cross,compact,Audio Script,hi,,1,1,0,0,0,440,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v15,13d6660ce6084070cfac,50c9ed4113c02ac99a03,hi,negative,compact,Audio Script,hi,,,0,0,0,0,295,,,0,,,0
+final,25,bge_m3,v15,830e700d82589f02de33,50c9ed4113c02ac99a03,hi,partial,compact,Audio Script,hi,0,5,0,1,0,0,234,1,1,1,,5,1
+final,25,bge_m3,v15,dba2b2d9741d669308b7,dbf33c046124d72e6ec2,hi,parallel,compact,Prose,hi,,1,1,0,0,1,180,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v15,7f1bf005055a1a96a7a5,dbf33c046124d72e6ec2,mr,cross,compact,Prose,hi,,1,1,0,0,1,207,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v15,f82a8319275fe9721fab,dbf33c046124d72e6ec2,hi,negative,compact,Prose,hi,,,0,0,0,1,201,,,0,,,1
+final,25,bge_m3,v15,e920303e80093b717f3e,dbf33c046124d72e6ec2,hi,partial,compact,Prose,hi,1,5,0,1,0,0,138,1,1,1,,6,1
+final,25,bge_m3,v15,b642402331ff8771ea4c,6d50fe140a0fb9821512,hi,parallel,compact,Dialogue or Transcript,hi,,1,1,0,0,1,249,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,bge_m3,v15,2eaae159aab5568fc569,6d50fe140a0fb9821512,mixed,cross,compact,Dialogue or Transcript,hi,,,0,0,0,0,320,7,7,1,,,0
+final,25,bge_m3,v15,f8883feb31e9f0dd2103,6d50fe140a0fb9821512,hi,negative,compact,Dialogue or Transcript,hi,,,0,0,0,0,325,7,7,1,,,0
+final,25,bge_m3,v15,a96a069eec6fabb5147b,6d50fe140a0fb9821512,hi,partial,compact,Dialogue or Transcript,hi,0,5,0,1,0,0,307,1,1,1,,5,1
+final,25,bge_m3,v15,24d92b5858bb6a6eca55,d5a9dd7ab5de8662ed6e,hi,parallel,compact,Mixed Script,hi,,1,1,0,0,1,265,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,bge_m3,v15,a4d92e9eda2b76e935bf,d5a9dd7ab5de8662ed6e,mixed,cross,compact,Mixed Script,hi,,1,1,0,0,1,272,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,bge_m3,v15,08fb70810d474af2282d,d5a9dd7ab5de8662ed6e,hi,negative,compact,Mixed Script,hi,,4,1,0,0,0,200,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,bge_m3,v15,e254cb4245ed3ae4e6be,d5a9dd7ab5de8662ed6e,hi,partial,compact,Mixed Script,hi,0,1,0,1,1,0,247,1,1,1,,5,1
+final,25,bge_m3,v15,00bf25263a204a0b0da0,bf8f4d1f42142b8986a2,mr,parallel,compact,Screenplay,mr,,1,1,0,0,1,282,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,bge_m3,v15,4b019118211ce8c48c7e,bf8f4d1f42142b8986a2,en,cross,compact,Screenplay,mr,,1,1,0,0,0,366,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v15,19ff17710dfb1fdda993,bf8f4d1f42142b8986a2,mr,negative,compact,Screenplay,mr,,,0,0,0,1,322,,,0,,,1
+final,25,bge_m3,v15,dc87d2f3f08f74c4ec35,bf8f4d1f42142b8986a2,mr,partial,compact,Screenplay,mr,,1,1,0,0,1,293,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,bge_m3,v15,86718f950254228bb8d9,fab1c49e1c8a54b50153,mr,parallel,compact,Audio Script,mr,,1,1,0,0,1,246,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,bge_m3,v15,76432bbc019c0f01d541,fab1c49e1c8a54b50153,hi,cross,compact,Audio Script,mr,,1,1,0,0,1,445,1,1,1,Shared sequence,,1
+final,25,bge_m3,v15,ed1e952ce3108cd50f98,fab1c49e1c8a54b50153,mr,negative,compact,Audio Script,mr,,,0,0,0,0,223,19,19,0,,,0
+final,25,bge_m3,v15,21d2c01aeb16926ee383,fab1c49e1c8a54b50153,mr,partial,compact,Audio Script,mr,0,1,0,1,1,0,280,2,2,1,,5,1
+final,25,bge_m3,v15,b363c058aaf1f78da68e,561c91e988e84b7ad3c8,mr,parallel,compact,Prose,mr,,1,1,0,0,1,186,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v15,87afe1250018a9470d3e,561c91e988e84b7ad3c8,mixed,cross,compact,Prose,mr,,1,1,0,0,0,192,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v15,ff81324eeb809823506b,561c91e988e84b7ad3c8,mr,negative,compact,Prose,mr,,,0,0,0,0,199,,,0,,,0
+final,25,bge_m3,v15,25dcc11caf1e6bddf1d4,561c91e988e84b7ad3c8,mr,partial,compact,Prose,mr,0,1,0,1,1,0,136,1,1,1,,5,1
+final,25,bge_m3,v15,ee15d0f9162f993dbf29,44ccdc1e448263a76b57,mr,parallel,compact,Dialogue or Transcript,mr,,1,1,0,0,0,339,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v15,27a04dff41e06385accc,44ccdc1e448263a76b57,hi,cross,compact,Dialogue or Transcript,mr,,1,1,0,0,1,285,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v15,9622e571861e2529d9ef,44ccdc1e448263a76b57,mr,negative,compact,Dialogue or Transcript,mr,,5,0,0,0,0,307,3,3,1,,,0
+final,25,bge_m3,v15,01dbb84c6b01561a2def,44ccdc1e448263a76b57,mr,partial,compact,Dialogue or Transcript,mr,0,1,0,1,0,0,328,1,1,1,,5,1
+final,25,bge_m3,v15,61609d6c6e0277d3b4d5,1c9449b4835a69700f72,mr,parallel,compact,Mixed Script,mr,,1,1,0,0,1,197,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v15,ca4276ecfcd67ecd6296,1c9449b4835a69700f72,en,cross,compact,Mixed Script,mr,,1,1,0,0,1,384,1,1,1,Shared sequence,,1
+final,25,bge_m3,v15,f562326e7d1852dc435b,1c9449b4835a69700f72,mr,negative,compact,Mixed Script,mr,,,0,0,0,0,253,,,0,,,0
+final,25,bge_m3,v15,206484aa5db6397d038f,1c9449b4835a69700f72,mr,partial,compact,Mixed Script,mr,0,4,0,1,0,0,185,1,1,1,,5,1
+final,25,bge_m3,v15,f8a9ffd5884a2016aabe,80fea1e4e2f6f8751e30,mixed,parallel,compact,Screenplay,mixed,,2,1,0,0,1,311,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,bge_m3,v15,b684eacc423d8437ae61,80fea1e4e2f6f8751e30,mr,cross,compact,Screenplay,mixed,,1,1,0,0,1,427,1,1,1,Shared sequence,,1
+final,25,bge_m3,v15,ec49959aa089b77c7a86,80fea1e4e2f6f8751e30,mixed,negative,compact,Screenplay,mixed,,,0,0,0,0,243,12,12,0,,,0
+final,25,bge_m3,v15,0625ba1543611af4c0c8,80fea1e4e2f6f8751e30,mixed,partial,compact,Screenplay,mixed,,,0,0,0,1,326,9,9,1,,,1
+final,25,bge_m3,v15,a36ad11b2fa342dd6dbd,ca950989d7696e5c35a0,mixed,parallel,compact,Audio Script,mixed,,2,1,0,0,0,308,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,bge_m3,v15,5634ca8b6ef2abda7a6d,ca950989d7696e5c35a0,en,cross,compact,Audio Script,mixed,,1,1,0,0,1,340,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,bge_m3,v15,52065b3c2eb1d0a325e5,ca950989d7696e5c35a0,mixed,negative,compact,Audio Script,mixed,,4,0,0,0,0,271,1,1,1,,,0
+final,25,bge_m3,v15,7dda7a9a297f2b58408f,ca950989d7696e5c35a0,mixed,partial,compact,Audio Script,mixed,,,0,0,0,0,312,,,0,,,0
+final,25,bge_m3,v15,928a6a6648f1b7bbd63c,6442ed54bef6d4ff4829,mixed,parallel,compact,Prose,mixed,,2,0,1,0,0,159,1,1,1,,5,1
+final,25,bge_m3,v15,e8217d4e29669b410036,6442ed54bef6d4ff4829,hi,cross,compact,Prose,mixed,,1,1,0,0,1,263,2,2,1,Sustained episode parallels through the resolution,,1
+final,25,bge_m3,v15,e416c07940faee63efd0,6442ed54bef6d4ff4829,mixed,negative,compact,Prose,mixed,,,0,0,0,0,222,15,15,0,,,0
+final,25,bge_m3,v15,80ad162394d7c913d455,6442ed54bef6d4ff4829,mixed,partial,compact,Prose,mixed,0,5,0,1,0,0,217,1,1,1,,5,1
+final,25,bge_m3,v15,287bad229546a0eb16a7,f4895444b525a8d288e0,mixed,parallel,compact,Dialogue or Transcript,mixed,,1,1,0,0,0,334,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v15,65625c917685a9441cec,f4895444b525a8d288e0,mr,cross,compact,Dialogue or Transcript,mixed,,1,1,0,1,0,376,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v15,fcb913ff1a98ea1fc049,f4895444b525a8d288e0,mixed,negative,compact,Dialogue or Transcript,mixed,,5,0,0,0,0,276,3,3,1,,,0
+final,25,bge_m3,v15,5fc3059b6e92e070d3da,f4895444b525a8d288e0,mixed,partial,compact,Dialogue or Transcript,mixed,,1,0,0,0,0,279,1,1,1,,,0
+final,25,bge_m3,v15,572bcea2aca155efeaf7,20670d06db9a683fa182,mixed,parallel,compact,Mixed Script,mixed,,1,1,0,0,0,319,1,1,1,Sustained episode parallels through the resolution,,1
+final,25,bge_m3,v15,8870ffb2c9f66ea75182,20670d06db9a683fa182,en,cross,compact,Mixed Script,mixed,,1,1,0,0,0,393,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v15,4aecc774c85a912eb43b,20670d06db9a683fa182,mixed,negative,compact,Mixed Script,mixed,,,0,0,1,0,262,5,5,1,,,1
+final,25,bge_m3,v15,e79d86cc23c41878d1cf,20670d06db9a683fa182,mixed,partial,compact,Mixed Script,mixed,,3,0,0,0,0,275,3,3,1,,,0
+final,25,bge_m3,v15,3222ec1f6bf53ce4464d,1a8526540cd3acbef036,en,parallel,full,Screenplay,en,,1,1,0,0,0,2045,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v15,7f14b42de4ec06538bd6,1a8526540cd3acbef036,mixed,cross,full,Screenplay,en,,2,0,0,1,0,315,2,2,1,,,1
+final,25,bge_m3,v15,639c351f73cb1416109f,1a8526540cd3acbef036,en,negative,full,Screenplay,en,,1,0,0,0,0,1576,1,1,1,,,0
+final,25,bge_m3,v15,6fa7d99326a220cad240,1a8526540cd3acbef036,en,partial,full,Screenplay,en,0,1,0,1,0,0,1558,1,1,1,,5,1
+final,25,bge_m3,v15,cef127cce8b9669c2875,a47a1a1fe12c7e05a9b5,mixed,parallel,full,Audio Script,mixed,,1,0,1,0,0,327,1,1,1,,5,1
+final,25,bge_m3,v15,ad553d9724e4f689b3d5,a47a1a1fe12c7e05a9b5,hi,cross,full,Audio Script,mixed,,5,0,0,1,0,354,5,5,1,,,1
+final,25,bge_m3,v15,eb5b3bbd164418837668,a47a1a1fe12c7e05a9b5,mixed,negative,full,Audio Script,mixed,,1,0,0,0,0,300,1,1,1,,,0
+final,25,bge_m3,v15,ca5cd0888bf92627d95a,a47a1a1fe12c7e05a9b5,mixed,partial,full,Audio Script,mixed,0,1,0,1,0,0,338,1,1,1,,5,1
+final,25,bge_m3,v15,9c00075ab45c6f20a683,96a7898389bec278c1c1,hi,parallel,full,Prose,hi,,1,0,0,0,0,281,1,1,1,,,0
+final,25,bge_m3,v15,5e6bee98be406de44f71,96a7898389bec278c1c1,mr,cross,full,Prose,hi,,2,0,0,0,0,408,2,2,1,,,0
+final,25,bge_m3,v15,797ccfd12901f1045ce9,96a7898389bec278c1c1,hi,negative,full,Prose,hi,,1,0,0,0,0,225,1,1,1,,,0
+final,25,bge_m3,v15,823d39da25e3af8b37ac,96a7898389bec278c1c1,hi,partial,full,Prose,hi,,1,0,0,0,0,298,1,1,1,,,0
+final,25,bge_m3,v15,341c1d1a86f9e28bc64c,f06cdc3b8a42103a7d74,mr,parallel,full,Dialogue or Transcript,mr,,1,0,0,0,0,485,1,1,1,,,0
+final,25,bge_m3,v15,918535cc55cd023a7370,f06cdc3b8a42103a7d74,en,cross,full,Dialogue or Transcript,mr,,3,1,0,0,0,1650,3,3,1,Similar order and ending,,1
+final,25,bge_m3,v15,882a45a2ae6aa986d063,f06cdc3b8a42103a7d74,mr,negative,full,Dialogue or Transcript,mr,,1,0,0,0,0,494,1,1,1,,,0
+final,25,bge_m3,v15,f5d4d4024b84943a1ca4,f06cdc3b8a42103a7d74,mr,partial,full,Dialogue or Transcript,mr,,1,0,0,0,0,493,1,1,1,,,0
+final,25,bge_m3,v15,4f02386cbb333c020748,56b0c8e840bd052c7dcf,en,parallel,full,Mixed Script,en,,1,1,0,0,0,2137,1,1,1,Similar order and ending,,1
+final,25,bge_m3,v15,39ae4917ad8fedcc1c71,56b0c8e840bd052c7dcf,mixed,cross,full,Mixed Script,en,,2,0,0,1,0,314,2,2,1,,,1
+final,25,bge_m3,v15,355c12f67fa164ba7bc2,56b0c8e840bd052c7dcf,en,negative,full,Mixed Script,en,,,0,0,0,0,1118,2,2,1,,,0
+final,25,bge_m3,v15,2bbaa0a48188bcbe2b42,56b0c8e840bd052c7dcf,en,partial,full,Mixed Script,en,0,1,0,1,0,0,1639,1,1,1,,5,1
+independent,33,minilm,v14,88a3d416bf3466bc8ea2,09c5a4fa29c6c9168327,en,parallel,compact,Screenplay,en,,1,1,0,0,0,349,1,1,1,Similar order and ending,,1
+independent,33,minilm,v14,51343848c9f2c0213c6f,09c5a4fa29c6c9168327,hi,cross,compact,Screenplay,en,,1,1,0,1,0,254,1,1,1,Similar order and ending,,1
+independent,33,minilm,v14,3ec95427d6f7aacc1bea,09c5a4fa29c6c9168327,en,negative,compact,Screenplay,en,,,0,0,0,0,254,14,14,0,,,0
+independent,33,minilm,v14,caef9388069fe5ae48cf,09c5a4fa29c6c9168327,en,partial,compact,Screenplay,en,0,2,0,1,0,0,378,1,1,1,,5,1
+independent,33,minilm,v14,79de593ae50bf62822a2,d7d5112dcfdbb8bb2549,en,parallel,compact,Prose,en,,1,1,0,0,0,300,1,1,1,Similar order and ending,,1
+independent,33,minilm,v14,327117cb7e0b7084a573,d7d5112dcfdbb8bb2549,mr,cross,compact,Prose,en,,1,1,0,0,0,182,1,1,1,Similar order and ending,,1
+independent,33,minilm,v14,52f3052b498c1f256c3a,d7d5112dcfdbb8bb2549,en,negative,compact,Prose,en,,,0,0,0,0,216,,,0,,,0
+independent,33,minilm,v14,bf19244303be02f86fcc,d7d5112dcfdbb8bb2549,en,partial,compact,Prose,en,0,3,0,1,0,0,258,1,1,1,,5,1
+independent,33,minilm,v14,94fa7a5dd6aceeca3663,d7a4fa26d8872b30f896,hi,parallel,compact,Dialogue or Transcript,hi,,1,1,0,0,0,288,1,1,1,Similar order and ending,,1
+independent,33,minilm,v14,ea2ebfe958baef6a2787,d7a4fa26d8872b30f896,mixed,cross,compact,Dialogue or Transcript,hi,,3,1,0,0,0,298,12,10,1,Similar order and ending,,1
+independent,33,minilm,v14,a93d86e762ec8cfb9355,d7a4fa26d8872b30f896,hi,negative,compact,Dialogue or Transcript,hi,,1,0,0,0,0,249,2,2,1,,,0
+independent,33,minilm,v14,99b2918f60adbb7e16f0,d7a4fa26d8872b30f896,hi,partial,compact,Dialogue or Transcript,hi,0,1,0,1,0,0,304,1,1,1,,5,1
+independent,33,minilm,v14,fdb0986c44024b7d2b5d,679a7e35a36e8ced4dfe,hi,parallel,compact,Audio Script,hi,,1,1,0,0,0,233,1,1,1,Similar order and ending,,1
+independent,33,minilm,v14,bd1461b7670f0166f4ab,679a7e35a36e8ced4dfe,en,cross,compact,Audio Script,hi,,1,1,0,0,0,356,1,1,1,Similar order and ending,,1
+independent,33,minilm,v14,ac62042d79611180702d,679a7e35a36e8ced4dfe,hi,negative,compact,Audio Script,hi,,1,0,1,0,0,182,1,1,1,,5,1
+independent,33,minilm,v14,77a53a0afcb6e35f3403,679a7e35a36e8ced4dfe,hi,partial,compact,Audio Script,hi,0,3,0,1,1,0,214,1,1,1,,5,1
+independent,33,minilm,v14,ee234ea58be8d57d4e85,82fbf17a7a39f3083337,mr,parallel,compact,Mixed Script,mr,,1,1,0,0,0,219,1,1,1,Similar order and ending,,1
+independent,33,minilm,v14,4515f58806824a663188,82fbf17a7a39f3083337,hi,cross,compact,Mixed Script,mr,,1,1,0,0,0,257,1,1,1,Similar order and ending,,1
+independent,33,minilm,v14,7d622bf7049341c29386,82fbf17a7a39f3083337,mr,negative,compact,Mixed Script,mr,,3,0,1,0,0,274,1,1,1,,5,1
+independent,33,minilm,v14,aa516fba73abe9bce021,82fbf17a7a39f3083337,mr,partial,compact,Mixed Script,mr,,,0,0,0,0,267,,,0,,,0
+independent,33,minilm,v14,f71c86c53eb7f4b2457a,a7b9a874afc31c89330f,mr,parallel,compact,Screenplay,mr,,1,1,0,1,0,234,1,1,1,Similar order and ending,,1
+independent,33,minilm,v14,69d309c2113ad06e0cdb,a7b9a874afc31c89330f,en,cross,compact,Screenplay,mr,,1,1,0,0,0,367,1,1,1,Similar order and ending,,1
+independent,33,minilm,v14,a01c5440f97e400dae59,a7b9a874afc31c89330f,mr,negative,compact,Screenplay,mr,,,0,0,0,0,256,,,0,,,0
+independent,33,minilm,v14,d6f3900a2590e9cecb9f,a7b9a874afc31c89330f,mr,partial,compact,Screenplay,mr,0,1,0,1,0,0,258,1,1,1,,5,1
+independent,33,minilm,v14,bc4331fccbe4d495bb27,76f36b3bc192cc13d2c0,mixed,parallel,compact,Audio Script,mixed,,1,0,0,0,1,243,4,4,1,,,1
+independent,33,minilm,v14,9b8d39c8e18f4e6a29ea,76f36b3bc192cc13d2c0,mr,cross,compact,Audio Script,mixed,,,0,0,0,1,309,6,6,1,,,1
+independent,33,minilm,v14,183bd98ec878bab49849,76f36b3bc192cc13d2c0,mixed,negative,compact,Audio Script,mixed,,,0,0,0,0,290,13,13,0,,,0
+independent,33,minilm,v14,d5bf1a0819e6af72f3f1,76f36b3bc192cc13d2c0,mixed,partial,compact,Audio Script,mixed,,,0,0,0,1,243,19,19,0,,,1
+independent,33,minilm,v14,9ea02c7110e535684bc6,e0ed37d0d8f4dba314c0,mixed,parallel,compact,Prose,mixed,,,0,0,0,0,193,15,15,0,,,0
+independent,33,minilm,v14,06d929029da5900f81a5,e0ed37d0d8f4dba314c0,hi,cross,compact,Prose,mixed,,1,1,0,0,0,218,1,1,1,Similar order and ending,,1
+independent,33,minilm,v14,404c274c8ba0cb21a5b3,e0ed37d0d8f4dba314c0,mixed,negative,compact,Prose,mixed,,1,1,0,0,0,155,16,10,1,Sustained episode parallels through the resolution,,1
+independent,33,minilm,v14,66b98a8aea89a92107ce,e0ed37d0d8f4dba314c0,mixed,partial,compact,Prose,mixed,,,0,0,0,0,142,17,17,0,,,0
+independent,33,minilm,v15,88a3d416bf3466bc8ea2,09c5a4fa29c6c9168327,en,parallel,compact,Screenplay,en,,1,1,0,0,0,349,1,1,1,Similar order and ending,,1
+independent,33,minilm,v15,51343848c9f2c0213c6f,09c5a4fa29c6c9168327,hi,cross,compact,Screenplay,en,,1,1,0,0,0,238,1,1,1,Similar order and ending,,1
+independent,33,minilm,v15,3ec95427d6f7aacc1bea,09c5a4fa29c6c9168327,en,negative,compact,Screenplay,en,,,0,0,0,0,245,17,17,0,,,0
+independent,33,minilm,v15,caef9388069fe5ae48cf,09c5a4fa29c6c9168327,en,partial,compact,Screenplay,en,0,2,0,1,0,0,378,1,1,1,,5,1
+independent,33,minilm,v15,79de593ae50bf62822a2,d7d5112dcfdbb8bb2549,en,parallel,compact,Prose,en,,1,1,0,0,1,302,1,1,1,Similar order and ending,,1
+independent,33,minilm,v15,327117cb7e0b7084a573,d7d5112dcfdbb8bb2549,mr,cross,compact,Prose,en,,1,1,0,0,0,182,1,1,1,Similar order and ending,,1
+independent,33,minilm,v15,52f3052b498c1f256c3a,d7d5112dcfdbb8bb2549,en,negative,compact,Prose,en,,,0,0,0,0,224,,,0,,,0
+independent,33,minilm,v15,bf19244303be02f86fcc,d7d5112dcfdbb8bb2549,en,partial,compact,Prose,en,0,3,0,1,0,0,250,1,1,1,,5,1
+independent,33,minilm,v15,94fa7a5dd6aceeca3663,d7a4fa26d8872b30f896,hi,parallel,compact,Dialogue or Transcript,hi,,1,1,0,0,0,264,1,1,1,Similar order and ending,,1
+independent,33,minilm,v15,ea2ebfe958baef6a2787,d7a4fa26d8872b30f896,mixed,cross,compact,Dialogue or Transcript,hi,,4,1,0,0,1,257,2,2,1,Similar order and ending,,1
+independent,33,minilm,v15,a93d86e762ec8cfb9355,d7a4fa26d8872b30f896,hi,negative,compact,Dialogue or Transcript,hi,,1,0,0,0,0,217,1,1,1,,,0
+independent,33,minilm,v15,99b2918f60adbb7e16f0,d7a4fa26d8872b30f896,hi,partial,compact,Dialogue or Transcript,hi,0,1,0,1,0,0,264,1,1,1,,5,1
+independent,33,minilm,v15,fdb0986c44024b7d2b5d,679a7e35a36e8ced4dfe,hi,parallel,compact,Audio Script,hi,,1,1,0,0,1,242,1,1,1,Similar order and ending,,1
+independent,33,minilm,v15,bd1461b7670f0166f4ab,679a7e35a36e8ced4dfe,en,cross,compact,Audio Script,hi,,1,1,0,0,0,321,1,1,1,Similar order and ending,,1
+independent,33,minilm,v15,ac62042d79611180702d,679a7e35a36e8ced4dfe,hi,negative,compact,Audio Script,hi,,,0,0,0,0,182,9,9,1,,,0
+independent,33,minilm,v15,77a53a0afcb6e35f3403,679a7e35a36e8ced4dfe,hi,partial,compact,Audio Script,hi,,,0,0,0,0,251,14,14,0,,,0
+independent,33,minilm,v15,ee234ea58be8d57d4e85,82fbf17a7a39f3083337,mr,parallel,compact,Mixed Script,mr,,1,1,0,0,1,238,1,1,1,Similar order and ending,,1
+independent,33,minilm,v15,4515f58806824a663188,82fbf17a7a39f3083337,hi,cross,compact,Mixed Script,mr,,1,1,0,0,1,249,1,1,1,Similar order and ending,,1
+independent,33,minilm,v15,7d622bf7049341c29386,82fbf17a7a39f3083337,mr,negative,compact,Mixed Script,mr,,,0,0,0,0,290,15,15,0,,,0
+independent,33,minilm,v15,aa516fba73abe9bce021,82fbf17a7a39f3083337,mr,partial,compact,Mixed Script,mr,0,1,0,1,0,0,217,1,1,1,,5,1
+independent,33,minilm,v15,f71c86c53eb7f4b2457a,a7b9a874afc31c89330f,mr,parallel,compact,Screenplay,mr,,1,1,0,0,0,233,1,1,1,Similar order and ending,,1
+independent,33,minilm,v15,69d309c2113ad06e0cdb,a7b9a874afc31c89330f,en,cross,compact,Screenplay,mr,,1,1,0,0,1,331,1,1,1,Similar order and ending,,1
+independent,33,minilm,v15,a01c5440f97e400dae59,a7b9a874afc31c89330f,mr,negative,compact,Screenplay,mr,,,0,0,0,0,256,,,0,,,0
+independent,33,minilm,v15,d6f3900a2590e9cecb9f,a7b9a874afc31c89330f,mr,partial,compact,Screenplay,mr,,1,1,0,1,0,273,2,2,1,Similar order and ending,,1
+independent,33,minilm,v15,bc4331fccbe4d495bb27,76f36b3bc192cc13d2c0,mixed,parallel,compact,Audio Script,mixed,,,0,0,0,1,283,9,9,1,,,1
+independent,33,minilm,v15,9b8d39c8e18f4e6a29ea,76f36b3bc192cc13d2c0,mr,cross,compact,Audio Script,mixed,,,0,0,0,1,309,2,2,1,,,1
+independent,33,minilm,v15,183bd98ec878bab49849,76f36b3bc192cc13d2c0,mixed,negative,compact,Audio Script,mixed,,,0,0,0,1,215,,,0,,,1
+independent,33,minilm,v15,d5bf1a0819e6af72f3f1,76f36b3bc192cc13d2c0,mixed,partial,compact,Audio Script,mixed,,,0,0,0,1,230,,,0,,,1
+independent,33,minilm,v15,9ea02c7110e535684bc6,e0ed37d0d8f4dba314c0,mixed,parallel,compact,Prose,mixed,,,0,0,1,0,162,3,3,1,,,1
+independent,33,minilm,v15,06d929029da5900f81a5,e0ed37d0d8f4dba314c0,hi,cross,compact,Prose,mixed,,1,1,0,0,1,190,1,1,1,Similar order and ending,,1
+independent,33,minilm,v15,404c274c8ba0cb21a5b3,e0ed37d0d8f4dba314c0,mixed,negative,compact,Prose,mixed,,,0,0,0,0,161,3,3,1,,,0
+independent,33,minilm,v15,66b98a8aea89a92107ce,e0ed37d0d8f4dba314c0,mixed,partial,compact,Prose,mixed,,,0,0,1,0,127,8,8,1,,,1
+independent,33,bge_m3,v14,88a3d416bf3466bc8ea2,09c5a4fa29c6c9168327,en,parallel,compact,Screenplay,en,,1,1,0,0,0,365,1,1,1,Similar order and ending,,1
+independent,33,bge_m3,v14,51343848c9f2c0213c6f,09c5a4fa29c6c9168327,hi,cross,compact,Screenplay,en,,1,1,0,0,0,320,1,1,1,Similar order and ending,,1
+independent,33,bge_m3,v14,3ec95427d6f7aacc1bea,09c5a4fa29c6c9168327,en,negative,compact,Screenplay,en,,,0,0,0,0,375,13,13,0,,,0
+independent,33,bge_m3,v14,caef9388069fe5ae48cf,09c5a4fa29c6c9168327,en,partial,compact,Screenplay,en,0,5,0,1,0,0,359,1,1,1,,5,1
+independent,33,bge_m3,v14,79de593ae50bf62822a2,d7d5112dcfdbb8bb2549,en,parallel,compact,Prose,en,,1,1,0,1,0,307,1,1,1,Similar order and ending,,1
+independent,33,bge_m3,v14,327117cb7e0b7084a573,d7d5112dcfdbb8bb2549,mr,cross,compact,Prose,en,,1,1,0,0,0,200,1,1,1,Sustained episode parallels through the resolution,,1
+independent,33,bge_m3,v14,52f3052b498c1f256c3a,d7d5112dcfdbb8bb2549,en,negative,compact,Prose,en,,,0,0,0,0,308,,,0,,,0
+independent,33,bge_m3,v14,bf19244303be02f86fcc,d7d5112dcfdbb8bb2549,en,partial,compact,Prose,en,0,5,0,1,0,0,293,1,1,1,,5,1
+independent,33,bge_m3,v14,94fa7a5dd6aceeca3663,d7a4fa26d8872b30f896,hi,parallel,compact,Dialogue or Transcript,hi,,1,1,0,0,0,328,1,1,1,Similar order and ending,,1
+independent,33,bge_m3,v14,ea2ebfe958baef6a2787,d7a4fa26d8872b30f896,mixed,cross,compact,Dialogue or Transcript,hi,,1,1,0,0,0,253,1,1,1,Sustained episode parallels through the resolution,,1
+independent,33,bge_m3,v14,a93d86e762ec8cfb9355,d7a4fa26d8872b30f896,hi,negative,compact,Dialogue or Transcript,hi,,,0,0,0,0,286,13,13,0,,,0
+independent,33,bge_m3,v14,99b2918f60adbb7e16f0,d7a4fa26d8872b30f896,hi,partial,compact,Dialogue or Transcript,hi,0,4,0,1,0,0,284,1,1,1,,5,1
+independent,33,bge_m3,v14,fdb0986c44024b7d2b5d,679a7e35a36e8ced4dfe,hi,parallel,compact,Audio Script,hi,,1,1,0,0,0,261,1,1,1,Similar order and ending,,1
+independent,33,bge_m3,v14,bd1461b7670f0166f4ab,679a7e35a36e8ced4dfe,en,cross,compact,Audio Script,hi,,1,1,0,0,0,328,1,1,1,Similar order and ending,,1
+independent,33,bge_m3,v14,ac62042d79611180702d,679a7e35a36e8ced4dfe,hi,negative,compact,Audio Script,hi,,,0,0,0,0,307,12,12,0,,,0
+independent,33,bge_m3,v14,77a53a0afcb6e35f3403,679a7e35a36e8ced4dfe,hi,partial,compact,Audio Script,hi,0,2,0,1,0,0,287,1,1,1,,5,1
+independent,33,bge_m3,v14,ee234ea58be8d57d4e85,82fbf17a7a39f3083337,mr,parallel,compact,Mixed Script,mr,,1,1,0,0,0,264,1,1,1,Similar order and ending,,1
+independent,33,bge_m3,v14,4515f58806824a663188,82fbf17a7a39f3083337,hi,cross,compact,Mixed Script,mr,,1,1,0,0,0,317,1,1,1,Similar order and ending,,1
+independent,33,bge_m3,v14,7d622bf7049341c29386,82fbf17a7a39f3083337,mr,negative,compact,Mixed Script,mr,,5,0,1,0,0,274,1,1,1,,5,1
+independent,33,bge_m3,v14,aa516fba73abe9bce021,82fbf17a7a39f3083337,mr,partial,compact,Mixed Script,mr,0,1,0,1,0,0,279,1,1,1,,5,1
+independent,33,bge_m3,v14,f71c86c53eb7f4b2457a,a7b9a874afc31c89330f,mr,parallel,compact,Screenplay,mr,,1,1,0,0,0,270,1,1,1,Similar order and ending,,1
+independent,33,bge_m3,v14,69d309c2113ad06e0cdb,a7b9a874afc31c89330f,en,cross,compact,Screenplay,mr,,1,1,0,0,0,395,1,1,1,Similar order and ending,,1
+independent,33,bge_m3,v14,a01c5440f97e400dae59,a7b9a874afc31c89330f,mr,negative,compact,Screenplay,mr,,,0,0,0,0,286,13,13,0,,,0
+independent,33,bge_m3,v14,d6f3900a2590e9cecb9f,a7b9a874afc31c89330f,mr,partial,compact,Screenplay,mr,0,1,0,1,1,0,230,1,1,1,,5,1
+independent,33,bge_m3,v14,bc4331fccbe4d495bb27,76f36b3bc192cc13d2c0,mixed,parallel,compact,Audio Script,mixed,,1,1,0,0,0,281,1,1,1,Sustained episode parallels through the resolution,,1
+independent,33,bge_m3,v14,9b8d39c8e18f4e6a29ea,76f36b3bc192cc13d2c0,mr,cross,compact,Audio Script,mixed,,1,1,0,0,0,273,1,1,1,Similar order and ending,,1
+independent,33,bge_m3,v14,183bd98ec878bab49849,76f36b3bc192cc13d2c0,mixed,negative,compact,Audio Script,mixed,,4,0,0,0,0,269,3,3,1,,,0
+independent,33,bge_m3,v14,d5bf1a0819e6af72f3f1,76f36b3bc192cc13d2c0,mixed,partial,compact,Audio Script,mixed,0,3,0,1,0,0,259,1,1,1,,5,1
+independent,33,bge_m3,v14,9ea02c7110e535684bc6,e0ed37d0d8f4dba314c0,mixed,parallel,compact,Prose,mixed,,1,1,0,0,0,200,1,1,1,Sustained episode parallels through the resolution,,1
+independent,33,bge_m3,v14,06d929029da5900f81a5,e0ed37d0d8f4dba314c0,hi,cross,compact,Prose,mixed,,1,1,0,0,0,219,1,1,1,Similar order and ending,,1
+independent,33,bge_m3,v14,404c274c8ba0cb21a5b3,e0ed37d0d8f4dba314c0,mixed,negative,compact,Prose,mixed,,,0,0,0,0,238,18,18,0,,,0
+independent,33,bge_m3,v14,66b98a8aea89a92107ce,e0ed37d0d8f4dba314c0,mixed,partial,compact,Prose,mixed,1,5,0,1,0,0,197,2,2,1,,6,1
+independent,33,bge_m3,v15,88a3d416bf3466bc8ea2,09c5a4fa29c6c9168327,en,parallel,compact,Screenplay,en,,1,1,0,0,0,365,1,1,1,Similar order and ending,,1
+independent,33,bge_m3,v15,51343848c9f2c0213c6f,09c5a4fa29c6c9168327,hi,cross,compact,Screenplay,en,,1,1,0,0,0,314,1,1,1,Similar order and ending,,1
+independent,33,bge_m3,v15,3ec95427d6f7aacc1bea,09c5a4fa29c6c9168327,en,negative,compact,Screenplay,en,,,0,0,0,1,275,19,19,0,,,1
+independent,33,bge_m3,v15,caef9388069fe5ae48cf,09c5a4fa29c6c9168327,en,partial,compact,Screenplay,en,0,5,0,1,0,0,359,1,1,1,,5,1
+independent,33,bge_m3,v15,79de593ae50bf62822a2,d7d5112dcfdbb8bb2549,en,parallel,compact,Prose,en,,1,1,0,0,0,306,1,1,1,Similar order and ending,,1
+independent,33,bge_m3,v15,327117cb7e0b7084a573,d7d5112dcfdbb8bb2549,mr,cross,compact,Prose,en,,1,1,0,0,0,164,1,1,1,Sustained episode parallels through the resolution,,1
+independent,33,bge_m3,v15,52f3052b498c1f256c3a,d7d5112dcfdbb8bb2549,en,negative,compact,Prose,en,,,0,0,0,0,236,16,16,0,,,0
+independent,33,bge_m3,v15,bf19244303be02f86fcc,d7d5112dcfdbb8bb2549,en,partial,compact,Prose,en,0,4,0,1,0,0,280,1,1,1,,5,1
+independent,33,bge_m3,v15,94fa7a5dd6aceeca3663,d7a4fa26d8872b30f896,hi,parallel,compact,Dialogue or Transcript,hi,,1,1,0,0,0,260,1,1,1,Similar order and ending,,1
+independent,33,bge_m3,v15,ea2ebfe958baef6a2787,d7a4fa26d8872b30f896,mixed,cross,compact,Dialogue or Transcript,hi,,1,1,0,0,0,218,1,1,1,Sustained episode parallels through the resolution,,1
+independent,33,bge_m3,v15,a93d86e762ec8cfb9355,d7a4fa26d8872b30f896,hi,negative,compact,Dialogue or Transcript,hi,,2,0,0,0,0,250,4,4,1,,,0
+independent,33,bge_m3,v15,99b2918f60adbb7e16f0,d7a4fa26d8872b30f896,hi,partial,compact,Dialogue or Transcript,hi,0,3,0,1,0,0,254,1,1,1,,5,1
+independent,33,bge_m3,v15,fdb0986c44024b7d2b5d,679a7e35a36e8ced4dfe,hi,parallel,compact,Audio Script,hi,,1,1,0,0,1,239,1,1,1,Similar order and ending,,1
+independent,33,bge_m3,v15,bd1461b7670f0166f4ab,679a7e35a36e8ced4dfe,en,cross,compact,Audio Script,hi,,1,1,0,0,0,333,1,1,1,Similar order and ending,,1
+independent,33,bge_m3,v15,ac62042d79611180702d,679a7e35a36e8ced4dfe,hi,negative,compact,Audio Script,hi,,5,0,0,0,0,291,2,2,1,,,0
+independent,33,bge_m3,v15,77a53a0afcb6e35f3403,679a7e35a36e8ced4dfe,hi,partial,compact,Audio Script,hi,0,3,0,1,0,0,299,1,1,1,,5,1
+independent,33,bge_m3,v15,ee234ea58be8d57d4e85,82fbf17a7a39f3083337,mr,parallel,compact,Mixed Script,mr,,1,1,0,0,0,232,1,1,1,Similar order and ending,,1
+independent,33,bge_m3,v15,4515f58806824a663188,82fbf17a7a39f3083337,hi,cross,compact,Mixed Script,mr,,1,1,0,0,1,239,1,1,1,Similar order and ending,,1
+independent,33,bge_m3,v15,7d622bf7049341c29386,82fbf17a7a39f3083337,mr,negative,compact,Mixed Script,mr,,,0,0,0,0,308,12,12,0,,,0
+independent,33,bge_m3,v15,aa516fba73abe9bce021,82fbf17a7a39f3083337,mr,partial,compact,Mixed Script,mr,0,2,0,1,0,0,237,1,1,1,,5,1
+independent,33,bge_m3,v15,f71c86c53eb7f4b2457a,a7b9a874afc31c89330f,mr,parallel,compact,Screenplay,mr,,1,1,0,0,0,208,1,1,1,Similar order and ending,,1
+independent,33,bge_m3,v15,69d309c2113ad06e0cdb,a7b9a874afc31c89330f,en,cross,compact,Screenplay,mr,,1,1,0,0,1,340,1,1,1,Similar order and ending,,1
+independent,33,bge_m3,v15,a01c5440f97e400dae59,a7b9a874afc31c89330f,mr,negative,compact,Screenplay,mr,,4,1,0,0,1,241,1,1,1,Sustained episode parallels through the resolution,,1
+independent,33,bge_m3,v15,d6f3900a2590e9cecb9f,a7b9a874afc31c89330f,mr,partial,compact,Screenplay,mr,0,1,0,1,1,0,221,1,1,1,,5,1
+independent,33,bge_m3,v15,bc4331fccbe4d495bb27,76f36b3bc192cc13d2c0,mixed,parallel,compact,Audio Script,mixed,,1,0,1,0,0,224,1,1,1,,6,1
+independent,33,bge_m3,v15,9b8d39c8e18f4e6a29ea,76f36b3bc192cc13d2c0,mr,cross,compact,Audio Script,mixed,,1,1,0,0,0,211,1,1,1,Similar order and ending,,1
+independent,33,bge_m3,v15,183bd98ec878bab49849,76f36b3bc192cc13d2c0,mixed,negative,compact,Audio Script,mixed,,3,0,0,0,0,245,4,4,1,,,0
+independent,33,bge_m3,v15,d5bf1a0819e6af72f3f1,76f36b3bc192cc13d2c0,mixed,partial,compact,Audio Script,mixed,0,3,0,1,0,0,228,1,1,1,,5,1
+independent,33,bge_m3,v15,9ea02c7110e535684bc6,e0ed37d0d8f4dba314c0,mixed,parallel,compact,Prose,mixed,,1,1,0,0,0,160,1,1,1,Sustained episode parallels through the resolution,,1
+independent,33,bge_m3,v15,06d929029da5900f81a5,e0ed37d0d8f4dba314c0,hi,cross,compact,Prose,mixed,,1,1,0,0,1,193,1,1,1,Similar order and ending,,1
+independent,33,bge_m3,v15,404c274c8ba0cb21a5b3,e0ed37d0d8f4dba314c0,mixed,negative,compact,Prose,mixed,,5,0,1,0,0,177,1,1,1,,6,1
+independent,33,bge_m3,v15,66b98a8aea89a92107ce,e0ed37d0d8f4dba314c0,mixed,partial,compact,Prose,mixed,1,4,0,1,0,0,159,1,1,1,,6,1
