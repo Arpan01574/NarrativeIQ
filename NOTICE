@@ -1,0 +1,10 @@
+NarrativeIQ distribution scope
+
+The MIT License in LICENSE covers the original NarrativeIQ software source,
+including the implementation, test code and build configuration, to the
+extent the contributors have authority to license it.
+
+The grant excludes manuscript excerpts, benchmark
+texts, generated stories and suggestions, recordings, images, captions,
+walkthroughs, logos, third-party code and model weights. Those materials
+retain their own terms. No third-party endorsement is implied.
