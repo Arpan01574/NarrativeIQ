@@ -1,0 +1,31 @@
+services:
+  editor:
+    build:
+      context: .
+      target: runtime
+    image: narrativeiq:local
+    ports:
+      - "127.0.0.1:${NARRATIVEIQ_PORT:-8501}:8501"
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    tmpfs:
+      - /tmp:rw,size=1g
+      - /home/editor:rw,uid=10001,gid=10001,mode=700
+    volumes:
+      - vault:/var/lib/narrativeiq
+      - type: bind
+        source: ./models
+        target: /opt/narrativeiq/models
+        read_only: true
+    secrets:
+      - source: access
+        target: narrativeiq-access.json
+    stop_grace_period: 45s
+volumes:
+  vault:
+secrets:
+  access:
+    file: ${NARRATIVEIQ_ACCESS_FILE:?Set NARRATIVEIQ_ACCESS_FILE to a private access file outside this checkout}

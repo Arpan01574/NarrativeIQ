@@ -1,0 +1,71 @@
+name: NarrativeIQ checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  container:
+    name: Linux pilot image
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v6
+      - name: Build and test the offline image
+        run: |
+          docker build --target checks -t narrativeiq:checks .
+          docker run --rm --network none --read-only --cap-drop ALL --security-opt=no-new-privileges \
+            --tmpfs /tmp:rw,size=700m --tmpfs /home/editor:rw,uid=10001,gid=10001,mode=700 \
+            --tmpfs /var/lib/narrativeiq:rw,uid=10001,gid=10001,mode=700 narrativeiq:checks
+      - name: Verify the runtime fails closed without credentials
+        run: |
+          docker build --target runtime -t narrativeiq:local .
+          docker run --rm --network none --read-only --cap-drop ALL --tmpfs /tmp \
+            --tmpfs /home/editor:rw,uid=10001,gid=10001,mode=700 narrativeiq:local \
+            python -B -c "from streamlit.testing.v1 import AppTest; a=AppTest.from_file('app.py', default_timeout=40).run(); assert not a.exception and 'locked' in a.error[0].value and not a.sidebar.button"
+
+  portable:
+    name: ${{ matrix.os }} / Python ${{ matrix.python }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            python: "3.11"
+          - os: windows-latest
+            python: "3.13"
+          - os: macos-latest
+            python: "3.12"
+    env:
+      PYTHONUTF8: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+      HF_HUB_OFFLINE: "1"
+      TRANSFORMERS_OFFLINE: "1"
+      NARRATIVEIQ_TEST_MODEL: "0"
+      GEMINI_API_KEY: ""
+      GOOGLE_API_KEY: ""
+      STREAMLIT_BROWSER_GATHER_USAGE_STATS: "false"
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+      - name: Install the package
+        run: python -m pip install .
+      - name: Check dependency compatibility
+        run: python -m pip check
+      - name: Run offline tests
+        run: python -B -m unittest discover -s tests
+      - name: Check installed logo and sample cases outside the checkout
+        working-directory: ${{ runner.temp }}
+        run: python -B -c "from importlib.resources import files; assert files('interface').joinpath('mark.svg').is_file() and files('core').joinpath('story_cases.json').is_file()"
+      - name: Verify comparison, citations, edits, rescan and export
+        working-directory: ${{ runner.temp }}
+        run: python -B -m scripts.verification.check_story_review
