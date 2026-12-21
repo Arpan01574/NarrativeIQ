@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NarrativeIQ · Video guides</title>
+<style>
+  *{box-sizing:border-box}
+  [hidden]{display:none!important}
+  body{margin:0;background:#f8f8f3;color:#103b34;font:16px/1.55 system-ui,sans-serif}
+  main{width:min(1450px,94%);margin:clamp(16px,4vw,56px) auto}
+  header{display:flex;align-items:center;gap:14px}
+  header strong,h1{font-family:Georgia,serif}
+  header strong{font-size:24px}
+  header span{margin-left:auto;font-size:14px}
+  h1{font-size:clamp(27px,4vw,46px);line-height:1.15;margin:32px 0 22px}
+  h2{font-size:15px;margin:0 0 8px}
+  section{display:grid;grid-template-columns:minmax(0,1fr) 285px;align-items:start;gap:22px}
+  section>div{min-width:0}
+  .screen{overflow:hidden;border-radius:12px;background:#092c28;color:white}
+  .picture{width:100%;aspect-ratio:16/9;overflow:auto;overscroll-behavior:contain}
+  video{display:block;width:100%;aspect-ratio:16/9}
+  .tools:not([hidden]){display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding:10px}
+  .tools button,.tools select{width:auto;background:#194941;color:white;border-radius:6px;
+    padding:7px 11px;font:500 14px system-ui,sans-serif;cursor:pointer;border:1px solid #397065}
+  .tools button:hover{background:#276659}
+  .tools label{display:inline-flex;align-items:center;gap:6px;margin-left:auto;font-size:14px}
+  .tools input{width:100%;accent-color:#89e1c5}
+  .tools output{font-size:13px;font-variant-numeric:tabular-nums;margin-inline:6px}
+  .tools small{flex-basis:100%;color:#d0e5df}
+  .screen:fullscreen{display:flex;flex-direction:column;justify-content:center}
+  .screen:fullscreen .picture{width:min(100%,calc((100vh - 136px)*16/9));margin-inline:auto}
+  nav{padding:18px;border:1px solid #cadbd4;border-radius:12px;background:white}
+  button{display:flex;align-items:center;gap:12px;border:none;border-radius:7px;color:inherit;
+    padding:10px;background:none;font:inherit;text-align:left;cursor:pointer;width:100%;font-size:14px}
+  button:hover{background:#eaf4ef}
+  button[aria-current=true]{background:#115b4d;color:white}
+  button span{font-variant-numeric:tabular-nums;font-size:13px}
+  button:focus-visible,a:focus-visible{outline:3px solid #d79025;outline-offset:2px}
+  .guides{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 20px}
+  .guides button{background:white;border:1px solid #cadbd4;padding:12px 14px;font-weight:600}
+  .guides button:hover{border-color:#115b4d}
+  .guides button[aria-pressed=true]{background:#103b34;color:white}
+  .guides small{margin-left:auto;font-weight:400;font-variant-numeric:tabular-nums}
+  nav h2{padding-bottom:12px;margin-bottom:6px;border-bottom:1px solid #dde6e1}
+  p{max-width:80ch;font-size:15px}
+  a{color:#075d50;text-underline-offset:3px}
+  @media(max-width:900px){section{grid-template-columns:1fr}.guides{grid-template-columns:1fr;gap:6px}
+    .guides button{padding:9px 12px}nav{padding:12px}header span{display:none}}
+</style>
+</head>
+<body>
+<main>
+  <header><img src="../../../interface/mark.svg" width="44" height="44" alt=""><strong>NarrativeIQ</strong><span>Video guides · English captions</span></header>
+  <h1>From 50 episodes to one edit</h1>
+  <div class="guides" role="group" aria-label="Choose a video">
+    <button aria-pressed="true"><span>01</span>Compare a series<small>2:06</small></button>
+    <button aria-pressed="false"><span>02</span>Review Gemini’s edits<small>2:50</small></button>
+    <button aria-pressed="false"><span>03</span>Read the story signals<small>2:06</small></button>
+  </div>
+  <section>
+    <div>
+      <div class="screen">
+        <div class="picture">
+          <video controls playsinline preload="metadata" poster="../screenshots/ranking.png" src="NarrativeIQ-demo.mp4" aria-label="Compare a series">
+            <a href="NarrativeIQ-demo.mp4">Compare a series</a>
+          </video>
+        </div>
+        <div class="tools" role="group" aria-label="Playback and magnification" hidden>
+          <input id="seek" type="range" min="0" step="0.1" value="0" aria-label="Playback position in seconds" hidden>
+          <button id="toggle" hidden>Play</button>
+          <button id="stop">Stop</button>
+          <button id="back" aria-label="Back ten seconds">−10 s</button>
+          <button id="ahead" aria-label="Forward ten seconds">+10 s</button>
+          <output id="clock" aria-live="off"></output>
+          <label for="zoom">Zoom
+            <select id="zoom"><option value="1">100%</option><option value="1.5">150%</option><option value="2">200%</option></select>
+          </label>
+          <button id="expand">Full screen</button>
+          <small id="hint" hidden>Scroll or swipe inside the video to inspect a detail. Return to 100% for the browser controls.</small>
+        </div>
+      </div>
+      <p id="summary" aria-live="polite">See how the Duke series compares with 100 stories. The folder picker is illustrated and long waits are shortened.</p>
+      <p><a id="file" href="NarrativeIQ-demo.mp4" download>Save this video</a> ·
+        <a id="subs" href="NarrativeIQ-demo.srt" download>English subtitles</a> ·
+        <a href="../../guides/walkthrough.md#demonstration-transcript">Read the transcript</a></p>
+      <p>Watch offline without an API key. Only the recorded scene request in guide 2 used Gemini. The edit and rescan took place in a copy of the library.</p>
+      <noscript><a href="NarrativeIQ-revision.mp4">Review Gemini’s edits</a> · <a href="NarrativeIQ-insights.mp4">Read the story signals</a></noscript>
+    </div>
+    <nav aria-label="Choose a chapter">
+      <div><h2>01 · Compare a series</h2></div>
+      <div hidden><h2>02 · Review Gemini’s edits</h2></div>
+      <div hidden><h2>03 · Read the story signals</h2></div>
+    </nav>
+  </section>
+</main>
+<script>
+  const videos = ['NarrativeIQ-demo', 'NarrativeIQ-revision', 'NarrativeIQ-insights'];
+  const chapters = [
+    [[0,'Start a comparison'],[12,'Choose the folder'],[25,'Check episode order'],[37,'Set language and model'],[61,'Search the library'],[80,'Read five matches'],[100,'Inspect and export']],
+    [[0,"Open the saved report"],[19,"Read the scene pair"],[31,"Send the Gemini request"],[46,"Review the assessment"],[63,"Inspect a flagged edit"],[81,"Rewrite and preview"],[109,"Accept and rescan"],[128,"Compare both versions"],[144,"Paste a new draft"]],
+    [[0,"Start with Timeline"],[12,"Find Juliana"],[26,"Read the citations"],[33,"Look for tension"],[47,"Check score coverage"],[61,"Inspect episode 12"],[82,"Compare episode 50"],[104,"Look for reader data"]]
+  ];
+  const video = document.querySelector('video');
+  const screenBox = document.querySelector('.screen');
+  const picture = document.querySelector('.picture');
+  const zoom = document.querySelector('#zoom');
+  const seek = document.querySelector('#seek');
+  const toggle = document.querySelector('#toggle');
+  const expand = document.querySelector('#expand');
+  document.querySelector('.tools').hidden = false;
+  const timestamp = seconds => Math.floor(seconds / 60) + ':' + String(Math.floor(seconds % 60)).padStart(2, '0');
+  function syncControls() {
+    const duration = Number.isFinite(video.duration) ? video.duration : 0;
+    seek.max = duration;
+    seek.value = video.currentTime;
+    toggle.textContent = video.paused ? 'Play' : 'Pause';
+    document.querySelector('#clock').textContent = timestamp(video.currentTime) + ' / ' + timestamp(duration);
+  }
+  for (const name of ['timeupdate','play','pause','loadedmetadata','emptied']) video.addEventListener(name, syncControls);
+  syncControls();
+  toggle.onclick = () => video.paused ? video.play().catch(() => video.focus()) : video.pause();
+  seek.oninput = () => { video.currentTime = Number(seek.value); };
+  document.querySelector('#stop').onclick = () => { video.pause(); video.currentTime = 0; };
+  document.querySelector('#back').onclick = () => { video.currentTime = Math.max(0, video.currentTime - 10); };
+  document.querySelector('#ahead').onclick = () => { video.currentTime = Math.min(video.duration || 0, video.currentTime + 10); };
+  function resize() {
+    const enlarged = Number(zoom.value) > 1;
+    video.controls = !enlarged;
+    video.style.width = (100 * Number(zoom.value)) + '%';
+    toggle.hidden = seek.hidden = document.querySelector('#hint').hidden = !enlarged;
+    picture.scrollLeft = (picture.scrollWidth - picture.clientWidth) / 2;
+    picture.scrollTop = (picture.scrollHeight - picture.clientHeight) / 2;
+  }
+  zoom.onchange = resize;
+  expand.hidden = !document.fullscreenEnabled;
+  expand.onclick = () => document.fullscreenElement ? document.exitFullscreen() : screenBox.requestFullscreen();
+  document.addEventListener('fullscreenchange', () => {
+    expand.textContent = document.fullscreenElement ? 'Exit full screen' : 'Full screen';
+    resize();
+  });
+  const groups = document.querySelectorAll('nav div');
+  const guides = document.querySelectorAll('.guides button');
+  const summary = document.querySelector('#summary');
+  const summaries = [
+    summary.textContent,
+    'Watch Gemini assess two short excerpts. Inspect the warning, rewrite Juliana’s gesture and rescan episode 12 against the same 100 stories. The wait is shortened.',
+    'Return to the original report. Follow Juliana through the script, compare episodes 12 and 50, then check which scores have enough support.'
+  ];
+  let active = 0;
+  function play(guide, time) {
+    if (active !== guide) {
+      active = guide;
+      guides.forEach((item, i) => {
+        item.setAttribute('aria-pressed', String(i === guide));
+        groups[i].hidden = i !== guide;
+      });
+      video.removeAttribute('poster');
+      zoom.value = '1';
+      resize();
+      video.src = videos[guide] + '.mp4';
+      video.setAttribute('aria-label', groups[guide].querySelector('h2').textContent);
+      document.querySelector('#file').href = video.src;
+      document.querySelector('#subs').href = videos[guide] + '.srt';
+      summary.textContent = summaries[guide];
+    }
+    video.currentTime = time;
+    video.play().catch(() => video.focus());
+    const rect = screenBox.getBoundingClientRect();
+    if (rect.top < -10 || rect.bottom > innerHeight) screenBox.scrollIntoView({block:'center'});
+  }
+  guides.forEach((item, i) => { item.onclick = () => play(i, 0); });
+  chapters.forEach((list, guide) => list.forEach(([time, title]) => {
+    const button = document.createElement('button');
+    const stamp = document.createElement('span');
+    stamp.textContent = timestamp(time);
+    button.append(stamp, title);
+    button.onclick = () => play(guide, time);
+    groups[guide].append(button);
+  }));
+  function updateChapter() {
+    const current = chapters[active].filter(([time]) => time <= video.currentTime).length - 1;
+    groups.forEach((group, guide) => group.querySelectorAll('button').forEach((button, index) => {
+      button.setAttribute('aria-current', String(guide === active && index === current));
+    }));
+  }
+  video.addEventListener('timeupdate', updateChapter);
+  updateChapter();
+</script>
+</body>
+</html>

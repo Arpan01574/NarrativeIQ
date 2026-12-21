@@ -91,6 +91,8 @@ The [broader evaluation](#11-benchmarks-and-verification) includes cases the sys
 
 Follow a 50-episode draft from the first upload to a revised scene. The recordings use an earlier version of NarrativeIQ and a populated Library. Your Library starts empty. [Import your own stories](#build-the-reference-catalogue) or [try the built-in example](#try-a-comparison).
 
+For offline playback, open [docs/assets/demo/index.html](docs/assets/demo/index.html) from your local copy. Choose a chapter, zoom in or download the English subtitles. The [illustrated walkthrough](docs/guides/walkthrough.md) includes a transcript of each video.
+
 ### 1. Search the whole library
 
 **2:06** · Select an episode folder, check the reading order and choose multilingual MiniLM. At **1:20**, see why the closest match ranks first and how to tell whether the two plots actually repeat.

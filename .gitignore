@@ -37,9 +37,7 @@ Thumbs.db
 # Personal data and local documentation
 /data/*
 !/data/README.md
-/docs/assets/
 /docs/release/archive-credits.csv
-/docs/guides/walkthrough.md
 /models/*
 !/models/README.md
 # Keep local manuscript copies and disposable test runs out of Git.

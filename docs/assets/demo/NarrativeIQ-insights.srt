@@ -1,0 +1,87 @@
+1
+00:00:00,150 --> 00:00:05,738
+Juliana has fifty episodes to tell her story.
+Where does the tension actually build?
+
+2
+00:00:05,961 --> 00:00:12,680
+Open Timeline. We’ll use the original Duke
+submission so we can follow the same fifty episodes.
+
+3
+00:00:12,905 --> 00:00:19,367
+Open Characters in this draft. Juliana, Alexander
+and Catherine appear frequently in the script.
+
+4
+00:00:19,592 --> 00:00:26,140
+Choose Juliana. The app groups capitalized speaker
+labels with the same name in the action lines.
+
+5
+00:00:26,371 --> 00:00:33,239
+Check the source passage. A name appearing often can point
+you toward a lead character, but it can’t prove a motive.
+
+6
+00:00:33,470 --> 00:00:40,231
+Now look at the engagement chart. Each point represents
+one episode. These scores describe the writing.
+
+7
+00:00:40,453 --> 00:00:47,385
+The script leaves many questions open. A threat,
+a deadline, or something to lose gives a different signal.
+
+8
+00:00:47,606 --> 00:00:54,367
+Open the score guide. Next-event familiarity asks
+how often other stories take the same next step.
+
+9
+00:00:54,591 --> 00:01:00,905
+Only twenty of fifty episodes had enough support
+for this measure. A blank is different from a zero.
+
+10
+00:01:01,126 --> 00:01:06,436
+Select episode twelve. This is the confrontation we reviewed with Gemini.
+
+11
+00:01:08,002 --> 00:01:15,489
+Curiosity scores ninety-five. Suspense reaches fifty-five,
+well above the series average of about nine.
+
+12
+00:01:15,710 --> 00:01:22,194
+The detector found no explicit emotion words here.
+An actor could still make this scene feel intense.
+
+13
+00:01:22,434 --> 00:01:27,083
+Choose episode fifty. See how the balance changes as the story ends.
+
+14
+00:01:29,357 --> 00:01:35,436
+Here the script contains both love and fear.
+The two cues can coexist in the same scene.
+
+15
+00:01:35,660 --> 00:01:42,378
+Open the emotion evidence for this episode.
+Read the words in context before changing the ending.
+
+16
+00:01:44,555 --> 00:01:50,249
+Scroll to Observed audience response.
+There are no reader observations for this draft.
+
+17
+00:01:50,473 --> 00:01:57,320
+To test an audience claim, collect real episode
+completions or ask readers to compare two endings.
+
+18
+00:01:57,547 --> 00:02:04,905
+Use the evidence to choose a scene, try an edit,
+and see what changes. The final call belongs to the writer.
