@@ -1,8 +1,8 @@
 # From 50 episodes to one edit
 
-[1 · Compare a series (2 min 06 s)](../assets/demo/NarrativeIQ-demo.mp4) · [English subtitles](../assets/demo/NarrativeIQ-demo.srt)<br>
-[2 · Review Gemini’s edits (2 min 50 s)](../assets/demo/NarrativeIQ-revision.mp4) · [English subtitles](../assets/demo/NarrativeIQ-revision.srt)<br>
-[3 · Read the story signals (2 min 06 s)](../assets/demo/NarrativeIQ-insights.mp4) · [English subtitles](../assets/demo/NarrativeIQ-insights.srt)
+[1 · Compare a series (2 min 06 s)](../assets/demo/NarrativeIQ-demo.mp4)<br>
+[2 · Review Gemini’s edits (2 min 50 s)](../assets/demo/NarrativeIQ-revision.mp4)<br>
+[3 · Read the story signals (2 min 06 s)](../assets/demo/NarrativeIQ-insights.mp4)
 
 All three guides follow *I Married a Broken Soldier. He was a Duke* through the running Streamlit dashboard. The app received the actual 50-file folder. The video illustrates the operating system’s folder picker to keep personal directories off screen. The cursor, highlights and narration guide the viewer through the controls. Long computation waits are shortened. Open `docs/assets/demo/index.html` locally to choose a guide or chapter. Use **−10 s** and **+10 s** to replay a step, **Stop** to return to the beginning, or **Zoom** to inspect the screen at 150% or 200%. Scroll or swipe inside a magnified video to move around.
 

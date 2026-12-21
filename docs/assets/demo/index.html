@@ -82,7 +82,6 @@
       </div>
       <p id="summary" aria-live="polite">See how the Duke series compares with 100 stories. The folder picker is illustrated and long waits are shortened.</p>
       <p><a id="file" href="NarrativeIQ-demo.mp4" download>Save this video</a> ·
-        <a id="subs" href="NarrativeIQ-demo.srt" download>English subtitles</a> ·
         <a href="../../guides/walkthrough.md#demonstration-transcript">Read the transcript</a></p>
       <p>Watch offline without an API key. Only the recorded scene request in guide 2 used Gemini. The edit and rescan took place in a copy of the library.</p>
       <noscript><a href="NarrativeIQ-revision.mp4">Review Gemini’s edits</a> · <a href="NarrativeIQ-insights.mp4">Read the story signals</a></noscript>
@@ -161,7 +160,6 @@
       video.src = videos[guide] + '.mp4';
       video.setAttribute('aria-label', groups[guide].querySelector('h2').textContent);
       document.querySelector('#file').href = video.src;
-      document.querySelector('#subs').href = videos[guide] + '.srt';
       summary.textContent = summaries[guide];
     }
     video.currentTime = time;

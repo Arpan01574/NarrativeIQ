@@ -8,4 +8,3 @@
 *.png binary
 *.webp binary
 *.html text eol=lf
-*.srt text eol=lf
