@@ -25,6 +25,7 @@
     <a href="docs/operations/local-pilot.md"><img src="https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&amp;logoColor=white" alt="Docker Compose deployment guide"></a>
   </p>
   <p>
+    <a href="#1-the-problem">The problem</a> ·
     <a href="#demo-videos">Demo videos</a> ·
     <a href="#table-of-contents">Contents</a> ·
     <a href="#2-quick-start">Quick start</a> ·
@@ -35,30 +36,6 @@
     <a href="#research-papers">Research papers</a>
   </p>
 </div>
-
-## Demo videos
-
-Follow a 50-episode draft from the first upload to a revised scene. The recordings use an earlier version of NarrativeIQ and a populated Library. Your Library starts empty. [Import your own stories](#build-the-reference-catalogue) or [try the built-in example](#try-a-comparison).
-
-### 1. Search the whole library
-
-**2:06** · Select an episode folder, check the reading order and choose multilingual MiniLM. At **1:20**, see why the closest match ranks first and how to tell whether the two plots actually repeat.
-
-https://github.com/user-attachments/assets/e759a2d3-9fba-4fd1-9440-1c6f9296aff0
-
-### 2. Review Gemini suggestions and rescan
-
-**2:50** · At **0:31**, see the two excerpts Gemini compares. All three suggestions trigger review warnings. At **1:21**, the editor revises the scene, checks continuity and rescans against the same references.
-
-https://github.com/user-attachments/assets/c2b95abc-b079-4560-b2d1-9222089195bd
-
-### 3. Trace a character through the timeline
-
-**2:06** · Follow a character back to the source passages. At **1:01**, compare a confrontation in episode 12 with the ending in episode 50. See where the script supplies enough evidence to estimate predictability.
-
-https://github.com/user-attachments/assets/5e21089c-d461-4d54-bc03-a9c10fa2a28a
-
----
 
 ## 1. The problem
 
@@ -110,7 +87,31 @@ No individual passage pair crossed a threshold. Across the two stories, the nine
 
 The [broader evaluation](#11-benchmarks-and-verification) includes cases the system missed.
 
-### Table of contents
+## Demo videos
+
+Follow a 50-episode draft from the first upload to a revised scene. The recordings use an earlier version of NarrativeIQ and a populated Library. Your Library starts empty. [Import your own stories](#build-the-reference-catalogue) or [try the built-in example](#try-a-comparison).
+
+### 1. Search the whole library
+
+**2:06** · Select an episode folder, check the reading order and choose multilingual MiniLM. At **1:20**, see why the closest match ranks first and how to tell whether the two plots actually repeat.
+
+https://github.com/user-attachments/assets/e759a2d3-9fba-4fd1-9440-1c6f9296aff0
+
+### 2. Review Gemini suggestions and rescan
+
+**2:50** · At **0:31**, see the two excerpts Gemini compares. All three suggestions trigger review warnings. At **1:21**, the editor revises the scene, checks continuity and rescans against the same references.
+
+https://github.com/user-attachments/assets/c2b95abc-b079-4560-b2d1-9222089195bd
+
+### 3. Trace a character through the timeline
+
+**2:06** · Follow a character back to the source passages. At **1:01**, compare a confrontation in episode 12 with the ending in episode 50. See where the script supplies enough evidence to estimate predictability.
+
+https://github.com/user-attachments/assets/5e21089c-d461-4d54-bc03-a9c10fa2a28a
+
+---
+
+## Table of contents
 
 | For editors and writers | For developers | For reviewers |
 | --- | --- | --- |
