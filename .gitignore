@@ -41,8 +41,8 @@ Thumbs.db
 /models/*
 !/models/README.md
 # Keep local manuscript copies and disposable test runs out of Git.
-/tests/tmp/
-/tests/scratch/
+/src/tests/tmp/
+/src/tests/scratch/
 *.sqlite
 *.sqlite3
 *.sqlite-wal

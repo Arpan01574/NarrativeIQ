@@ -10,7 +10,7 @@ sys.path.insert(0, str(ROOT))
 
 if __name__ == "__main__":
     sys.dont_write_bytecode = True
-    from interface.launch import in_streamlit_session, main
+    from src.interface.launch import in_streamlit_session, main
 
     # IDE Run File starts plain Python. Streamlit also runs this file as __main__.
     if not in_streamlit_session():
@@ -31,12 +31,12 @@ if (os.environ.get("NARRATIVEIQ_LOCAL_ONLY") != "1"
             os.environ.setdefault(k.strip(), value)
 
 import streamlit as st
-from core import compare, vault, editorial as ed, editor_pages, imports, story_search
-from core.parser import INPUT_FORMATS, METADATA_FORMATS, format_name
-from core import audience_page, collector
-from interface import access, input_page, operations, workspace
+from src.core import compare, vault, editorial as ed, imports, story_search
+from src.core.parser import INPUT_FORMATS, METADATA_FORMATS, format_name
+from src.core import collector
+from src.interface import access, audience_page, editor_pages, input_page, operations, workspace
 
-MARK = ROOT / "interface" / "mark.svg"
+MARK = ROOT / "src" / "interface" / "mark.svg"
 st.set_page_config(page_title="NarrativeIQ", page_icon=MARK, layout="wide")
 st.logo(MARK, size="large")
 access.require_access(st)
@@ -49,7 +49,7 @@ def _cached_index(name):
 
 @st.cache_resource
 def _catalogue_worker(folder):
-    from core.preparation import Preparation
+    from src.core.preparation import Preparation
     return Preparation()
 
 
@@ -57,7 +57,7 @@ def background_preparation(db, model):
     folder = Path(db.execute("PRAGMA database_list").fetchone()[2]).parent
     worker = _catalogue_worker(str(folder))
     if st.button("Prepare in background", disabled=worker.snapshot()["state"] == "running"):
-        from core import intelligence
+        from src.core import intelligence
         try:
             index = intelligence.WordingIndex() if model == "wording" else local_model(model)
             if not worker.start(folder, index):
@@ -134,7 +134,7 @@ def library(db):
     if docs:
         workspace.shortcut("Compare a new story", "New story", "library_compare", icon="search")
         with st.expander("Prepare the catalogue for faster comparisons"):
-            from core import intelligence
+            from src.core import intelligence
             st.caption("Build local passage vectors, section summaries and action patterns before a review. "
                        "Repeat after importing or editing references. Unchanged entries are reused.")
             methods = {"wording": "Word counts", "minilm": "Multilingual MiniLM", "english": "English MiniLM",
@@ -452,7 +452,7 @@ with closing(vault.connect()) as db:
         page = st.sidebar.selectbox("Editorial tool",["Compare","Reviews","Audience",*editor_pages.PAGES])
         workspace.tool_help(page)
     if page == "Overview":
-        from interface import overview_page
+        from src.interface import overview_page
         overview_page.render_overview(db)
     elif page == "New story":
         input_page.render_input_page(db, local_model)
@@ -461,7 +461,7 @@ with closing(vault.connect()) as db:
     elif page == "Audience":
         audience_page.show(db)
     elif page == "Plot events":
-        from core import plot_page
+        from src.interface import plot_page
         try:
             plot_page.show(db, local_model)
         except ValueError as exc:

@@ -9,19 +9,20 @@ RUN python -c "import tomllib; print(*tomllib.load(open('pyproject.toml','rb'))[
 RUN useradd --create-home --uid 10001 editor \
     && install -d -o editor -g editor -m 700 /var/lib/narrativeiq
 ENV NARRATIVEIQ_DATA=/var/lib/narrativeiq NARRATIVEIQ_HOME=/opt/narrativeiq HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
-COPY app.py main.py narrativeiq.py README.md LICENSE NOTICE ./
-COPY core/ core/
-COPY engine/ engine/
-COPY interface/ interface/
-COPY scripts/ scripts/
+COPY app.py README.md LICENSE NOTICE ./
+COPY src/__init__.py src/cli.py src/
+COPY src/core/ src/core/
+COPY src/engine/ src/engine/
+COPY src/interface/ src/interface/
+COPY src/scripts/ src/scripts/
 COPY .streamlit/config.toml .streamlit/config.toml
 
 FROM dependencies AS checks
-COPY tests/ tests/
+COPY src/tests/ src/tests/
 COPY evaluation/ evaluation/
 USER editor
 ENV NARRATIVEIQ_TEST_MODEL=0
-CMD ["python", "-B", "-m", "unittest", "discover", "-s", "tests"]
+CMD ["python", "-B", "-m", "unittest", "discover", "-s", "src/tests"]
 
 FROM dependencies AS runtime
 USER editor

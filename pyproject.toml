@@ -25,19 +25,20 @@ dependencies = [
 english-events = ["spacy>=3.8,<4"]
 
 [project.scripts]
-narrativeiq = "main:main"
-narrativeiq-ui = "interface.launch:main"
+narrativeiq = "src.cli:main"
+narrativeiq-ui = "src.interface.launch:main"
 
 [tool.setuptools]
-py-modules = ["app", "main", "narrativeiq"]
+py-modules = ["app"]
+package-dir = {narrativeiq = "src/commands"}
 packages = [
-    "interface", "core", "engine",
-    "scripts", "scripts.setup", "scripts.catalogue", "scripts.benchmarks",
-    "scripts.studies", "scripts.verification",
+    "src", "src.interface", "src.core", "src.engine",
+    "narrativeiq", "src.scripts", "src.scripts.setup", "src.scripts.catalogue", "src.scripts.benchmarks",
+    "src.scripts.studies", "src.scripts.verification",
 ]
 include-package-data = false
 
 [tool.setuptools.package-data]
-core = ["story_cases.json"]
-"scripts.catalogue" = ["archive_titles.json"]
-interface = ["mark.svg"]
+"src.core" = ["story_cases.json"]
+"src.scripts.catalogue" = ["archive_titles.json"]
+"src.interface" = ["mark.svg"]

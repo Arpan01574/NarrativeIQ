@@ -60,10 +60,10 @@ jobs:
       - name: Check dependency compatibility
         run: python -m pip check
       - name: Run offline tests
-        run: python -B -m unittest discover -s tests
+        run: python -B -m unittest discover -s src/tests
       - name: Check installed logo and sample cases outside the checkout
         working-directory: ${{ runner.temp }}
-        run: python -B -c "from importlib.resources import files; assert files('interface').joinpath('mark.svg').is_file() and files('core').joinpath('story_cases.json').is_file()"
+        run: python -B -c "from importlib.resources import files; assert files('src.interface').joinpath('mark.svg').is_file() and files('src.core').joinpath('story_cases.json').is_file()"
       - name: Verify comparison, citations, edits, rescan and export
         working-directory: ${{ runner.temp }}
-        run: python -B -m scripts.verification.check_story_review
+        run: python -B -m src.scripts.verification.check_story_review
