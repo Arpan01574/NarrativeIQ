@@ -46,16 +46,16 @@ In **Release outcomes → Estimate a draft from earlier releases**, choose a met
 
 ## Reproduce the checks
 
-From the repository root with the project environment activated, run
+Run these commands from the repository root in the activated environment. The [validator](../../src/scripts/verification/validate_engagement.py) checks fixed examples. The [editor tests](../../src/tests/editorial/test_engagement_review.py) cover the review workflow.
 
 ```bash
-python -B -m scripts.verification.validate_engagement --serial
-python -B -m unittest discover -s tests -p test_engagement_review.py
+python -B -m src.scripts.verification.validate_engagement --serial
+python -B -m unittest discover -s src/tests -p test_engagement_review.py
 ```
 
-The [fixtures](../../evaluation/fixtures/heuristic-validation/engagement.json) contain four authored examples in English, Hindi, Marathi and Hinglish. Each uses nine legacy layouts to keep the evaluation reproducible. Seven checks for each combination cover question, suspense and hook ordering, emotion detection, negation, delayed answers and source offsets. The checks test software behavior. They cannot establish the appeal of a story or a biological response.
+The [fixtures](../../evaluation/fixtures/heuristic-validation/engagement.json) cover English, Hindi, Marathi and Hinglish across nine source layouts. All **252 cue checks passed** across 36 combinations. They verify ordering, emotion cues, negation, delayed answers and source offsets. Audience response requires [observations from readers](../../evaluation/methods/reader-pilot.md).
 
-The 14 serial scenarios check 84 expectations. An unanswered question must survive intervening episodes, a later answer must point back to the question, and a neutral description such as rain falling must not consume an expected character response. When there is too little evidence, the predictability field stays blank.
+All **84 checks passed** across 14 serial scenarios. An unanswered question must survive intervening episodes, a later answer must point back to the question, and a neutral description such as rain falling must not consume an expected character response. When there is too little evidence, the predictability field stays blank.
 
 **How reliable is the next-action estimate?** The estimate ranks action types by their frequency in other stories and their recurrence in the draft so far. A similar episode context breaks ties. The forecast excludes titles with a matching first episode and needs at least two eligible titles with usable outcomes. The figures beside actions count supporting titles.
 
@@ -65,4 +65,4 @@ The selected rule uses the first observed action. It predicted 89 of 253 scorabl
 
 [Loewenstein’s information-gap account](https://www.cmu.edu/dietrich/sds/docs/loewenstein/PsychofCuriosity.pdf) motivates tracking questions and clues. [Wilmot and Keller](https://aclanthology.org/2020.acl-main.161/) distinguish surprise at observed events from uncertainty about future events. [Reagan and colleagues](https://arxiv.org/abs/1606.07772) studied emotional trajectories across stories. The weights and thresholds above are project-specific choices. These studies do not validate them.
 
-[Episode scoring](../../core/engagement_review.py) · [Event context and emotion cues](../../core/story_signals.py) · [Hook detection](../../core/engagement.py) · [Historical estimates](../../core/forecast.py) · [Synthetic demo](../../core/audience_demo.py)
+[Episode scoring](../../src/core/engagement_review.py) · [Event context and emotion cues](../../src/core/story_signals.py) · [Hook detection](../../src/core/engagement.py) · [Historical estimates](../../src/core/forecast.py) · [Synthetic demo](../../src/core/audience_demo.py)

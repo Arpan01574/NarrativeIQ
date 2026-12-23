@@ -1,6 +1,6 @@
 # Limitations and score interpretation
 
-Use the results to choose scenes for an editor to inspect. A match cannot establish copying, intent or likely viewer behavior. The current application is designed for local academic use.
+Use the results to choose scenes for an editor to inspect. A match cannot establish copying, intent or likely viewer behavior. The [software checks](../release/release-review.md#portability-checks) measure whether the implementation works. The studies below measure specific tasks on named datasets.
 
 | Output | Read it as | Evidence to inspect |
 | --- | --- | --- |
@@ -22,7 +22,7 @@ The [comparison study](../../evaluation/results/accuracy-v15.md) counts searches
 
 | Check | Result and limitation |
 | --- | --- |
-| Similarity on 25 earlier families | BGE-M3 raised warnings on 4/25 unrelated searches. It flagged 40/50 full retellings and labelled 18/25 partials. MiniLM scored 9/25, 35/50 and 12/25 respectively. The study targets were at most 15% unrelated warnings, at least 90% full review recall and at least 80% partial recall. |
+| Similarity on 25 regression families | BGE-M3 raised warnings on 4/25 unrelated searches. It flagged 40/50 full retellings and labelled 18/25 partials. MiniLM scored 9/25, 35/50 and 12/25 respectively. The study targets were at most 15% unrelated warnings, at least 90% full review recall and at least 80% partial recall. |
 | Eight new families | BGE-M3 flagged 15/16 full retellings and 8/8 partials, with warnings on 3/8 unrelated queries. MiniLM flagged 13/16 and 4/8 with warnings on 1/8. The samples are small and author-labelled. Keep the two studies separate. |
 | Gemini editing | The pilot requested three options in each of four languages. English and Hinglish returned six options that retained the original passage. Three passed the checks against a target of nine. Hindi and Marathi returned HTTP 503. Offline controls in all four languages establish application behavior only. |
 | Forecasts and engagement | On 120 fresh short-story boundaries the forecast got three correct and the frequency baseline got seven. Curiosity and suspense indicators describe the text. Audience outcomes require reader observations. |

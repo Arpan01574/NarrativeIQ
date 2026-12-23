@@ -1,6 +1,6 @@
 # Evaluation protocols
 
-Choose the study that fits your question. Run commands from the project root in an activated Python environment. Keep completed worksheets and new outputs outside the checkout.
+Run commands from the repository root in an activated environment. The [benchmark runners](../../src/scripts/benchmarks/) read the files below. The two `blind/readings.md` packets and blank worksheets are fixed study inputs. Give each reviewer a separate copy and save ratings and generated reports outside the checkout.
 
 - [Catalogue comparison](#catalogue-comparison)
 - [Romance retrieval](#romance-retrieval)
@@ -41,14 +41,14 @@ The evaluator counts exact agreement between pairs of numeric grades and reports
 Run from the repository root in the activated environment. The first command checks the empty template and supplies no human ratings. Use the second only with completed private copies for this packet. Replace the example paths with the locations of those copies.
 
 ```powershell
-python -B -m scripts.benchmarks.editorial_benchmark score evaluation/fixtures/editorial-v1 evaluation/fixtures/editorial-v1/blind/worksheet.csv
-python -B -m scripts.benchmarks.editorial_benchmark score evaluation/fixtures/editorial-v1 ../editor-A.csv ../editor-B.csv --output ../reviewed-results.json
+python -B -m src.scripts.benchmarks.editorial_benchmark score evaluation/fixtures/editorial-v1 evaluation/fixtures/editorial-v1/blind/worksheet.csv
+python -B -m src.scripts.benchmarks.editorial_benchmark score evaluation/fixtures/editorial-v1 ../editor-A.csv ../editor-B.csv --output ../reviewed-results.json
 ```
 
 To reproduce the rankings independently, use a fresh destination. Bootstrap intervals use 2,000 resamples and seed 20261123. Local retrieval metrics average eligible families. With six positive families, endpoint estimates are sensitive to a single query.
 
 ```powershell
-python -m scripts.benchmarks.editorial_benchmark freeze evaluation/fixtures/editorial-v1/definition.json ../editorial-repeat
+python -m src.scripts.benchmarks.editorial_benchmark freeze evaluation/fixtures/editorial-v1/definition.json ../editorial-repeat
 ```
 
 ### Published human preferences on English summaries
@@ -68,7 +68,7 @@ The official test set includes cases retained after agreement or a third vote. A
 To reproduce, check out dataset commit `ef7375dd08172c804ffa6706aa94d003e59f5015` and supply its root folder. The runner verifies both source-file digests and joins the labels by exact triple text after saving predictions. The result files reference line numbers and content hashes. The original summaries, attribution and licenses are available from the dataset authors. [Source and licenses](https://github.com/narrative-similarity-task/narrative-similarity-dataset/blob/ef7375dd08172c804ffa6706aa94d003e59f5015/README.md)
 
 ```powershell
-python -B -m scripts.catalogue.semeval_catalogue PATH_TO_DATASET ../semeval-repeat
+python -B -m src.scripts.catalogue.semeval_catalogue PATH_TO_DATASET ../semeval-repeat
 ```
 
 ## Romance retrieval
@@ -80,17 +80,17 @@ The 24 designated pairs comprise six English and six Hindi retellings plus twelv
 Run from the repository root in an activated environment. The freeze uses the saved genre on both sides of each comparison. Choose a fresh private destination. The worksheet’s `packet` value must match the reading text. Run the score command only after the completed sheets are available.
 
 ```powershell
-python -B -m scripts.benchmarks.editorial_benchmark freeze evaluation/fixtures/editorial-v2/definition_freeze.json ../romance-v2
-python -B -m scripts.benchmarks.editorial_benchmark score ../romance-v2 ../editor-A.csv ../editor-B.csv --output ../romance-v2/reviewed-results.json
+python -B -m src.scripts.benchmarks.editorial_benchmark freeze evaluation/fixtures/editorial-v2/definition_freeze.json ../romance-v2
+python -B -m src.scripts.benchmarks.editorial_benchmark score ../romance-v2 ../editor-A.csv ../editor-B.csv --output ../romance-v2/reviewed-results.json
 ```
 
 Use the `romance_gate` result. The twelve designated retellings and twelve designated hard negatives have separate denominators. Editor consensus must support the designation (grade 1 or 2 for a retelling, 0 for a hard negative). A disputed designation or missing consensus leaves the decision open. Passing also requires recall@3 ≥ 0.50, hard-negative top-three rate ≤ 0.20 and numerical inter-editor agreement ≥ 0.90. A third independent worksheet can resolve a dispute.
 
-Earlier rankings omitted genre and exposed pair types in their IDs. Use the [coordinator definition](editorial-v2/definition_freeze.json) for this packet. To prepare a separate study from a changed definition, use `python -B -m scripts.catalogue.convert_v2_definition evaluation/fixtures/editorial-v2/definition.json ../romance-definition.json` and freeze that output in a new directory. Preserve the existing readings, worksheet and definition together.
+Earlier rankings omitted genre and exposed pair types in their IDs. Use the [coordinator definition](editorial-v2/definition_freeze.json) for this packet. To prepare a separate study from a changed definition, use `python -B -m src.scripts.catalogue.convert_v2_definition evaluation/fixtures/editorial-v2/definition.json ../romance-definition.json` and freeze that output in a new directory. Preserve the existing readings, worksheet and definition together.
 
 ## Hinglish retrieval
 
-The pinned HinGE CSV supplies Hindi, English and two different human-written Roman-script versions per item. The first 32 qualifying rows with Devanagari-only Hindi and the first 32 with mixed-script Hindi form two pools. Each direction searches all 32 candidates in its pool. Every source quotation was checked against the stored Unicode offsets. Each query has a known translation. The unit is one passage. Independent whole serials remain outstanding. [Dataset](https://huggingface.co/datasets/LingoIITGN/HinGE/tree/e25a10382d9adb77f3a4f03b721fbd0a43c0de4c) · [Selection and evaluator](../../scripts/benchmarks/hinglish_retrieval.py)
+The pinned HinGE CSV supplies Hindi, English and two different human-written Roman-script versions per item. The first 32 qualifying rows with Devanagari-only Hindi and the first 32 with mixed-script Hindi form two pools. Each direction searches all 32 candidates in its pool. Every source quotation was checked against the stored Unicode offsets. Each query has a known translation. The unit is one passage. Independent whole serials remain outstanding. [Dataset](https://huggingface.co/datasets/LingoIITGN/HinGE/tree/e25a10382d9adb77f3a4f03b721fbd0a43c0de4c) · [Selection and evaluator](../../src/scripts/benchmarks/hinglish_retrieval.py)
 
 | Encoder | Mean recall@1 across 24 directions | Roman A to Devanagari | Devanagari to Roman A | Roman A to mixed script | Mixed script to Roman A |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -102,13 +102,13 @@ The pinned HinGE CSV supplies Hindi, English and two different human-written Rom
 
 In the Roman A to Devanagari search, CSV data row 2 changed from rank 2 with MiniLM to rank 1 with BGE-M3. BGE-M3 still placed the translation of row 9 at rank 2 and returned row 24 first. The evaluator records every expected rank and first result in the requested output file. These cases informed encoder selection. Independent confirmation on new works remains open.
 
-This optional benchmark requires the pinned HinGE CSV separately. With BGE-M3 installed, run `python -B -m scripts.benchmarks.hinglish_retrieval ../HinGE.csv bge_m3 ../bge-results.json` from the project root. Substitute the actual CSV location and choose a fresh output path.
+This optional benchmark requires the pinned HinGE CSV separately. With BGE-M3 installed, run `python -B -m src.scripts.benchmarks.hinglish_retrieval ../HinGE.csv bge_m3 ../bge-results.json` from the project root. Substitute the actual CSV location and choose a fresh output path.
 
 ### Full-work confirmation
 
 Copy `full-work-template.json` beside the independently supplied episode directories. Each family's two variants must tell the same story. Families must be independent. Provide at least five numbered UTF-8 TXT episodes per variant. Supply three Hinglish/Hinglish families plus two Marathi/Hinglish families. Record publication or permission provenance with the private corpus. This checkout includes the manifest template only.
 
-Once the private corpus is available, run `python -B -m scripts.benchmarks.full_work_retrieval path/to/manifest.json ../full-work.json` from the project root. Each query searches all opposite-side works with the production BGE-M3 catalogue scorer. The noisy condition changes a seeded 10% of word tokens in every Hinglish variant using repeated final letters. Each condition must reach recall@1 of 0.90 across both directions. The JSON preserves per-query predictions, candidate counts, episode hashes and actual changed-token counts. This perturbation measures one spelling variation.
+Once the private corpus is available, run `python -B -m src.scripts.benchmarks.full_work_retrieval path/to/manifest.json ../full-work.json` from the project root. Each query searches all opposite-side works with the production BGE-M3 catalogue scorer. The noisy condition changes a seeded 10% of word tokens in every Hinglish variant using repeated final letters. Each condition must reach recall@1 of 0.90 across both directions. The JSON preserves per-query predictions, candidate counts, episode hashes and actual changed-token counts. This perturbation measures one spelling variation.
 
 Optional Hindi/Hinglish or English/Hinglish families may extend the five-family core. Use `hi` or `en` on the left and `hx` on the right. The report includes clean and noisy recall by direction.
 
@@ -118,7 +118,7 @@ Protocol dated 29 November 2026.
 
 **Independent annotation is pending.** The current implementation handles explicit alias declarations, directed relationship histories and simple coreference in controlled test sentences. This document defines the annotation requirements for the first independent evaluation on multi-episode stories.
 
-Run `python -B -m unittest tests.intelligence.test_multilingual_roles` from the source root for the [controlled language checks](../../tests/intelligence/test_multilingual_roles.py). The [v15 study](../results/accuracy-v15.md) counts story matches. It does not measure character identification accuracy.
+Run `python -B -m unittest src.tests.intelligence.test_multilingual_roles` from the source root for the [controlled language checks](../../src/tests/intelligence/test_multilingual_roles.py). The [v15 study](../results/accuracy-v15.md) counts story matches. It does not measure character identification accuracy.
 
 ### What is implemented and verified
 
@@ -189,7 +189,7 @@ Each annotator returns one UTF-8 JSON object with an anonymous `annotator` strin
 
 For movement comparisons, list eligible counterpart story IDs under `compare_with` in both returns. Include negative comparisons. A gold `moved_scenes` entry contains `reference`, `event`, `draft_part` and `reference_part`. Use the canonical event label and exact episode IDs. Each counterpart must be present as a story in both files.
 
-Run `python -B -m scripts.benchmarks.character_benchmark ../editor-A.json ../editor-B.json ../character-results.json`. The scorer extracts from the episode texts in an isolated Vault. It reports exact set agreement (Jaccard) by field, plus precision, recall, misses and extra predictions against agreed annotations. Disputed annotations are listed separately. The coverage block checks the minimum counts above for each annotator. For numbered episodes it checks the supplied episode number. For other IDs it uses their order in the submitted episode array. Check the qualitative labels against the source records before interpreting performance. A smaller collection can produce descriptive scores while the coverage requirement stays open. No independent annotations are bundled.
+Run `python -B -m src.scripts.benchmarks.character_benchmark ../editor-A.json ../editor-B.json ../character-results.json`. The scorer extracts from the episode texts in an isolated Vault. It reports exact set agreement (Jaccard) by field, plus precision, recall, misses and extra predictions against agreed annotations. Disputed annotations are listed separately. The coverage block checks the minimum counts above for each annotator. For numbered episodes it checks the supplied episode number. For other IDs it uses their order in the submitted episode array. Check the qualitative labels against the source records before interpreting performance. A smaller collection can produce descriptive scores while the coverage requirement stays open. No independent annotations are bundled.
 
 ## Recommendation quality
 
@@ -199,11 +199,11 @@ Protocol dated 29 November 2026.
 
 This optional protocol requires three independent editors. No such ratings are bundled. The [v16 editing results](../results/scene-edits-v16.md) report automatic checks on synthetic scenes.
 
-To run a study, prepare the study from exported catalogue analyses. The [romance freeze](#romance-retrieval) saves full reports under `../romance-v2/reports`. When fewer than 20 distinct sets qualify, the supplemental option copies the catalogue to a temporary Vault and compares each eligible work with the other references in title order. It stops after obtaining at least 20 sets. Every set in one packet must use the same algorithm and retrieval model. The coordinator provenance file records the first contributing report for each distinct set, its canonical JSON SHA-256, the works, revisions, algorithm and model.
+The [romance freeze](#romance-retrieval) saves full reports under `../romance-v2/reports`. Prepare a packet from those reports first. If fewer than 20 distinct sets qualify, add `--supplement-from-vault PATH_TO_VAULT` to the preparation command with an existing, populated SQLite Vault. The runner compares eligible titles against the other references using a temporary copy. Each set must use the same algorithm and retrieval model. The coordinator file records report hashes, works, revisions and model details.
 
 ```powershell
-python -B -m scripts.studies.recommendation_ratings prepare ../recommendation-review ../romance-v2/reports --supplement-from-vault data/vault.sqlite
-python -B -m scripts.studies.recommendation_ratings score ../recommendation-review ../editor-A.csv ../editor-B.csv ../editor-C.csv --output ../recommendation-review/results.json
+python -B -m src.scripts.studies.recommendation_ratings prepare ../recommendation-review ../romance-v2/reports
+python -B -m src.scripts.studies.recommendation_ratings score ../recommendation-review ../editor-A.csv ../editor-B.csv ../editor-C.csv --output ../recommendation-review/results.json
 ```
 
 Give each editor only the generated `blind/` directory. One rating unit is all alternatives for one draft/reference comparison. The three dimensions use 1–5 ratings. Report a mean and ordinal Krippendorff alpha for each dimension. The acceptance decision uses relevance (mean ≥ 3.5, alpha ≥ 0.60), with complete ratings from all three editors for every set. An undefined alpha leaves the decision pending. [Ordinal distance reference](https://github.com/pln-fing-udelar/fast-krippendorff/blob/main/krippendorff/krippendorff.py)
@@ -253,7 +253,7 @@ The coordinator counts the fraction of examples where two or more assessors agre
 Run the wording regression from the project root.
 
 ```powershell
-.\.venv\Scripts\python.exe -B -m unittest discover -s tests -p test_editorial_evidence.py -k test_rewrite_evidence -v
+.\.venv\Scripts\python.exe -B -m unittest discover -s src/tests -p test_editorial_evidence.py -k test_rewrite_evidence -v
 ```
 
-The test verifies that an exact-wording match produces a `wording` suggestion with the matched phrase, and that an isolated trope and an unrelated work produce no suggestions. [Test source](../../tests/editorial/test_editorial_evidence.py)
+The test verifies that an exact-wording match produces a `wording` suggestion with the matched phrase, and that an isolated trope and an unrelated work produce no suggestions. [Test source](../../src/tests/editorial/test_editorial_evidence.py)

@@ -46,7 +46,7 @@ On the original BGE-M3 negatives, 13 warnings disappeared and no new negative se
 
 ## Comparison method
 
-The [episode comparison](../../core/episode_alignment.py) checks the order of events. The [new checks](../../core/arc_evidence.py) compare aligned beats with other positions in both directions. A shared opening carries less weight when later choices diverge. A full review needs continuing support through the resolution. A partial review looks for a sustained opening followed by a drop across multiple episodes and anchors it to the two source texts. Repeated opening and closing passages can be excluded for short, passage-rich series of up to 64 episodes and 512 passages. The general ordering route remains available outside these bounds.
+The [episode comparison](../../src/core/episode_alignment.py) checks the order of events. The [new checks](../../src/core/arc_evidence.py) compare aligned beats with other positions in both directions. A shared opening carries less weight when later choices diverge. A full review needs continuing support through the resolution. A partial review looks for a sustained opening followed by a drop across multiple episodes and anchors it to the two source texts. Repeated opening and closing passages can be excluded for short, passage-rich series of up to 64 episodes and 512 passages. The general ordering route remains available outside these bounds.
 
 ## Scene edits
 
@@ -65,10 +65,7 @@ The local repair checks for a copied opening followed by a replacement that drop
 
 ## Verification
 
-These counts belong to the v15 experiment. The [latest software checks](../../docs/release/release-review.md#portability-checks) include the editor changes and reorganized test suite. See the [v16 scene pilot](scene-edits-v16.md) for the later Gemini results.
-
-- Windows with local models passed all 402 tests. Linux Docker with networking disabled passed 393 and skipped nine checks. Two need cached encoders, four need the tokenizer and three need the English spaCy pipeline. The runtime remained locked without credentials.
-- Linux used existing Docker images with the current source supplied to the tests. A fresh Docker image build, hosted CI and macOS were outside this local run. [Forecasting measurements](../README.md#forecast-and-engagement) remain historical. The forecast was unchanged.
+The tables above describe the v15 comparison experiment. For the current checkout, see the [portable and model-enabled test results](../../docs/release/release-review.md#portability-checks). The [v16 editing pilot](scene-edits-v16.md) measures generated suggestions separately. [Forecasting measurements](../README.md#forecast-and-engagement) use their own release sequences and baselines.
 
 ## Reproduce from a source checkout
 
@@ -80,11 +77,11 @@ $env:NARRATIVEIQ_LOCAL_ONLY = "1"
 $env:HF_HUB_OFFLINE = "1"
 $env:NARRATIVEIQ_TEST_MODEL = "1"
 
-python -B -m scripts.studies.transfer_study "$out" --split independent --model bge_m3
-python -B -m scripts.studies.transfer_study "$out" --split independent --model minilm
-python -B -m scripts.studies.transfer_study "$out" --split final --model bge_m3
-python -B -m scripts.studies.transfer_study "$out" --split final --model minilm
-python -B -m unittest discover -s tests
+python -B -m src.scripts.studies.transfer_study "$out" --split independent --model bge_m3
+python -B -m src.scripts.studies.transfer_study "$out" --split independent --model minilm
+python -B -m src.scripts.studies.transfer_study "$out" --split final --model bge_m3
+python -B -m src.scripts.studies.transfer_study "$out" --split final --model minilm
+python -B -m unittest discover -s src/tests
 ```
 
 The CLI calls the two pools `independent` and `final`. The second name refers to its original role in v14. The [fixture](../datasets/serials/independent-v15.json) is stored outside the reading library. The CSV permits recounting both engines without private data. The checkout contains the current engine. The earlier v14 columns are recorded observations for comparison. Use the supplied CSV to recount them. Live Gemini calls are excluded from these commands.

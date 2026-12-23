@@ -9,7 +9,7 @@
 | Pasted text, UTF-8 `.txt`, Word `.docx`, a folder or a ZIP of episode files | **New story** | One draft with one or more parts. The upload reader accepts up to 200 MiB of combined text in a manuscript upload. |
 | Individual text files, pasted text or a script directory | **Library → Import text** | One work with one or more parts |
 | JSON or CSV containing the story text itself | **Library → Import text** | One record per part |
-| Released collector archive with files referenced by a manifest | `core.collector` | One manifest entry per work |
+| Released collector archive with files referenced by a manifest | `src.core.collector` | One manifest entry per work |
 | Scene continuation counts | **More tools → Audience → Scene retention** | One passage, cohort and observation window |
 | [Reader observations](../../evaluation/methods/reader-pilot.md) | **More tools → Audience → Reader pilot** | One reader, revision, cohort and observation window |
 | Historical release outcomes | **More tools → Audience → Release outcomes** | One revision, cohort and metric |
@@ -36,15 +36,15 @@ Open **Library → Inspect source revision → Preview current parser** to see h
 
 ### Collector archive
 
-For bulk imports, point the collector at your own directory with a compatible dataset manifest. See the [collector](../../core/collector.py).
+For bulk imports, point the collector at your own directory with a compatible dataset manifest. See the [collector](../../src/core/collector.py).
 
-The metadata identifies the story title, ID and full-text storage permission. An optional `family_id` groups related editions. The collector checks matching IDs, permissions, missing or duplicate parts, empty text and declared part counts when supplied. Reconciliation reports skipped entries and unlisted folders. Import commits each eligible work as a unit. [Collector implementation](../../core/collector.py)
+The metadata identifies the story title, ID and full-text storage permission. An optional `family_id` groups related editions. The collector checks matching IDs, permissions, missing or duplicate parts, empty text and declared part counts when supplied. Reconciliation reports skipped entries and unlisted folders. Import commits each eligible work as a unit. [Collector implementation](../../src/core/collector.py)
 
-Run the first command from the project root. Review the reconciliation output before running the import.
+Use a private archive containing `dataset_manifest.json`. The path below is an example outside the checkout. Replace it with your own directory and review the first command’s output before importing.
 
 ```powershell
-.\.venv\Scripts\python.exe -X utf8 -m core.collector ".\data\archive\Database"
-.\.venv\Scripts\python.exe -X utf8 -m core.collector ".\data\archive\Database" --import-into "..\practice-vault"
+.\.venv\Scripts\python.exe -X utf8 -m src.core.collector "..\private-archive\Database"
+.\.venv\Scripts\python.exe -X utf8 -m src.core.collector "..\private-archive\Database" --import-into "..\practice-vault"
 ```
 
 The first command inspects the archive. The second writes eligible works to the chosen Vault. Keep the final test work separate from reference candidates and development labels.

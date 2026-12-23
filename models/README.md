@@ -1,10 +1,15 @@
 # Local model assets
 
-For a first run without downloads, use `--model wording` in the CLI. To enable semantic comparisons, run the download command below once from the project root with internet access. The `multilingual` target installs the encoder selected by `--model minilm`. Catalogue retrieval then runs locally on CPU.
+For a no-download check, run `python -B -m src.scripts.verification.check_story_review` in the activated project environment. The CLI also accepts `--model wording`.
 
-```powershell
-.\.venv\Scripts\python.exe -m scripts.setup.download_models multilingual
+For multilingual comparison, run the first command from the repository root. Run both commands to enable the [complete regression suite](../src/tests/README.md#include-offline-model-tests).
+
+```bash
+python -m src.scripts.setup.download_models multilingual
+python -m src.scripts.setup.download_models english
 ```
+
+The [downloader](../src/scripts/setup/download_models.py) uses pinned revisions. Choose an explicit target to avoid downloading every available model.
 
 | Download target | UI or CLI selector | Folder and intended use |
 | --- | --- | --- |
@@ -15,6 +20,6 @@ For a first run without downloads, use `--model wording` in the CLI. To enable s
 | `e5_large` | Multilingual E5 large / `e5_large` | `e5_large/` · Alternative multilingual retrieval using E5 passage formatting |
 | `sentiment` | Separate sentiment asset | `sentiment/` · Optional sentiment checkpoint outside the catalogue retrieval selector |
 
-The [download script](../scripts/setup/download_models.py) lists upstream IDs and pinned revisions for the four retrieval encoders. Omitting the argument or choosing `all` downloads every target, including sentiment. The sentiment target uses the upstream default revision. Keep this guide in version control. Downloaded model files stay local. On a new computer, download only the targets you plan to use.
+The [download script](../src/scripts/setup/download_models.py) lists upstream IDs and pinned revisions for the four retrieval encoders. Omitting the argument or choosing `all` downloads every target, including sentiment. The sentiment target uses the upstream default revision. Keep this guide in version control. Downloaded model files stay local. On a new computer, download only the targets you plan to use.
 
-If retrieval fails, check that the folder contains the model configuration, tokenizer and weights and that the launching process uses the intended `NARRATIVEIQ_HOME`. Qdrant indexes live under the Vault directory and are specific to each encoder. Ollama manages its generative models separately. [Retrieval implementation](../core/compare.py) · [Storage guide](../data/README.md)
+If retrieval fails, check that the folder contains the model configuration, tokenizer and weights and that the launching process uses the intended `NARRATIVEIQ_HOME`. Qdrant indexes live under the Vault directory and are specific to each encoder. Ollama manages its generative models separately. [Retrieval implementation](../src/core/compare.py) · [Storage guide](../data/README.md)

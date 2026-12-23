@@ -2,7 +2,7 @@
 
 For a scene experiment, [compare two versions](#compare-an-original-scene-with-an-edit) or [import observed outcomes](#import-observed-episode-outcomes). For an anonymous reading kit, follow the [blind comparison instructions](#blind-story-comparison).
 
-For a local demonstration, choose **More tools → Audience → Synthetic demo**. It runs a complete example with fictional responses in memory and needs no outside participants or imports. [Walkthrough and interpretation](../../docs/intelligence/engagement.md#demonstrate-audience-analysis-offline)
+For a local demonstration, run `python app.py --local-only` from the repository root. Choose **More tools → Audience → Synthetic demo**. The [audience workspace](../../src/interface/audience_page.py) displays [fictional responses](../../src/core/audience_demo.py) in memory. The demonstration requires no imported files or outside participants.
 
 The example shows four of eight readers continuing after version A and six of eight after B. The 25 percentage point difference comes from the simulated inputs. The steps below describe a separate study with volunteers.
 

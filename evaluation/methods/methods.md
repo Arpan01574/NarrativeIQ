@@ -17,7 +17,7 @@ For the current implementation, follow the [search and review stages](../../docs
 
 ## Try a passage evaluation
 
-Save this example as `cases.json`. Each expected quote must occur inside one parsed passage of the named work and part. An optional `targets` list restricts the search to specific work/part pairs.
+Save this example as `cases.json` in a temporary directory. From the repository root, pass its path to the [passage evaluator](../../src/core/evaluate.py). Each expected quote must occur inside one parsed passage of the named work and part. An optional `targets` list restricts the search to specific work and part pairs.
 
 ```json
 {
@@ -31,15 +31,15 @@ Save this example as `cases.json`. Each expected quote must occur inside one par
 }
 ```
 
-Run `python -m core.evaluate cases.json --method wording --depth 1` with the project interpreter. The evaluator imports the documents into a temporary Vault and prints JSON. For this example, `passage_recall` and `reciprocal_rank_at_depth` should both be 1. For a quality study, supply independently labeled cases and report their count and search depth. [Passage evaluator](../../core/evaluate.py)
+Run `python -m src.core.evaluate ../cases.json --method wording --depth 1` if you saved the file one directory above the checkout. Adjust the path for a different location. The evaluator imports both documents into a temporary Vault. The expected passage ranks first, so `passage_recall` and `reciprocal_rank_at_depth` both equal 1. For a quality study, use independently labelled cases and report the query count and search depth.
 
 ## Whole-story baseline and reader agreement
 
-**Choose the ranking you want to evaluate.** **More tools → Compare → Search by whole story** uses the section baseline described below. The **New story** catalogue report also considers available event evidence when ranking candidates. Record the workflow, model and reference revisions alongside each ranking. [Catalogue implementation](../../core/intelligence.py)
+**Choose the ranking you want to evaluate.** **More tools → Compare → Search by whole story** uses the section baseline described below. The **New story** catalogue report also considers available event evidence when ranking candidates. Record the workflow, model and reference revisions alongside each ranking. [Catalogue implementation](../../src/core/intelligence.py)
 
-The local baseline orders current parts numerically, removes camera passages, and splits both works into the same number of consecutive passage groups, up to four. Each group contributes one cosine between its mean passage vectors. The mean of the group cosines ranks candidate works. Each group also cites its strongest passage pair. These passages help an editor inspect a result. A shared writing style can raise the score and a reveal moved across group boundaries can lower it. The score has no calibrated interpretation as a percentage of copying. [Implementation](../../core/story_search.py) · [Measured development case](../README.md#archive-and-parser)
+The local baseline orders current parts numerically, removes camera passages, and splits both works into the same number of consecutive passage groups, up to four. Each group contributes one cosine between its mean passage vectors. The mean of the group cosines ranks candidate works. Each group also cites its strongest passage pair. These passages help an editor inspect a result. A shared writing style can raise the score and a reveal moved across group boundaries can lower it. The score has no calibrated interpretation as a percentage of copying. [Implementation](../../src/core/story_search.py) · [Measured development case](../README.md#archive-and-parser)
 
-The reader evaluator tallies independent A/B, tie and insufficient judgments. Pairwise reader agreement excludes insufficient answers and includes explicit ties. Model agreement averages the share of A/B judgments supporting its choice within each case, with equal weight per case and half credit for a model tie. Human ties and insufficient answers are counted separately. An empty worksheet produces a null accuracy and a zero denominator. Revision IDs and candidate order are pinned before scoring. [Reader evaluator](../../core/reader_eval.py)
+The reader evaluator tallies independent A/B, tie and insufficient judgments. Pairwise reader agreement excludes insufficient answers and includes explicit ties. Model agreement averages the share of A/B judgments supporting its choice within each case, with equal weight per case and half credit for a model tie. Human ties and insufficient answers are counted separately. An empty worksheet produces a null accuracy and a zero denominator. Revision IDs and candidate order are pinned before scoring. [Reader evaluator](../../src/core/reader_eval.py)
 
 ## Structural evaluation
 
@@ -47,7 +47,7 @@ The role-aware comparison adapts directed character relationships from the [movi
 
 The local reader panel adapts the unfolding-information design to scene boundaries. Its observations concern the recruited participants. [Curiosity evolves as information unfolds](https://pmc.ncbi.nlm.nih.gov/articles/PMC10614840/)
 
-Run `python -X utf8 -m core.structural_eval PATH_TO_VAULT_SQLITE LABELS_JSON` with the project interpreter. This opens the database read-only. Prepare independent labels before revealing the system ranking. The root object contains `development_families` and `cases`. Each case references one saved archive comparison by integer `report` ID and supplies:
+Run `python -X utf8 -m src.core.structural_eval PATH_TO_VAULT_SQLITE LABELS_JSON` with the project interpreter. This opens the database read-only. Prepare independent labels before revealing the system ranking. The root object contains `development_families` and `cases`. Each case references one saved archive comparison by integer `report` ID and supplies:
 
 - `family`, `language`, `format_pair`, and `relevant_works` (the complete list of relevant candidate work names).
 - `expected_passage_pairs` as a list of [draft passage ID, archive passage ID] pairs for the **one inspected target**. Use an empty list for a genuinely labeled negative.

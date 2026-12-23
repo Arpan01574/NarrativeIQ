@@ -8,7 +8,7 @@ All three guides follow *I Married a Broken Soldier. He was a Duke* through the 
 
 ## Following along today
 
-These videos show an earlier version of NarrativeIQ. The recordings, captions and screenshots are included here. The original manuscripts and populated Vault stay on the recording computer. To follow along, [start with an empty Vault](getting-started.md#get-to-a-result-on-an-empty-vault) and use your own files or the built-in example. The current [scene editor](editor-guide.md) shows Gemini’s proposed addition separately for eligible complete plot scenes up to 2,400 characters. Your matches and available edits depend on the Vault, model and provider settings.
+A fresh [local installation](getting-started.md) starts with an empty Library. The recordings use a populated catalogue whose manuscripts and Vault are private. Use the [built-in example](../../README.md#try-a-comparison) or import material you can share. Expect the title counts and rankings to reflect your own data. For the current editing controls, see the [editor guide](editor-guide.md). Eligible complete plot scenes up to 2,400 characters show proposed additions separately.
 
 ## 1. Start with the library
 

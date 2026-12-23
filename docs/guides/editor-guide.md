@@ -1,6 +1,8 @@
 # Editor guide
 
-[Documentation home](../README.md) · [Input formats](data-formats.md)
+[Documentation home](../README.md) · [Input formats](data-formats.md) · [Recorded example](walkthrough.md) · [Saved report fields](data-formats.md#catalogue-report-json)
+
+For a first review, run `python app.py --local-only` from the checkout. Open **New story → Try an example → Run example comparison** to inspect three sample references without importing your own files.
 
 Start with **New story**. Paste or upload your manuscript, check the title and leave the format, language and model on automatic unless the preview is wrong. **Full library search** shows the number of eligible references. Select **Analyse story** to check them all. If the library is empty, import your stories in **Library** or use **Add your first reference** for a single comparison.
 

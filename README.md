@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="interface/mark.svg" width="64" height="64" alt="">
+  <img src="src/interface/mark.svg" width="64" height="64" alt="">
 
 # NarrativeIQ
 
@@ -10,15 +10,15 @@
     <a href="pyproject.toml"><img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&amp;logoColor=white" alt="Python 3.11 or newer"></a>
     <a href="app.py"><img src="https://img.shields.io/badge/Streamlit-1.67.0-FF4B4B?logo=streamlit&amp;logoColor=white" alt="Streamlit 1.67.0"></a>
     <a href="#6-story-formats-and-languages"><img src="https://img.shields.io/badge/story%20formats-5-664399" alt="Five story formats"></a><br>
-    <a href="core/compare.py"><img src="https://img.shields.io/badge/Sentence%20Transformers-6.3.0-3955A3" alt="Sentence Transformers 6.3.0"></a>
-    <a href="core/compare.py"><img src="https://img.shields.io/badge/PyTorch-CPU-EE4C2C?logo=pytorch&amp;logoColor=white" alt="PyTorch on CPU"></a>
+    <a href="src/core/compare.py"><img src="https://img.shields.io/badge/Sentence%20Transformers-6.3.0-3955A3" alt="Sentence Transformers 6.3.0"></a>
+    <a href="src/core/compare.py"><img src="https://img.shields.io/badge/PyTorch-CPU-EE4C2C?logo=pytorch&amp;logoColor=white" alt="PyTorch on CPU"></a>
     <a href="#choose-an-encoder"><img src="https://img.shields.io/badge/Hugging%20Face-models-FFD21E?logo=huggingface&amp;logoColor=FFD21E" alt="Hugging Face models"></a>
-    <a href="core/compare.py"><img src="https://img.shields.io/badge/Qdrant%20Client-1.20.0-B42352" alt="Qdrant Client 1.20.0"></a>
-    <a href="core/vault.py"><img src="https://img.shields.io/badge/SQLite-FTS5-003B57?logo=sqlite&amp;logoColor=white" alt="SQLite with FTS5"></a><br>
-    <a href="core/story_search.py"><img src="https://img.shields.io/badge/NumPy-013243?logo=numpy&amp;logoColor=white" alt="NumPy"></a>
-    <a href="core/plot_alignment.py"><img src="https://img.shields.io/badge/SciPy-154577?logo=scipy&amp;logoColor=white" alt="SciPy"></a>
-    <a href="core/plot_page.py"><img src="https://img.shields.io/badge/pandas-150458?logo=pandas&amp;logoColor=white" alt="pandas"></a>
-    <a href="core/intelligence.py"><img src="https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&amp;logoColor=white" alt="scikit-learn"></a><br>
+    <a href="src/core/compare.py"><img src="https://img.shields.io/badge/Qdrant%20Client-1.20.0-B42352" alt="Qdrant Client 1.20.0"></a>
+    <a href="src/core/vault.py"><img src="https://img.shields.io/badge/SQLite-FTS5-003B57?logo=sqlite&amp;logoColor=white" alt="SQLite with FTS5"></a><br>
+    <a href="src/core/story_search.py"><img src="https://img.shields.io/badge/NumPy-013243?logo=numpy&amp;logoColor=white" alt="NumPy"></a>
+    <a href="src/core/plot_alignment.py"><img src="https://img.shields.io/badge/SciPy-154577?logo=scipy&amp;logoColor=white" alt="SciPy"></a>
+    <a href="src/interface/plot_page.py"><img src="https://img.shields.io/badge/pandas-150458?logo=pandas&amp;logoColor=white" alt="pandas"></a>
+    <a href="src/core/intelligence.py"><img src="https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&amp;logoColor=white" alt="scikit-learn"></a><br>
     <a href="docs/guides/getting-started.md#optional-components"><img src="https://img.shields.io/badge/spaCy-optional-09A3D5?logo=spacy&amp;logoColor=white" alt="Optional spaCy event extraction"></a>
     <a href="#how-rewrite-suggestions-work"><img src="https://img.shields.io/badge/Gemini-scene%20edits-4285F4?logo=googlegemini&amp;logoColor=white" alt="Gemini for automatic scene edits"></a>
     <a href="docs/guides/getting-started.md#automatic-scene-edits"><img src="https://img.shields.io/badge/Ollama-local%20fallback-343434?logo=ollama&amp;logoColor=white" alt="Ollama local fallback"></a>
@@ -89,7 +89,7 @@ The [broader evaluation](#11-benchmarks-and-verification) includes cases the sys
 
 ## Demo videos
 
-Follow a 50-episode draft from the first upload to a revised scene. The recordings use an earlier version of NarrativeIQ and a populated Library. Your Library starts empty. [Import your own stories](#build-the-reference-catalogue) or [try the built-in example](#try-a-comparison).
+Follow a 50-episode draft through comparison, editing and a rescan. The [recorded session](docs/guides/walkthrough.md) used a Library of 100 works. A fresh installation starts empty. [Run the built-in example](#try-a-comparison) or [import your own stories](#build-the-reference-catalogue) to follow the workflow. The [editor guide](docs/guides/editor-guide.md) covers the current controls.
 
 ### 1. Search the whole library
 
@@ -151,6 +151,8 @@ python3 -m venv .venv
 .venv/bin/python -B app.py --local-only
 ```
 
+Open [NarrativeIQ on port 8504](http://127.0.0.1:8504) when Streamlit starts. The [root launcher](app.py) uses the checkout’s `.venv` if it exists. See [port and storage settings](docs/operations/operations.md#streamlit-configuration) to run a second instance with a separate Vault.
+
 ### Try a comparison
 
 > [!IMPORTANT]
@@ -165,7 +167,7 @@ python3 -m venv .venv
 To use multilingual MiniLM, stop the app, install the encoder once and restart. The model runs locally after download.
 
 ```powershell
-.\.venv\Scripts\python.exe -B -m scripts.setup.download_models multilingual
+.\.venv\Scripts\python.exe -B -m src.scripts.setup.download_models multilingual
 .\.venv\Scripts\python.exe -B app.py --local-only
 ```
 
@@ -268,7 +270,7 @@ For changes across episodes, expand **Revise several scenes together**. Select d
 
 NarrativeIQ rejects incomplete or duplicate alternatives, unchanged text and new runs of eight words copied from the reference. Local checks flag possible borrowed names, changes to a character mentioned later and near-identical suggestions. A warning is a reason to reread the scene. These checks cannot verify every fact in a series.
 
-If Gemini is disabled, unavailable or returns incomplete, duplicate or unchanged text, the app tries an installed local Ollama model. If neither generates usable edits, the original rule-based prompts remain available for manual editing. The dashboard identifies the source of each suggestion. [Generation code](engine/reporting.py) · [Provider selection and revision handling](core/intelligence.py)
+If Gemini is disabled, unavailable or returns incomplete, duplicate or unchanged text, the app tries an installed local Ollama model. If neither generates usable edits, the original rule-based prompts remain available for manual editing. The dashboard identifies the source of each suggestion. [Generation code](src/engine/reporting.py) · [Provider selection and revision handling](src/core/intelligence.py)
 
 ### Test a different decision
 
@@ -398,7 +400,7 @@ Choose **More tools → Compare → Semantic + wording**. Select the works or pa
 
 A pair qualifies when **either** signal meets its threshold. In **Wording only** mode, the scan uses just the lexical rule. For example, if two passages share three distinct word sequences out of six distinct sequences in their union, their score is **3 ÷ 6 = 0.50**. That qualifies even if their semantic score is lower than 0.65.
 
-When a scan finds matching passages, **Show ordered passage matches** traces a longest sequence of those passages in source order. The [catalogue search](core/intelligence.py) separately aligns **actions**, so it can still find a shared plot when the [full passage scan](core/compare.py) returns zero matches.
+When a scan finds matching passages, **Show ordered passage matches** traces a longest sequence of those passages in source order. The [catalogue search](src/core/intelligence.py) separately aligns **actions**, so it can still find a shared plot when the [full passage scan](src/core/compare.py) returns zero matches.
 
 ### Stage 1 · Search the catalogue
 
@@ -413,7 +415,7 @@ These are the default limits. Smaller catalogues use the available titles. A res
 
 ### Stage 2 · Compare the evidence
 
-For comparable series with at least six parts, the [episode comparison](core/episode_alignment.py) checks how well the match holds up across the story. A shared opening followed by unrelated decisions weakens the evidence. The [scene checks](core/scene_evidence.py) also look for changing roles, explicit goals, consequences and contradictory actions. An inferred motive remains a hypothesis.
+For comparable series with at least six parts, the [episode comparison](src/core/episode_alignment.py) checks how well the match holds up across the story. A shared opening followed by unrelated decisions weakens the evidence. The [scene checks](src/core/scene_evidence.py) also look for changing roles, explicit goals, consequences and contradictory actions. An inferred motive remains a hypothesis.
 
 A decision chain needs at least three distinct supported action types in separate clauses. The alignment can skip up to two intervening actions per side at each step. Gaps and limited coverage reduce its score.
 
@@ -427,15 +429,15 @@ The final order combines the text rank, evidence from consecutive actions and th
 
 ### Ranking details
 
-- In mixed catalogues with at least three Latin-script and three Devanagari-script references, the [ranking code](core/catalogue_ranking.py) estimates how similar unrelated titles typically look in each script. It adjusts the order while keeping the raw scores visible. Very close section matches at 0.90 or above retain priority.
-- The [cast comparison](core/story_structure.py) checks who acts, who is affected and how their roles change. A matching pair of [linked decisions](core/plot_dynamics.py) across parts adds 1/1,220 to the ranking score when there are no cautions. The report marks the motive as a hypothesis and shows the source scenes.
+- In mixed catalogues with at least three Latin-script and three Devanagari-script references, the [ranking code](src/core/catalogue_ranking.py) estimates how similar unrelated titles typically look in each script. It adjusts the order while keeping the raw scores visible. Very close section matches at 0.90 or above retain priority.
+- The [cast comparison](src/core/story_structure.py) checks who acts, who is affected and how their roles change. A matching pair of [linked decisions](src/core/plot_dynamics.py) across parts adds 1/1,220 to the ranking score when there are no cautions. The report marks the motive as a hypothesis and shows the source scenes.
 - A matched pressure, choice and later outcome, or a three-turn exchange with the same speaker roles, can add a rarity bonus of up to 1/122. Only the rarest matching pattern counts. A pattern found in every reference gets no bonus.
 - The [reciprocal rank fusion](https://research.google/pubs/reciprocal-rank-fusion-outperforms-condorcet-and-individual-rank-learning-methods/) step combines text and event ranks with a smoothing constant of 60. If there is no supported consecutive pair, the text rank supplies both terms.
 - Event pairs shared by many reference titles carry less weight. An aligned decision chain adds its coverage and density score divided by 122. A caution halves the chain contribution. A shared explicit cause and effect adds 1/610 when there are no cautions.
 - When both titles carry the romance genre, the default 1.4 weight gives supported adjacent actions an extra contribution. The displayed event overlap stays unweighted.
 - Reviewed comparisons can reorder candidates within the reviewed positions. Saved reports retain the model, original revisions and reference scope.
 
-[Ranking implementation](core/intelligence.py) · [Decision alignment](core/decision_chain.py) · [Reviewed events](core/plot_alignment.py) · [Scoring details](docs/architecture/architecture.md#ranking-and-revision-evidence)
+[Ranking implementation](src/core/intelligence.py) · [Decision alignment](src/core/decision_chain.py) · [Reviewed events](src/core/plot_alignment.py) · [Scoring details](docs/architecture/architecture.md#ranking-and-revision-evidence)
 
 ## 8. System architecture
 
@@ -485,29 +487,49 @@ The local Vault stores your imported texts, submitted revisions, reports and rev
 
 ### Project structure
 
+Run [`python app.py --local-only`](#try-a-comparison) to open the Streamlit dashboard. Choose **New story → Try an example** to compare a draft with three sample stories.
+
 ```text
 NarrativeIQ/
-├── app.py                    Streamlit dashboard
-├── main.py                   Command-line comparison
-├── narrativeiq.py            Python module entry point
-├── pyproject.toml            Dependencies, package resources and commands
-├── core/                     Import, Vault, retrieval and review services
-├── engine/                   Text, character, event and scene analysis
-├── interface/                Dashboard views and application launcher
-├── data/                     Local Vault and derived indexes
-├── models/                   Setup guide and local model downloads
-├── scripts/                  Setup, catalogue, benchmarks, studies and checks
-├── tests/                    Unit, integration and regression coverage
-├── evaluation/               Datasets, fixtures, methods and measured results
-├── docs/                     Guides, architecture, operations and academic notes
-├── .github/workflows/        Portable checks and container tests
-├── .streamlit/               Dashboard configuration
-├── .vscode/                  Optional editor and launch settings
-├── Dockerfile                Offline test and runtime stages
-└── compose.yaml              Private local container settings
+├── app.py                     Streamlit dashboard and local launcher
+├── src/
+│   ├── interface/             Library, comparison views and scene editor
+│   ├── core/                  Story imports, Vault search and revision history
+│   ├── engine/                Character, event, plot and scene analysis
+│   ├── commands/              Command-line story comparison
+│   ├── scripts/               Model setup, catalogue imports and benchmark runs
+│   └── tests/                 Unit, integration and regression checks
+├── evaluation/
+│   ├── datasets/, fixtures/   Story collections and reference cases
+│   ├── methods/               Scoring rules and reviewer instructions
+│   └── results/               Retrieval scores and scene editing studies
+├── data/, models/             Vault storage and local model setup guides
+├── docs/
+│   ├── README.md              Documentation index
+│   ├── guides/                Story formats, setup and editor walkthrough
+│   ├── architecture/          System design and code map
+│   ├── intelligence/          Engagement indicators and reader studies
+│   ├── academic/              Presentation notes and research limitations
+│   ├── operations/, release/  Deployment, backups and portability checks
+│   └── assets/                Three demo videos and dashboard screenshots
+├── .github/workflows/         Windows, Linux and Docker checks
+├── .streamlit/                Dashboard theme and server settings
+├── .vscode/                   Optional editor and launch settings
+├── .env.example               Optional model and provider settings
+├── Dockerfile, compose.yaml   Container build and local deployment
+├── pyproject.toml             Dependencies, package data and CLI commands
+├── CONTRIBUTING.md            Development setup and submission checks
+├── LICENSE, NOTICE            License terms and distribution exclusions
+└── README.md                  Setup, examples and benchmark highlights
 ```
 
-[Documentation index](docs/README.md) · [Architecture and code map](docs/architecture/architecture.md#code-map) · [Run a study](scripts/README.md) · [Local storage](data/README.md)
+**Follow one draft** · [Import a story](src/core/manuscript_upload.py) → [Find similar passages](src/core/story_search.py) → [Compare decisions](src/core/decision_chain.py) → [Review an edit](src/core/editorial.py)
+
+[Editor guide](docs/guides/editor-guide.md) · [Code map](docs/architecture/architecture.md#code-map) · [Benchmark results](evaluation/README.md) · [Run a study](src/scripts/README.md) · [Documentation](docs/README.md)
+
+**Project files** · [Dependencies](pyproject.toml) · [Security and editor access](docs/operations/operations.md#editor-access-on-one-computer) · [Contributing](CONTRIBUTING.md) · [License](LICENSE) · [Notice](NOTICE)
+
+The repository includes [storage instructions](data/README.md) and a [model setup guide](models/README.md). Manuscripts, the SQLite Vault, Qdrant indexes, downloaded weights and private `.env` settings stay local.
 
 **Moving to another computer**
 
@@ -523,11 +545,11 @@ NarrativeIQ/
 
 | Step | Where to look |
 | --- | --- |
-| Read the upload and split episodes | [Manuscript upload](core/manuscript_upload.py) · [Parser](core/parser.py) · [Vault](core/vault.py) |
-| Retrieve stories and build the report | [Catalogue analysis](core/intelligence.py) · [Section search](core/story_search.py) · [Embedding index](core/compare.py) |
-| Inspect actions and structure | [Narrative extraction](core/narrative.py) · [Decision chain](core/decision_chain.py) · [Plot structure](core/story_structure.py) |
-| Inspect the dashboard and edit a scene | [Streamlit workspace](interface/input_page.py) · [Editorial services](core/editorial.py) |
-| Compare text signals with observations | [Episode signals](core/story_signals.py) · [Engagement review](core/engagement_review.py) · [Audience data](core/audience.py) · [Forecasts](core/forecast.py) |
+| Read the upload and split episodes | [Manuscript upload](src/core/manuscript_upload.py) · [Parser](src/core/parser.py) · [Vault](src/core/vault.py) |
+| Retrieve stories and build the report | [Catalogue analysis](src/core/intelligence.py) · [Section search](src/core/story_search.py) · [Embedding index](src/core/compare.py) |
+| Inspect actions and structure | [Narrative extraction](src/core/narrative.py) · [Decision chain](src/core/decision_chain.py) · [Plot structure](src/core/story_structure.py) |
+| Inspect the dashboard and edit a scene | [Streamlit workspace](src/interface/input_page.py) · [Editorial services](src/core/editorial.py) |
+| Compare text signals with observations | [Episode signals](src/core/story_signals.py) · [Engagement review](src/core/engagement_review.py) · [Audience data](src/core/audience.py) · [Forecasts](src/core/forecast.py) |
 
 ## 9. Tech stack and models
 
@@ -544,9 +566,9 @@ NarrativeIQ/
 | Tables and graphs | pandas · NetworkX | pandas ≥2, <4 · NetworkX ≥3 | Displays episode data and compares character relationships |
 | Document input | python-docx | ≥1.1, <2 | Extracts manuscript text from Word documents |
 | English language parsing | spaCy · `en_core_web_sm` | Optional spaCy ≥3.8, <4 | Adds subject, verb and object cues to English passages |
-| Event alignment | Python · [decision chain](core/decision_chain.py) | Project implementation | Aligns actions in reading order and penalizes skipped actions |
+| Event alignment | Python · [decision chain](src/core/decision_chain.py) | Project implementation | Aligns actions in reading order and penalizes skipped actions |
 | Writing assistance | Gemini · Ollama | `google-genai` ≥2.30.1 · local Ollama service | Generates editable scene alternatives with a local fallback |
-| Experimental reranking | [BGE reranker](core/reranking.py) | `BAAI/bge-reranker-v2-m3` | Scores selected draft and reference excerpts together on CPU |
+| Experimental reranking | [BGE reranker](src/core/reranking.py) | `BAAI/bge-reranker-v2-m3` | Scores selected draft and reference excerpts together on CPU |
 | Installed commands | `narrativeiq` · `narrativeiq-ui` | Package 0.2.0 | Runs the CLI or starts the dashboard |
 
 ### Choose an encoder
@@ -560,16 +582,16 @@ Start with **multilingual MiniLM** for a mixed-language library. The download ta
 | `BAAI/bge-m3` | 1,024 | 8,192 | `bge_m3` | `bge_m3` |
 | `intfloat/multilingual-e5-large` | 1,024 | 512 | `e5_large` | `e5_large` |
 
-The window is the encoder's input budget for one pass. Special tokens and model prefixes use part of it. The [embedding code](core/compare.py) splits longer passages into windows and combines their vectors. A story can span many passages and episodes.
+The window is the encoder's input budget for one pass. Special tokens and model prefixes use part of it. The [embedding code](src/core/compare.py) splits longer passages into windows and combines their vectors. A story can span many passages and episodes.
 
 ### Where spaCy and SciPy fit
 
-- **spaCy extracts language cues.** In “The princess telephoned the merchant,” the English parser can identify the subject, action and object. [Narrative extraction](core/narrative.py) looks for verbs missed by the rule set on unreviewed English passages. It can leave participants unnamed. These extra verbs do not earn a decision-chain bonus.
-- **SciPy pairs character roles.** A lead who protects someone has a different role from the person being protected. [Cast comparison](core/story_structure.py) and [reviewed plot alignment](core/plot_alignment.py) use `linear_sum_assignment` to find the highest-scoring one-to-one pairing of characters across stories.
+- **spaCy extracts language cues.** In “The princess telephoned the merchant,” the English parser can identify the subject, action and object. [Narrative extraction](src/core/narrative.py) looks for verbs missed by the rule set on unreviewed English passages. It can leave participants unnamed. These extra verbs do not earn a decision-chain bonus.
+- **SciPy pairs character roles.** A lead who protects someone has a different role from the person being protected. [Cast comparison](src/core/story_structure.py) and [reviewed plot alignment](src/core/plot_alignment.py) use `linear_sum_assignment` to find the highest-scoring one-to-one pairing of characters across stories.
 
 The retrieval model controls search. The writing model handles proposed edits separately. The dashboard reads `GEMINI_API_KEY` or `GOOGLE_API_KEY` at startup and defaults to `gemini-3.5-flash-lite`. [Configure rewrite providers](docs/guides/getting-started.md#automatic-scene-edits)
 
-[Model setup](models/README.md) · [Pinned model revisions](scripts/setup/download_models.py) · [Python dependencies](pyproject.toml)
+[Model setup](models/README.md) · [Pinned model revisions](src/scripts/setup/download_models.py) · [Python dependencies](pyproject.toml)
 
 ## 10. Command line
 
@@ -579,15 +601,15 @@ Replace `episodes`, `draft.txt` and `reference.txt` with your paths. For a catal
 
 ```powershell
 # Search the local catalogue for the five closest stories to an episode folder
-.\.venv\Scripts\python.exe -B main.py episodes --title-a "New serial" --model minilm --top-k 5
+.\.venv\Scripts\python.exe -B -m src.cli episodes --title-a "New serial" --model minilm --top-k 5
 
 # Keep a two-story review in the Vault and export the report to your home directory
-.\.venv\Scripts\python.exe -B main.py draft.txt reference.txt --model minilm --save-to-vault --output "$HOME\story-review.json"
+.\.venv\Scripts\python.exe -B -m src.cli draft.txt reference.txt --model minilm --save-to-vault --output "$HOME\story-review.json"
 ```
 
 When the closest match has an aligned sequence, `ranked[0].decision_chain.matches` lists paired actions with source passages and offsets. A null `decision_chain` means the evidence was insufficient. [Read the JSON report](docs/guides/data-formats.md)
 
-With the virtual environment activated, `narrativeiq --help` lists CLI options and `narrativeiq-ui --local-only` starts the dashboard with hosted requests disabled. A two-story comparison uses temporary storage unless you pass `--save-to-vault`. A single draft searches the selected Vault. Use `--vault` to choose its directory.
+After `pip install -e .`, activate the environment to use `narrativeiq --help` or `python -m narrativeiq --help` from another directory. In the checkout, `python -m src.cli --help` opens the same [CLI](src/cli.py). Use `narrativeiq-ui --local-only` for the dashboard. Pair comparisons use temporary storage unless you pass `--save-to-vault`.
 
 If a local Qdrant index is locked, close the other process using that Vault and encoder before retrying. [Operations and recovery](docs/operations/operations.md)
 
@@ -607,20 +629,20 @@ The table below shows the separate **25-family regression check**. It covers 100
 | Partial retelling correctly labelled | 12/25 | **18/25** |
 | Unrelated searches with a warning, lower is better | 9/25 | **4/25** |
 
-On these familiar cases BGE-M3 reduced unrelated searches with warnings from 17 to four. MiniLM issued more incorrect partial labels across all query types, rising from 32 to 51. Both studies use author-assigned labels. Neither establishes how an audience will respond.
+BGE-M3 returned fewer unrelated warnings than MiniLM on the 25-family regression set. On the eight fresh families it raised more unrelated warnings (3/8 versus 1/8). Both sets use author-assigned labels. See the [full results](evaluation/results/accuracy-v15.md) for the trade-offs.
 
-[528 query records](evaluation/results/accuracy-v15.csv) · [Detailed measurements](evaluation/results/checks-v15.json) · [Reproduce the study](evaluation/results/accuracy-v15.md#reproduce-from-a-source-checkout) · [Previous evaluation](evaluation/README.md#earlier-comparisons)
+[528 query records](evaluation/results/accuracy-v15.csv) · [Detailed measurements](evaluation/results/checks-v15.json) · [Reproduce the study](evaluation/results/accuracy-v15.md#reproduce-from-a-source-checkout) · [Other benchmarks](evaluation/README.md#earlier-comparisons)
 
-### Current application checks
+### Timing and editing evidence
 
-- **Local timing.** A prepared 50-episode MiniLM search took 67.97 seconds through save, export and 4,326 citation checks. This is one run. The [earlier three-run median](evaluation/README.md#local-performance-and-workflow) was 84.72 seconds.
+- **Local timing.** One prepared 50-episode MiniLM search took 67.97 seconds through save, export and 4,326 citation checks. [Measure a local run](evaluation/README.md#local-performance-and-workflow) with your own hardware and reference set.
 - **Scene edits.** Gemini returned six English and Hinglish suggestions. All six kept the original passage. Three passed automatic checks. Hindi and Marathi returned service errors, so the pilot reached **3 of 12 requested options**. Review every proposal before saving. [Four-language results](evaluation/results/scene-edits-v16.md)
 - **Next actions.** The forecast beat frequency on 253 archive boundaries, 89 to 39. It lost on 120 newly labelled boundaries, 3 to 7. Treat this display as experimental. [Forecast study](evaluation/README.md#forecast-and-engagement)
-- **Verification.** See [offline checks](tests/README.md) and [release notes](docs/release/release-review.md).
+- **Verification.** See [offline checks](src/tests/README.md) and [release notes](docs/release/release-review.md).
 
 ### Why hybrid search is the default
 
-In an eight-query development comparison, both the hybrid and neural rerankers put all four true retellings in the first three results. Each flagged only one for review. Hybrid runs without a separate cross-encoder download. The [optional neural reranker](core/reranking.py) remains available for comparison.
+In an eight-query development comparison, both the hybrid and neural rerankers put all four true retellings in the first three results. Each flagged only one for review. Hybrid runs without a separate cross-encoder download. The [optional neural reranker](src/core/reranking.py) remains available for comparison.
 
 ### How often does a familiar trope mislead the search?
 
@@ -635,7 +657,7 @@ In the [romance evaluation](evaluation/fixtures/README.md#romance-retrieval), ea
 
 **What this means for an editor.** MiniLM surfaced four of the twelve designated distractors (33%). That exceeds the project's 20% target. Inspect the paired decisions and the ending before asking a writer to change a story. These small samples cannot establish a best model for every catalogue.
 
-### Earlier benchmarks
+### Other recorded benchmarks
 
 These recorded evaluations use different tasks and datasets. Their figures describe the linked runs.
 
@@ -672,15 +694,20 @@ From the repository root, run the default suite and an isolated comparison. Thes
 $env:NARRATIVEIQ_LOCAL_ONLY = "1"
 $env:NARRATIVEIQ_TEST_MODEL = "0"
 .\.venv\Scripts\python.exe -m pip check
-.\.venv\Scripts\python.exe -B -X utf8 -m unittest discover -s tests
-.\.venv\Scripts\python.exe -B -m scripts.verification.check_story_review
+.\.venv\Scripts\python.exe -B -X utf8 -m unittest discover -s src/tests
+.\.venv\Scripts\python.exe -B -m src.scripts.verification.check_story_review
 ```
 
-The bundled smoke test uses a separate four-episode story. It creates a temporary Vault, checks the cited passages, accepts the example edit, rescans and exports the report. No private catalogue is needed.
+The [example review](src/scripts/verification/check_story_review.py) searched three temporary references using wording alone. **Demo · The airport driver** ranked first. The check verified citation offsets, accepted an edit and rescanned the same references. The shared action sequence fell from six to five.
 
 ### Run the model tests and reproduce the catalogue checks
 
-Use the [test guide](tests/README.md) to enable local model checks. The [script directory](scripts/README.md) lists the benchmark commands and their inputs. The [evaluation guide](evaluation/README.md) separates the current measurements from historical studies. Keep your own reports outside the checkout.
+| Verified on Windows with Python 3.13 | Passed | Skipped |
+| --- | ---: | ---: |
+| Portable copy without downloaded models | 403 | 6 |
+| Both MiniLM encoders cached and enabled | 409 | 0 |
+
+For the full run, [install both encoders](models/README.md), set `$env:NARRATIVEIQ_TEST_MODEL = "1"` and repeat the test command. [Test guide](src/tests/README.md) · [Benchmark commands](src/scripts/README.md) · [Evaluation results](evaluation/README.md) · [Release review](docs/release/release-review.md)
 
 ## 14. Contributing and references
 

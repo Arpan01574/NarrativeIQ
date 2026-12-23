@@ -1,6 +1,6 @@
 # Multilingual story validation
 
-**Earlier study.** These authored cases cover the original nine source layouts. The dashboard now offers five manuscript formats and automatic detection. See the [current similarity study](../results/accuracy-v15.md) for the latest comparison results.
+The [exercise library](../../src/core/story_cases.json) contains 36 authored plot families. [New story](../../src/interface/input_page.py) offers **Explore 180 short comparison exercises** across five manuscript formats. The family-level measurements below use the study’s own evaluation protocol. See the [v15 study](../results/accuracy-v15.md) for the separate comparison of retellings and unrelated plots.
 
 This collection tests whether an editor can find a familiar decision when the setting changes, and whether a story about the same subject can lead somewhere different. The examples are short, authored three-beat stories. Independent human preferences come from a separate English benchmark.
 
@@ -32,7 +32,7 @@ In the local automatic exercise, Hermes 3 8B chose the intended retelling in 17 
 
 In **New story → Explore 180 short comparison exercises**, choose a language, format and story. Compare the two texts before revealing the intended relationship. **Search the 18 sample references** uses the same local ranking workflow as a new submission. The browser uses readable titles. The measured benchmark uses opaque IDs to keep names and labels out of the search. Only an explicit sample search saves example works, which stay outside the regular catalogue.
 
-The [benchmark cases](../../core/story_cases.json), [nine original rendering templates](../../core/story_cases.py) and [title list](../../scripts/catalogue/archive_titles.json) remain available for reproducibility. The dashboard groups the templates under the same five choices as the personal library. Keep benchmark drafts out of their own reference sets.
+The [benchmark cases](../../src/core/story_cases.json), [nine original rendering templates](../../src/core/story_cases.py) and [title list](../../src/scripts/catalogue/archive_titles.json) remain available for reproducibility. The dashboard groups the templates under the same five choices as the personal library. Keep benchmark drafts out of their own reference sets.
 
 | Original benchmark layout | Cases | Text parts | Presentation |
 | --- | ---: | ---: | --- |
@@ -64,19 +64,19 @@ Each of the 36 families has an original, a same-language retelling, a same-langu
 Use a fresh output directory outside the checkout. The benchmark uses disposable Vaults, local encoders and no cloud calls. Install the [model weights](../../models/README.md) first, or use `--models wording` on both commands without any model downloads.
 
 ```bash
-python -B -m scripts.catalogue.validate_catalogue collect ../story-check --models wording minilm bge_m3 e5_large
-python -B -m scripts.catalogue.validate_catalogue score ../story-check --models wording minilm bge_m3 e5_large
+python -B -m src.scripts.catalogue.validate_catalogue collect ../story-check --models wording minilm bge_m3 e5_large
+python -B -m src.scripts.catalogue.validate_catalogue score ../story-check --models wording minilm bge_m3 e5_large
 ```
 
-Each split runs in a fresh process to release memory between checkpoints. Resume an interrupted collection with a single model and `--split calibration` or `--split test`. The [metrics](../../scripts/catalogue/catalogue_metrics.py) verify model, source fingerprint, split, scope, complete query coverage and candidate uniqueness. Inspect `summary.json` for aggregate rates and language and format breakdowns. The per-model review files list each query's intended source, rank, evidence scores and flags.
+Each split runs in a fresh process to release memory between checkpoints. Resume an interrupted collection with a single model and `--split calibration` or `--split test`. The [metrics](../../src/scripts/catalogue/catalogue_metrics.py) verify model, source fingerprint, split, scope, complete query coverage and candidate uniqueness. Inspect `summary.json` for aggregate rates and language and format breakdowns. The per-model review files list each query's intended source, rank, evidence scores and flags.
 
 ## Blind assessments
 
 The independent [SemEval comparison](../fixtures/README.md#published-human-preferences-on-english-summaries) uses published human votes. These judgments concern English relative similarity. They do not supply absolute plot-reuse labels for the multilingual collection.
 
 ```bash
-python -B -m scripts.studies.story_assessment prepare ../plot-review
-python -B -m scripts.studies.story_assessment score ../plot-review ../plot-review/editor-A.csv ../plot-review/editor-B.csv
+python -B -m src.scripts.studies.story_assessment prepare ../plot-review
+python -B -m src.scripts.studies.story_assessment score ../plot-review ../plot-review/editor-A.csv ../plot-review/editor-B.csv
 ```
 
 The first command produces a blind reading packet and a blank CSV for the 72 designated test pairs. Keep editor codes and filled worksheets private. Each editor works on a separate copy, assigns 0 for unrelated decisions, 1 for partial similarity, 2 for the same plot or `insufficient` when uncertain, and explains the grade. A consensus needs at least two usable votes and a strict majority. The scorer reports abstentions, agreement, unresolved pairs and disagreements with the design labels. Empty worksheets yield zero votes and undefined agreement.
@@ -84,5 +84,5 @@ The first command produces a blind reading packet and a blank CSV for the 72 des
 A separate optional local exercise presents the model with the original and two candidates in balanced positions. It withholds titles, labels and ranks. Each trial has one intended retelling. The saved file contains automatic choices only.
 
 ```bash
-python -B -m scripts.studies.story_assessment machine hermes3:8b ../automatic-choices.json
+python -B -m src.scripts.studies.story_assessment machine hermes3:8b ../automatic-choices.json
 ```
