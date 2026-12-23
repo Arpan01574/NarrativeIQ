@@ -2,7 +2,7 @@
 
 For a classroom demo on your own computer, follow [the local launcher and editor key instructions](operations.md#editor-access-on-one-computer). The Docker steps below are optional.
 
-Use this setup to try a shared editorial Vault on **one trusted computer**. The Windows and Linux desktop launchers otherwise retain their existing local workflow. Docker Compose starts a separate Linux workspace with a fresh database. A browser on a different machine cannot reach the published loopback port.
+Docker Compose runs a separate editorial workspace on one trusted computer. It publishes the dashboard on loopback and keeps the database in a named volume. Restarting the same Compose project reuses the volume.
 
 ## Start a private session
 
@@ -14,7 +14,7 @@ Create the credentials file once in a private directory outside the repository. 
 
 ```powershell
 $env:NARRATIVEIQ_ACCESS_FILE = Join-Path $HOME "narrativeiq-access.json"
-.\.venv\Scripts\python.exe -B -m interface.access $env:NARRATIVEIQ_ACCESS_FILE --editor editor1 --editor editor2 --study 1
+.\.venv\Scripts\python.exe -B -m src.interface.access $env:NARRATIVEIQ_ACCESS_FILE --editor editor1 --editor editor2 --study 1
 docker compose up --build -d --wait
 docker compose ps
 ```
@@ -23,14 +23,14 @@ On macOS or Linux, use a private file readable by the container user. Linux bind
 
 ```bash
 export NARRATIVEIQ_ACCESS_FILE="$HOME/narrativeiq-access.json"
-.venv/bin/python -B -m interface.access "$NARRATIVEIQ_ACCESS_FILE" --editor editor1 --editor editor2 --study 1
+.venv/bin/python -B -m src.interface.access "$NARRATIVEIQ_ACCESS_FILE" --editor editor1 --editor editor2 --study 1
 # Native Linux only, if the container user cannot read the file
 # setfacl -m u:10001:r "$NARRATIVEIQ_ACCESS_FILE"
 docker compose up --build -d --wait
 docker compose ps
 ```
 
-- Visit `http://127.0.0.1:8501` and sign in with your own key, such as the value for `editor:editor1`. If port 8501 is busy, set `NARRATIVEIQ_PORT` to a free local port before starting Compose.
+- Open [127.0.0.1:8504](http://127.0.0.1:8504) and sign in with your own editor key. The [native launcher](../../app.py) uses the same default port. To run both, set `$env:NARRATIVEIQ_PORT = "8511"` in PowerShell before `docker compose up` and open [127.0.0.1:8511](http://127.0.0.1:8511) for the container.
 - Each named editor has the same permissions across this Vault. The application records the ID, action, report and time in `editor_activity` for saved analyses, subsequent generation attempts and accepted or rejected suggestions. These entries stay out of the exported story report. Older files with a shared `editor` key still work without personal attribution. Never mix a shared editor key with named keys.
 - The file contains working secrets. Keep it accessible only to authorized operators and the service account. On Windows, check the parent folder's access permissions. Never paste the keys into a URL, ticket or repository.
 - Create the study under **More tools → Audience**. A separate participant browser session can open `/?study=1` with only the **study:1** value. Reader codes are separate from access keys. Each study needs its own key. Include additional `--study` arguments for additional study IDs.
@@ -46,7 +46,7 @@ The application runs as an unprivileged user with a read-only root filesystem, t
 - Prepare references from **Library → Prepare the catalogue for faster comparisons**. Select **Refresh progress** to check preparation. Its status lives in memory. Starting again reuses completed cache entries.
 - For a draft, choose **New story → Run in background**. Comparison status and inputs persist in SQLite. See [cancellation and recovery](operations.md#background-comparisons).
 - Keep one application process per local Qdrant directory. Avoid separate indexing processes or replicas writing to that directory. Multiple sessions in this application share the model lock.
-- Run `docker compose exec -T editor python -B -m scripts.verification.validate_audience` for the local observation counts and eligible backtests. Handle even aggregate results as sensitive, especially when study groups are small.
+- Run `docker compose exec -T editor python -B -m src.scripts.verification.validate_audience` for the local observation counts and eligible backtests. Handle even aggregate results as sensitive, especially when study groups are small.
 - Run `docker compose stop` before copying the data directory. Use `docker compose cp editor:/var/lib/narrativeiq/. <private-backup-directory>` with a new protected destination. Restart with `docker compose start`. Verify restoration on an isolated volume before relying on the backup.
 - Run `docker compose down` to stop and remove the application while preserving the named volume. Removing the volume deletes the pilot data.
 

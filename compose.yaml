@@ -5,7 +5,7 @@ services:
       target: runtime
     image: narrativeiq:local
     ports:
-      - "127.0.0.1:${NARRATIVEIQ_PORT:-8501}:8501"
+      - "127.0.0.1:${NARRATIVEIQ_PORT:-8504}:8504"
     read_only: true
     security_opt:
       - no-new-privileges:true

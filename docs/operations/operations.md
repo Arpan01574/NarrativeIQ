@@ -38,7 +38,7 @@ For personal use on a trusted computer the local launcher opens directly. For a 
 
 ```powershell
 $env:NARRATIVEIQ_ACCESS_FILE = Join-Path $HOME "narrativeiq-access.json"
-.\.venv\Scripts\python.exe -B -m interface.access $env:NARRATIVEIQ_ACCESS_FILE --editor author --editor reviewer
+.\.venv\Scripts\python.exe -B -m src.interface.access $env:NARRATIVEIQ_ACCESS_FILE --editor author --editor reviewer
 .\.venv\Scripts\python.exe -B app.py --local-only
 ```
 
@@ -54,7 +54,7 @@ For optional cloud editing, set both `NARRATIVEIQ_INPUT_USD_PER_MILLION` and `NA
 
 ## Choose a Vault
 
-Set `NARRATIVEIQ_DATA` in the launching shell so the browser and command-line tools use the same Vault. Without an override a source checkout uses `data/`. The browser reads the project `.env` only when local-only mode is off and `NARRATIVEIQ_TEST_MODEL` is unset. Existing shell variables take precedence. Standalone commands such as `core.backup` read the shell environment. [Storage map](../../data/README.md)
+Set `NARRATIVEIQ_DATA` in the launching shell so the browser and command-line tools use the same Vault. Without an override a source checkout uses `data/`. The browser reads the project `.env` only when local-only mode is off and `NARRATIVEIQ_TEST_MODEL` is unset. Existing shell variables take precedence. Standalone commands such as `src.core.backup` read the shell environment. [Storage map](../../data/README.md)
 
 ## Back up and restore
 
@@ -63,8 +63,8 @@ From the project root, use an unused snapshot filename and an empty restoration 
 ```powershell
 $snapshot = Join-Path $HOME "narrativeiq-snapshot.sqlite"
 $restored = Join-Path $HOME "narrativeiq-restored"
-.\.venv\Scripts\python.exe -B -m core.backup save $snapshot
-.\.venv\Scripts\python.exe -B -m core.backup restore $snapshot $restored
+.\.venv\Scripts\python.exe -B -m src.core.backup save $snapshot
+.\.venv\Scripts\python.exe -B -m src.core.backup restore $snapshot $restored
 $env:NARRATIVEIQ_DATA = $restored
 .\.venv\Scripts\python.exe -B app.py --local-only
 ```
@@ -75,10 +75,10 @@ The backup takes a consistent SQLite snapshot and checks its integrity. Reopen a
 
 | Goal | Command or reference |
 | --- | --- |
-| Run the regression suite | [Default and optional model tests](../../tests/README.md) |
+| Run the regression suite | [Default and optional model tests](../../src/tests/README.md) |
 | Test simultaneous editors on the same PC | [Full-length and synthetic comparisons](../../evaluation/README.md#concurrent-reviews) |
 | Check passage or event rankings | [Evaluation runners and label requirements](../../evaluation/README.md) |
-| Measure cold and warm analysis | `.\.venv\Scripts\python.exe -m core.benchmark --vault data --query-work "My draft" --models wording`. Substitute an imported title. [Benchmark inputs](../../scripts/README.md) |
+| Measure cold and warm analysis | `.\.venv\Scripts\python.exe -m src.core.benchmark --vault data --query-work "My draft" --models wording`. Substitute an imported title. [Benchmark inputs](../../src/scripts/README.md) |
 
 ## Streamlit configuration
 
@@ -86,6 +86,7 @@ The project launcher starts Streamlit from the project root so it finds [config.
 
 | Setting | Effect |
 | --- | --- |
+| `server.port = 8504` | Default dashboard URL is [127.0.0.1:8504](http://127.0.0.1:8504). |
 | `server.address = "127.0.0.1"` | Listens on the local computer. Open the URL printed in the terminal. |
 | `server.headless = false` | Opens the default browser after the server starts. |
 | `server.showEmailPrompt = false` | Skips the first-run email question. |
@@ -95,7 +96,7 @@ The project launcher starts Streamlit from the project root so it finds [config.
 | `client.toolbarMode = "minimal"` | Keeps the app toolbar compact. |
 | `theme` and `theme.sidebar` | Set the light reading area, green sidebar, heading sizes, chart colors and spacing. |
 
-Restart after editing the configuration. For an unattended session, run `python app.py --server.headless=true`. To use another port, add `--server.port=8502`. Keep local secrets out of this folder's shared configuration. [Storage settings](../../data/README.md)
+Restart after changing configuration. For a headless local session on a different port, use `python app.py --local-only --server.headless=true --server.port=8511`. For Docker Compose, set `NARRATIVEIQ_PORT` before starting the [private pilot](local-pilot.md). Give concurrent instances separate [Vault directories](../../data/README.md).
 
 ## Troubleshooting
 

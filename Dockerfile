@@ -27,6 +27,6 @@ CMD ["python", "-B", "-m", "unittest", "discover", "-s", "src/tests"]
 FROM dependencies AS runtime
 USER editor
 ENV NARRATIVEIQ_ACCESS_FILE=/run/secrets/narrativeiq-access.json NARRATIVEIQ_REQUIRE_ACCESS=1 NARRATIVEIQ_LOCAL_ONLY=1
-EXPOSE 8501
-HEALTHCHECK --interval=15s --timeout=4s --start-period=25s --retries=3 CMD ["python", "-B", "-c", "import urllib.request; assert urllib.request.urlopen('http://127.0.0.1:8501/_stcore/health', timeout=3).read() == b'ok'"]
+EXPOSE 8504
+HEALTHCHECK --interval=15s --timeout=4s --start-period=25s --retries=3 CMD ["python", "-B", "-c", "import urllib.request; assert urllib.request.urlopen('http://127.0.0.1:8504/_stcore/health', timeout=3).read() == b'ok'"]
 CMD ["python", "-B", "-m", "streamlit", "run", "app.py", "--server.address=0.0.0.0", "--server.headless=true", "--server.enableAgentApi=false", "--server.fileWatcherType=none"]

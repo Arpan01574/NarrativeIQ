@@ -10,16 +10,16 @@ The project folder contains the source, setup configuration and reading catalogu
 | --- | --- | --- |
 | Create environment | `python -m venv .venv` | `python3 -m venv .venv` |
 | Install | `.\.venv\Scripts\python.exe -m pip install -e .` | `.venv/bin/python -m pip install -e .` |
-| Download the multilingual encoder | `.\.venv\Scripts\python.exe -B -m scripts.setup.download_models multilingual` | `.venv/bin/python -B -m scripts.setup.download_models multilingual` |
+| Download the multilingual encoder | `.\.venv\Scripts\python.exe -B -m src.scripts.setup.download_models multilingual` | `.venv/bin/python -B -m src.scripts.setup.download_models multilingual` |
 | Launch on this computer | `.\.venv\Scripts\python.exe -B app.py --local-only` | `.venv/bin/python -B app.py --local-only` |
 
-The encoder step is optional. Without compatible weights, the dashboard can use word counts and event rules. The CLI accepts `--model wording`. Stop Streamlit with Ctrl+C.
+Open [http://127.0.0.1:8504](http://127.0.0.1:8504). The encoder download is optional. Without compatible weights, use wording and event rules, or pass `--model wording` to the CLI. Stop Streamlit with Ctrl+C.
 
 For longer drafts, choose **Run in background** and check **New story → Background comparisons**. [See job progress, retry a comparison or set up editor keys](../operations/operations.md).
 
 ## VS Code
 
-Open the folder containing `pyproject.toml`. Select the project's virtual environment with **Python: Select Interpreter**. Choose **Run and Debug → Run NarrativeIQ (Streamlit)** to start the [launcher](../../.vscode/launch.json) with the selected interpreter. This launcher uses your environment settings. For an offline presentation, use the `--local-only` terminal command above.
+Open the folder containing `pyproject.toml` and choose the virtual environment with **Python: Select Interpreter**. **Run and Debug → Run NarrativeIQ (Streamlit)** starts the [root launcher](../../app.py) using the [checked-in configuration](../../.vscode/launch.json). For a session with hosted editing disabled, run `python app.py --local-only` in the activated terminal.
 
 ## Get to a result on an empty Vault
 
@@ -51,7 +51,7 @@ A saved comparison makes that submission eligible as a reference for the next ne
 
 Open **How the shortlist was selected** for the counts in your report. A high rank can reflect a shared topic. Use **What do the scores mean?** to interpret the evidence before editing. **How to use NarrativeIQ** in the sidebar gives a short walkthrough.
 
-The default hybrid search needs no extra model. To reproduce the slower cross-encoder experiment, run `python -m scripts.setup.download_models reranker` with the project interpreter. The weights alone use 2.27 GB. Enable **Experimental BGE scene reranking** in **Advanced comparison settings**, or pass `--reranker neural` to the CLI. Keep the weights available when rescanning a neural report. A single reference needs no reranking. [Benchmark and limitations](../../evaluation/README.md#staged-retrieval)
+The default hybrid search needs no extra model. To reproduce the slower cross-encoder experiment, run `python -m src.scripts.setup.download_models reranker` with the project interpreter. The weights alone use 2.27 GB. Enable **Experimental BGE scene reranking** in **Advanced comparison settings**, or pass `--reranker neural` to the CLI. Keep the weights available when rescanning a neural report. A single reference needs no reranking. [Benchmark and limitations](../../evaluation/README.md#staged-retrieval)
 
 ## Automatic scene edits
 
@@ -73,4 +73,4 @@ Gemini uses one request attempt with a 60-second timeout setting. A timeout can 
 
 ## Checks
 
-Run `python -B -m scripts.verification.check_story_review` inside the environment for a disposable comparison including an edit and rescan. See [regression tests](../../tests/README.md) and [benchmark commands](../../scripts/README.md). If no browser opens, visit the loopback URL printed in the terminal. A locked local index usually means another process is using the same encoder and Vault.
+Run `python -B -m src.scripts.verification.check_story_review` inside the environment for a disposable comparison including an edit and rescan. See [regression tests](../../src/tests/README.md) and [benchmark commands](../../src/scripts/README.md). If no browser opens, visit the loopback URL printed in the terminal. A locked local index usually means another process is using the same encoder and Vault.
